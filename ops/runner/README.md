@@ -85,4 +85,38 @@ done
 sudo systemctl restart actions.runner.Ramot-systems-inc.bluz-github-actions-runner.service
 ```
 
+## Caches on `/mnt` (`ci-mnt-dirs`)
+
+The OS disk is 64 GB, and Docker's image store fills most of it. The regenerable
+per-user caches live on the VM's 32 GB Azure temporary disk instead:
+
+| Cache | Variable in each runner's `.env` | Path |
+| --- | --- | --- |
+| setup-python / setup-node toolcache | `RUNNER_TOOL_CACHE` | `/mnt/ci/toolcache/<runner dir>` |
+| npm | `npm_config_cache` | `/mnt/ci/npm` |
+| pip, Playwright browsers, … | `XDG_CACHE_HOME` | `/mnt/ci/cache` |
+
+Each runner has its own toolcache, because concurrent `setup-*` installs of the
+same version would race. Azure wipes `/mnt` on deallocation, so the runner units
+run `ci-mnt-dirs.sh` as root before they start (drop-in `ci-mnt-dirs.conf`, with
+`RequiresMountsFor=/mnt`). After a wipe, the caches download again. Docker and
+the shared Hive stay on the OS disk.
+
+### Install / update
+
+```bash
+sudo install -m 0755 -o root -g root ci-mnt-dirs.sh /usr/local/sbin/
+for svc in $(systemctl list-units --type=service --no-legend 'actions.runner.*' | awk '{print $1}'); do
+    sudo install -D -m 0644 ci-mnt-dirs.conf "/etc/systemd/system/$svc.d/ci-mnt-dirs.conf"
+done
+sudo systemctl daemon-reload
+for d in /home/runner/actions-runner /home/runner/actions-runner-02 /home/runner/actions-runner-03; do
+    sudo grep -q '^RUNNER_TOOL_CACHE=' "$d/.env" || printf '%s\n' \
+        "RUNNER_TOOL_CACHE=/mnt/ci/toolcache/$(basename "$d")" \
+        npm_config_cache=/mnt/ci/npm XDG_CACHE_HOME=/mnt/ci/cache | sudo tee -a "$d/.env"
+done
+# Restart each instance while it is idle, then delete its old $d/_work/_tool.
+# Delete ~runner/.npm and ~runner/.cache once all three are restarted.
+```
+
 [#19]: https://github.com/Ramot-systems-inc/.github/issues/19
