@@ -1,9 +1,12 @@
-# Self-hosted runner host — `mks-srvu`
+# Self-hosted runner host — `10.48.0.111`
 
-What is installed on the CI host that is not managed by any workflow. A GitHub
-Actions workflow **cannot** do this work: the runners are containers
-(`runner-dind`, `runner-light-1`), so anything they prune never reaches the
-host's Docker daemon.
+What is installed on the CI host (`ssh ramot-runner`, VPN only) that is not
+managed by any workflow. The three runner instances (`/home/runner/actions-runner`,
+`-02`, `-03`) run as the `runner` user, which has passwordless sudo.
+
+The disk-reclaim history below comes from the previous host (`mks-srvu`). The
+mechanism is the same here; on this 61 GB disk the floor is 15 GB (systemd
+drop-in `ci-disk-reclaim.service.d/floor.conf`).
 
 ## `ci-disk-reclaim`
 
@@ -62,14 +65,24 @@ Override the floor without editing the script:
 sudo systemctl edit ci-disk-reclaim.service    # [Service] Environment=FLOOR_GB=40
 ```
 
-## Known, not addressed
+## `ci-workspace-reclaim`
 
-- **`/dev/sdb` is a 1.8 TB disk that is not mounted** (`WDC WD20NMVW`, one NTFS
-  partition, absent from `/etc/fstab`). Moving `/var/lib/containerd` onto it
-  would end this class of failure outright. Left alone deliberately — the
-  contents are unknown and `~john/mount_drives.sh` suggests it is intentional.
-- **~25 GB of personal data shares the CI filesystem** (`heb-tts`, `minecraft`
-  and a 2.5 GB backup tar, `.vscode-server`, `.cache/whisper`).
-- **21.5M inodes in use (72%)**, which is why `du` on this box is so slow.
+A runner job-started hook (`ACTIONS_RUNNER_HOOK_JOB_STARTED`). Containers that
+bind-mount the checkout, such as peek-a-boo's `acme/` state, leave root-owned
+files in the workspace. The next job's `actions/checkout` then fails with
+`EACCES: permission denied, rmdir …`. Before each job, the hook gives
+`$GITHUB_WORKSPACE` back to `runner` (only when something there isn't owned by it).
+
+### Install / update
+
+```bash
+sudo install -m 0755 -o root -g root ci-workspace-reclaim.sh /usr/local/sbin/
+for d in /home/runner/actions-runner /home/runner/actions-runner-02 /home/runner/actions-runner-03; do
+    grep -q HOOK_JOB_STARTED "$d/.env" ||
+        echo ACTIONS_RUNNER_HOOK_JOB_STARTED=/usr/local/sbin/ci-workspace-reclaim.sh | sudo tee -a "$d/.env"
+done
+# Restart each instance while it is idle (a restart aborts its running job):
+sudo systemctl restart actions.runner.Ramot-systems-inc.bluz-github-actions-runner.service
+```
 
 [#19]: https://github.com/Ramot-systems-inc/.github/issues/19
