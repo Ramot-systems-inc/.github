@@ -94,10 +94,10 @@ pin_images() {
 
 # A pinned tag can vanish from under the instance. Nothing references it while
 # the hive-* containers are stopped or were recreated from another stack, so any
-# `docker image prune -a` on this daemon reaps it (System-B90/.github#45).
+# `docker image prune -a` on this daemon reaps it (Ramot-systems-inc/.github#45).
 # Compose then tries hive-shared/* on Docker Hub and falls back to building
 # images/<svc>, which the published hive-stack doesn't ship. The pins are copies
-# of ghcr.io/system-b90/hive/<name>:<sha>, so fetch that exact image back.
+# of ghcr.io/ramot-systems-inc/hive/<name>:<sha>, so fetch that exact image back.
 # GHCR_TOKEN (read:packages) logs in through a throwaway docker config.
 restore_pins() {
   local pinned name tag src cfg="" rc=0
@@ -118,7 +118,7 @@ restore_pins() {
   if [ "$rc" -eq 0 ]; then
     for pinned in "${missing[@]}"; do
       name="${pinned#hive-shared/}"; tag="${name##*:}"; name="${name%%:*}"
-      src="ghcr.io/system-b90/hive/${name}:${tag}"
+      src="ghcr.io/ramot-systems-inc/hive/${name}:${tag}"
       if docker "${docker_cfg[@]}" pull -q "$src" >/dev/null && docker tag "$src" "$pinned"; then
         log "Restored $pinned from $src"
       else

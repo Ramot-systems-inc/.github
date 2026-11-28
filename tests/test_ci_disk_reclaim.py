@@ -170,7 +170,7 @@ def test_a_failing_image_prune_warns_and_continues(harness: Path) -> None:
 
 def test_still_below_floor_alerts_and_exits_nonzero(harness: Path) -> None:
     # Growth that is not regenerable Docker state needs a human, and must be
-    # loud rather than silently ineffective -- this is System-B90/.github#12.
+    # loud rather than silently ineffective -- this is Ramot-systems-inc/.github#12.
     result = _run(harness, free_before=5, free_after=8)
 
     assert result.returncode == 1

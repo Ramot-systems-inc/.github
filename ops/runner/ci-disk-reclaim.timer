@@ -1,6 +1,6 @@
 [Unit]
 Description=Hourly disk-reclaim check for the CI host
-Documentation=https://github.com/System-B90/.github/issues/19
+Documentation=https://github.com/Ramot-systems-inc/.github/issues/19
 
 [Timer]
 OnBootSec=10min

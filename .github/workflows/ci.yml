@@ -10,15 +10,6 @@ on:
     push:
         branches: [main]
     workflow_dispatch:
-        inputs:
-            runner:
-                description: 'Runner environment to execute on'
-                required: false
-                default: 'self-hosted'
-                type: choice
-                options:
-                    - self-hosted
-                    - github-hosted
 
 concurrency:
     group: ${{ github.workflow }}-${{ github.ref }}
@@ -38,7 +29,7 @@ jobs:
     # parallelism worth having at this size.
     check:
         name: Lint and test
-        runs-on: ${{ (github.event_name == 'pull_request' || inputs.runner == 'github-hosted' || vars.CI_RUNNER == 'github-hosted') && 'ubuntu-latest' || fromJSON('["self-hosted", "Linux"]') }}
+        runs-on: ubuntu-latest
         timeout-minutes: 10
 
         steps:

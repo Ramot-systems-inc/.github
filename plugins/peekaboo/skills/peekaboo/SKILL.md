@@ -14,7 +14,7 @@ everything you need, so you don't have to read `cli/peekaboo/*` or `src/app/api/
 
 ```bash
 # The plugin's SessionStart hook installs it; manually:
-pip install peekaboo --extra-index-url https://system-b90.github.io/.github/pypi/
+pip install peekaboo --extra-index-url https://ramot-systems-inc.github.io/.github/pypi/
 # or, from a peek-a-boo checkout:
 pip install ./cli
 

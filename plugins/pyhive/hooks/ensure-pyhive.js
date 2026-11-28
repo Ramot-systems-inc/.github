@@ -2,7 +2,7 @@
 "use strict";
 
 // SessionStart hook: makes `pyhive` usable with zero manual setup. Installs
-// PyHiveLMS from the org's public pip index (System-B90/.github, PEP 503
+// PyHiveLMS from the org's public pip index (Ramot-systems-inc/.github, PEP 503
 // static index served over GitHub Pages — no auth required) when the CLI is
 // missing, or too old to have `pyhive docs`, which the skill relies on.
 // Silent-fails on any error — must never block session start.
@@ -13,7 +13,7 @@
 
 const { spawnSync } = require("child_process");
 
-const INDEX_URL = "https://system-b90.github.io/.github/pypi/";
+const INDEX_URL = "https://ramot-systems-inc.github.io/.github/pypi/";
 
 function upToDate() {
     const probe = spawnSync("pyhive", ["docs", "path"], { stdio: "ignore" });

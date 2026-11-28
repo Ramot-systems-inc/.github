@@ -3,9 +3,9 @@ distinguished_name = dn
 prompt = no
 x509_extensions = v3_ca
 [dn]
-O = System-B90
+O = Ramot Systems Inc.
 OU = Development
-CN = System-B90 Dev Root CA
+CN = Ramot Systems Inc. Dev Root CA
 [v3_ca]
 basicConstraints = critical,CA:TRUE,pathlen:0
 keyUsage = critical,keyCertSign,cRLSign

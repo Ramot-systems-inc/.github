@@ -7,7 +7,7 @@ description: >-
   a run correct but not enough to keep the box healthy: between a job finishing
   and the next one starting, a dead stack's containers, volumes and images sit
   on a shared 8-vCPU box that reported "Free space left: 0 MB" on 2026-07-24
-  (System-B90/.github#12). Releasing at the end shrinks that window to nothing.
+  (Ramot-systems-inc/.github#12). Releasing at the end shrinks that window to nothing.
 
   Never fails the job. A cleanup error must not turn a green run red, so every
   step is best-effort and reports rather than exits.

@@ -3,7 +3,7 @@ description: >-
   Boots a full Hive (LMS backend / SSO identity provider) stack on the current
   runner for E2E testing. Handles runner disk cleanup, Hive checkout, image
   acquisition (source build with commit-keyed cache, or registry pull),
-  stack initialization, and the readiness check. Shared by all System-B90
+  stack initialization, and the readiness check. Shared by all Ramot Systems Inc.
   consumer repos (Bluz, Peek-a-boo, Madash, hive-core) so the Hive boot
   sequence lives in exactly one place.
 
@@ -72,7 +72,7 @@ inputs:
       default GITHUB_TOKEN can read) — this checkout uses github.token,
       not a dedicated hive-token, since it only reads two config files.
     required: false
-    default: System-B90/pyhive
+    default: Ramot-systems-inc/pyhive
   registry-prefix:
     description: >-
       Registry namespace holding published Hive images (registry mode only).
@@ -80,7 +80,7 @@ inputs:
       compose image name with the "hive/" prefix stripped. The default is
       populated by pyhive-repo's "Publish Hive Images" workflow.
     required: false
-    default: ghcr.io/system-b90/hive
+    default: ghcr.io/ramot-systems-inc/hive
   registry-token:
     description: >-
       Token used to `docker login` before pulling (registry mode only). The
@@ -120,7 +120,7 @@ inputs:
       cleanup. A Hive stack needs roughly 8 GB of images plus its database and
       logs; starting one below that does not fail cleanly, it fails as
       "dockerd not ready after 120s" or a container that takes 11 minutes to
-      create, 20 minutes into the run (System-B90/.github#12). Failing here
+      create, 20 minutes into the run (Ramot-systems-inc/.github#12). Failing here
       costs seconds and names the real cause. Set "0" to disable.
     required: false
     default: "10"
@@ -174,7 +174,7 @@ runs:
     # with no reachable daemon, and three repos' jobs each died on an opaque
     # error one second in. Name the cause once, here.
     #
-    # Note this is NOT the disk exhaustion from System-B90/.github#12: the
+    # Note this is NOT the disk exhaustion from Ramot-systems-inc/.github#12: the
     # 12:44 hive-core run reported 105 GB free (76% used). The dind sidecar
     # itself is failing to come up, which is a different fault with the same
     # downstream symptoms.
@@ -214,7 +214,7 @@ runs:
         echo "Disk on the runner (for triage — a full disk can stop dockerd starting):"
         df -h / || true
 
-        echo "::error::No reachable Docker daemon on this runner (${RUNNER_NAME:-unknown}) after waiting 300s. Every later step in this job needs one, so it would otherwise fail with an opaque 'exit code 1' from an arbitrary docker command. This is a runner-host fault, not a fault in the calling repo — the dind sidecar did not come up. See System-B90/.github#12."
+        echo "::error::No reachable Docker daemon on this runner (${RUNNER_NAME:-unknown}) after waiting 300s. Every later step in this job needs one, so it would otherwise fail with an opaque 'exit code 1' from an arbitrary docker command. This is a runner-host fault, not a fault in the calling repo — the dind sidecar did not come up. See Ramot-systems-inc/.github#12."
         exit 1
 
     - name: Reclaim stale containers from previous runs (self-hosted)
@@ -292,7 +292,7 @@ runs:
         df -h /
 
     # Cleanup above reclaims what it can; this decides whether what remains is
-    # enough to bother starting. Every symptom in System-B90/.github#12 —
+    # enough to bother starting. Every symptom in Ramot-systems-inc/.github#12 —
     # dockerd not ready, 92s container creation, unhealthy Postgres — is what
     # disk exhaustion looks like from inside a job that already committed 20
     # minutes to the attempt.
@@ -309,7 +309,7 @@ runs:
         if [ "$avail_gb" -lt "$MIN_FREE_GB" ]; then
           echo "Docker is using:"
           docker system df || true
-          echo "::error::Only ${avail_gb} GB free on the runner — Hive needs at least ${MIN_FREE_GB} GB. This is the host being full, not a fault in this repo: a job that starts here fails later as 'dockerd not ready after 120s' or an unhealthy Postgres. Reclaim space on the runner host (docker system prune -af --volumes on the HOST, and check /opt/hive and stale _work/ directories), or lower min-free-disk-gb if you know this is safe. See System-B90/.github#12."
+          echo "::error::Only ${avail_gb} GB free on the runner — Hive needs at least ${MIN_FREE_GB} GB. This is the host being full, not a fault in this repo: a job that starts here fails later as 'dockerd not ready after 120s' or an unhealthy Postgres. Reclaim space on the runner host (docker system prune -af --volumes on the HOST, and check /opt/hive and stale _work/ directories), or lower min-free-disk-gb if you know this is safe. See Ramot-systems-inc/.github#12."
           exit 1
         fi
 

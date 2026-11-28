@@ -1,4 +1,4 @@
-# Release compose file for the System-B90 offline mirror, shipped as
+# Release compose file for the Ramot Systems Inc. offline mirror, shipped as
 # docker-compose.yml at the root of its release bundle (see app.json). The
 # image tag is pinned to ${MIRROR_VERSION}, which ./install.sh writes from the
 # bundle's VERSION file.
@@ -6,7 +6,7 @@ name: sb90-mirror
 
 services:
   web:
-    image: ghcr.io/system-b90/mirror/web:${MIRROR_VERSION:?MIRROR_VERSION is not set — run ./install.sh, which writes it into .env from the bundle's VERSION file}
+    image: ghcr.io/ramot-systems-inc/mirror/web:${MIRROR_VERSION:?MIRROR_VERSION is not set — run ./install.sh, which writes it into .env from the bundle's VERSION file}
     container_name: sb90-mirror-web
     restart: unless-stopped
     env_file:

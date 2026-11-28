@@ -7,16 +7,16 @@ checkout required**.
 ## Quick Start
 
 ```
-/plugin marketplace add System-B90/.github
-/plugin install pyhive@system-b90-marketplace
+/plugin marketplace add Ramot-systems-inc/.github
+/plugin install pyhive@ramot-systems-marketplace
 ```
 
-(`system-b90-marketplace` is the marketplace name from the repo-root
+(`ramot-systems-marketplace` is the marketplace name from the repo-root
 `.claude-plugin/marketplace.json` — not the plugin name.)
 
 On the next session start, the plugin checks that `pyhive docs path` works and
 otherwise `pip install --upgrade`s `PyHiveLMS` from
-`https://system-b90.github.io/.github/pypi/` (as an extra index — PyHive's
+`https://ramot-systems-inc.github.io/.github/pypi/` (as an extra index — PyHive's
 dependencies come from PyPI). No auth, no clone.
 
 ## What it does
@@ -30,9 +30,9 @@ dependencies come from PyPI). No auth, no clone.
 ## Where the skill comes from
 
 `skills/pyhive/` is **generated — do not edit it here**. It is a copy of
-`pyhive/docs/*.md` in System-B90/pyhive, the same files that ship inside the
+`pyhive/docs/*.md` in Ramot-systems-inc/pyhive, the same files that ship inside the
 wheel (`pyhive docs show <page>`) and build the docs site at
-`https://system-b90.github.io/.github/pyhive/`. pyhive's
+`https://ramot-systems-inc.github.io/.github/pyhive/`. pyhive's
 `.github/workflows/docs.yml` refreshes both this directory and `pyhive/` at
 the repo root on every `v*` tag. Fix the docs in pyhive instead.
 
@@ -42,5 +42,5 @@ Without this plugin, the same skill installs from the package itself:
 ## Uninstall
 
 ```
-/plugin uninstall pyhive@system-b90-marketplace
+/plugin uninstall pyhive@ramot-systems-marketplace
 ```

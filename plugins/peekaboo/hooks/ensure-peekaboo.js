@@ -3,7 +3,7 @@
 
 // SessionStart hook: makes `peekaboo` usable with zero manual setup, without
 // needing any Peek-a-boo source checkout. Checks whether the CLI is on PATH; if
-// not, installs it from the org's public pip index (System-B90/.github,
+// not, installs it from the org's public pip index (Ramot-systems-inc/.github,
 // PEP 503 static index served over GitHub Pages — no auth required, same
 // pattern as pyhive). raw.githubusercontent.com does NOT work here: it has
 // no directory-index fallback, so pip's request for the bare package
@@ -15,7 +15,7 @@
 
 const { spawnSync } = require("child_process");
 
-const INDEX_URL = "https://system-b90.github.io/.github/pypi/";
+const INDEX_URL = "https://ramot-systems-inc.github.io/.github/pypi/";
 
 function commandExists() {
     const probe = spawnSync("peekaboo", ["--version"], { stdio: "ignore" });

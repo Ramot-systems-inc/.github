@@ -1,12 +1,12 @@
-# System-B90 Dev Root CA
+# Ramot Systems Inc. Dev Root CA
 
-Root CA for **development only**. Every System-B90 project's nginx ships a default cert signed
+Root CA for **development only**. Every Ramot Systems Inc. project's nginx ships a default cert signed
 by it. Trust this root once and `https://bluz.dev`, `https://madash.dev`,
 `https://peekaboo.dev`, `https://samkasotron.localhost`, etc. load without warnings.
 
 | Field | Value |
 |---|---|
-| Subject | `CN=System-B90 Dev Root CA, OU=Development, O=System-B90` |
+| Subject | `CN=Ramot Systems Inc. Dev Root CA, OU=Development, O=Ramot Systems Inc.` |
 | Key | ECDSA P-384, SHA-384 |
 | Valid until | 2036-09-24 |
 | SHA-256 fingerprint | `E1:FC:FC:02:58:B1:04:6D:37:56:B0:3B:04:76:B1:36:2A:39:16:12:FD:36:B7:92:36:DA:C1:1A:6D:DF:65:4D` |
@@ -21,7 +21,7 @@ by it. Trust this root once and `https://bluz.dev`, `https://madash.dev`,
 Download and check the fingerprint against the table above:
 
 ```powershell
-curl.exe -fLo sb90-dev-root-ca.crt https://raw.githubusercontent.com/System-B90/.github/main/dev-ca/sb90-dev-root-ca.crt
+curl.exe -fLo sb90-dev-root-ca.crt https://raw.githubusercontent.com/Ramot-systems-inc/.github/main/dev-ca/sb90-dev-root-ca.crt
 certutil -hashfile sb90-dev-root-ca.crt SHA256
 ```
 
@@ -46,7 +46,7 @@ Python `requests` likewise: set `REQUESTS_CA_BUNDLE` (or `SSL_CERT_FILE`) to a b
 Remove it:
 
 ```powershell
-certutil -user -delstore Root "System-B90 Dev Root CA"
+certutil -user -delstore Root "Ramot Systems Inc. Dev Root CA"
 ```
 
 ## What trusting it allows
@@ -72,8 +72,8 @@ Pick names inside the constraints above — `<project>.localhost` is the default
 Actions tab, then download the `dev-cert-<name>` artifact (kept 1 day).
 
 ```powershell
-gh workflow run issue-dev-cert.yml -R System-B90/.github -f name=madash -f common_name=madash.localhost -f san="DNS:madash.localhost,DNS:localhost,IP:127.0.0.1,IP:::1"
-gh run download -R System-B90/.github -n dev-cert-madash
+gh workflow run issue-dev-cert.yml -R Ramot-systems-inc/.github -f name=madash -f common_name=madash.localhost -f san="DNS:madash.localhost,DNS:localhost,IP:127.0.0.1,IP:::1"
+gh run download -R Ramot-systems-inc/.github -n dev-cert-madash
 ```
 
 **Locally** (needs the CA key at `~/.sb90/dev-ca/sb90-dev-root-ca.key`):
@@ -98,7 +98,7 @@ Hive (`pyhive/hive-stack`) keeps its own self-signed cert.
 
 ## Where the CA key lives
 
-- `SB90_DEV_ROOT_CA_KEY` Actions secret on `System-B90/.github` (used by the workflow).
+- `SB90_DEV_ROOT_CA_KEY` Actions secret on `Ramot-systems-inc/.github` (used by the workflow).
 - Offline backup with the maintainer (`~/.sb90/dev-ca/`).
 
 It is never committed. To change the constraints only, re-sign with the **existing** key (the
@@ -113,5 +113,5 @@ openssl req -x509 -new -key ~/.sb90/dev-ca/sb90-dev-root-ca.key -sha384 -days 36
 ```bash
 openssl ecparam -name secp384r1 -genkey -noout -out sb90-dev-root-ca.key
 openssl req -x509 -new -key sb90-dev-root-ca.key -sha384 -days 3650 -config dev-ca/ca.cnf -out dev-ca/sb90-dev-root-ca.crt
-gh secret set SB90_DEV_ROOT_CA_KEY -R System-B90/.github < sb90-dev-root-ca.key
+gh secret set SB90_DEV_ROOT_CA_KEY -R Ramot-systems-inc/.github < sb90-dev-root-ca.key
 ```

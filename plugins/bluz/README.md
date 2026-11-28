@@ -2,21 +2,21 @@
 
 Claude Code plugin: teaches an agent to drive the `bluz` CLI and auto-installs
 it if missing — **no Bluz source checkout required**. `bluz` (Bluz's app repo)
-is private; this plugin lives in the public `System-B90/.github` repo and
+is private; this plugin lives in the public `Ramot-systems-inc/.github` repo and
 installs the CLI from the org's public pip index instead.
 
 ## Quick Start
 
 ```
-/plugin marketplace add System-B90/.github
-/plugin install bluz@system-b90-marketplace
+/plugin marketplace add Ramot-systems-inc/.github
+/plugin install bluz@ramot-systems-marketplace
 ```
 
-(`system-b90-marketplace` is the marketplace name from the repo-root
+(`ramot-systems-marketplace` is the marketplace name from the repo-root
 `.claude-plugin/marketplace.json` — not the plugin name.)
 
 On the next session start, the plugin checks whether `bluz` is on PATH and
-installs it from `https://system-b90.github.io/.github/pypi/`
+installs it from `https://ramot-systems-inc.github.io/.github/pypi/`
 if it isn't — no auth, no Bluz clone.
 
 ## What it does
@@ -43,7 +43,7 @@ The old `bluz-cli` plugin is gone from this marketplace. If you still have
 it, remove it, then install `bluz` as above:
 
 ```
-/plugin uninstall bluz-cli@system-b90-marketplace
+/plugin uninstall bluz-cli@ramot-systems-marketplace
 ```
 
 ## How the CLI gets published here
@@ -56,5 +56,5 @@ and pushes. Same mechanism pyhive uses for `pyhivelms`.
 ## Uninstall
 
 ```
-/plugin uninstall bluz@system-b90-marketplace
+/plugin uninstall bluz@ramot-systems-marketplace
 ```

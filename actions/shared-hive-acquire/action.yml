@@ -46,7 +46,7 @@ inputs:
   pyhive-repo:
     description: Repository carrying the published hive-stack/ config.
     required: false
-    default: System-B90/pyhive
+    default: Ramot-systems-inc/pyhive
   rebuild:
     description: '"true" discards the instance and bootstraps it again (new Hive images, broken baseline).'
     required: false
@@ -175,7 +175,7 @@ runs:
         echo "$STACK_TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
         for img in $(docker compose -f "$stack/docker-compose.yaml" config --images | grep '^hive/' | sort -u); do
           name="${img#hive/}"; name="${name%%:*}"
-          docker pull -q "ghcr.io/system-b90/hive/${name}:${tag}" && docker tag "ghcr.io/system-b90/hive/${name}:${tag}" "$img"
+          docker pull -q "ghcr.io/ramot-systems-inc/hive/${name}:${tag}" && docker tag "ghcr.io/ramot-systems-inc/hive/${name}:${tag}" "$img"
         done
         bash "$HIVE_SHARED" bootstrap "$stack"
         rm -rf .shared-hive-stack

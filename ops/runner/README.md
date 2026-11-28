@@ -72,4 +72,4 @@ sudo systemctl edit ci-disk-reclaim.service    # [Service] Environment=FLOOR_GB=
   and a 2.5 GB backup tar, `.vscode-server`, `.cache/whisper`).
 - **21.5M inodes in use (72%)**, which is why `du` on this box is so slow.
 
-[#19]: https://github.com/System-B90/.github/issues/19
+[#19]: https://github.com/Ramot-systems-inc/.github/issues/19

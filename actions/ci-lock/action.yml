@@ -6,7 +6,7 @@ description: >-
   GitHub's own `concurrency:` key only serialises within one repository, and the
   contention this exists for is between repositories: bluz, peek-a-boo, madash
   and hive-core all boot Hive stacks onto the same 8-vCPU host, and two of them
-  arriving together pushes both past their healthchecks (see System-B90/.github#12).
+  arriving together pushes both past their healthchecks (see Ramot-systems-inc/.github#12).
 
   The lock is a file created through the GitHub Contents API on a dedicated
   branch of a shared repo. Creating a file without passing its blob SHA fails if
@@ -28,7 +28,7 @@ inputs:
   lock-repo:
     description: Repository (owner/name) holding the lock files.
     required: false
-    default: System-B90/.github
+    default: Ramot-systems-inc/.github
   lock-branch:
     description: >-
       Branch in lock-repo where lock files live. Kept off the default branch so

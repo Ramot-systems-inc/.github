@@ -1,6 +1,6 @@
-# System-B90 offline mirror
+# Ramot Systems Inc. offline mirror
 
-One container that gives an air-gapped network what `https://system-b90.github.io/.github/`
+One container that gives an air-gapped network what `https://ramot-systems-inc.github.io/.github/`
 gives the internet (#42):
 
 | Path | What | Use it |
@@ -22,7 +22,7 @@ It is released and installed exactly like Bluz, madash and peek-a-boo, through
 
 Needs Docker with Compose, and Python 3.10+ (Ubuntu 22.04's stock `python3` will do). On another machine, download
 `sb90-mirror-offline-<tag>.tar.gz` from this repo's
-[releases](https://github.com/System-B90/.github/releases) and carry it over.
+[releases](https://github.com/Ramot-systems-inc/.github/releases) and carry it over.
 Then:
 
 ```bash
@@ -49,7 +49,7 @@ plugins and docs. Download the newer offline bundle and run:
 
 Run the **Mirror release** workflow (`.github/workflows/mirror-release.yml`)
 from `main`. The tag defaults to today's date as `vYYYY.M.D`. It stages the
-site (`build_site.py`), builds and pushes `ghcr.io/system-b90/mirror/web:<tag>`,
+site (`build_site.py`), builds and pushes `ghcr.io/ramot-systems-inc/mirror/web:<tag>`,
 crafts the online/offline bundles with `actions/craft-release`, and publishes
 the GitHub release.
 
@@ -71,7 +71,7 @@ Pythons its own `Requires-Python` admits, so `bluz` (3.11+) gets no 3.10 set.
 To try a build locally:
 
 ```bash
-pip install "sb90-deploy[bundle]==0.6.0" --extra-index-url https://system-b90.github.io/.github/pypi/
+pip install "sb90-deploy[bundle]==0.6.0" --extra-index-url https://ramot-systems-inc.github.io/.github/pypi/
 python ops/mirror/build_site.py /tmp/mirror --tag v0.0.0
 docker build -t sb90-mirror:dev /tmp/mirror
 docker run --rm -p 8080:80 -e MIRROR_URL=http://localhost:8080 -v "$PWD/ssl:/etc/nginx/ssl:ro" sb90-mirror:dev

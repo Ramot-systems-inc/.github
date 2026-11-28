@@ -1,8 +1,8 @@
 {
   "name": "sb90-mirror",
-  "display_name": "System-B90 mirror",
+  "display_name": "Ramot Systems Inc. mirror",
   "env_prefix": "MIRROR",
-  "release_repo": "System-B90/.github",
+  "release_repo": "Ramot-systems-inc/.github",
   "roll": ["web"],
   "health": { "service": "web", "url": "http://127.0.0.1/healthz" },
   "containers": { "ui": "sb90-mirror-web", "proxy": "sb90-mirror-web" },

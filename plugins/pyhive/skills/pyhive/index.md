@@ -15,11 +15,11 @@ schedule and help requests.
 ## Install
 
 ```bash
-pip install PyHiveLMS --index-url https://system-b90.github.io/.github/pypi/
+pip install PyHiveLMS --index-url https://ramot-systems-inc.github.io/.github/pypi/
 pyhive version
 ```
 
-Each release is published to both PyPI (`pip install PyHiveLMS`) and the System-B90
+Each release is published to both PyPI (`pip install PyHiveLMS`) and the Ramot Systems Inc.
 package index above. Python 3.10 or newer.
 
 ## Try it
@@ -51,8 +51,8 @@ called `pyhive`. Install it one of two ways:
 pyhive docs install-skill
 
 # Or as a plugin, which also installs PyHive when it is missing:
-claude plugin marketplace add System-B90/.github
-claude plugin install pyhive@system-b90-marketplace
+claude plugin marketplace add Ramot-systems-inc/.github
+claude plugin install pyhive@ramot-systems-marketplace
 ```
 
 Without Claude Code, point an agent at `pyhive docs show skill`: it prints the

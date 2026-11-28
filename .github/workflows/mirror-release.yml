@@ -1,6 +1,6 @@
 name: Mirror release
 
-# Cuts a release of the System-B90 offline mirror (ops/mirror, #42): one nginx
+# Cuts a release of the Ramot Systems Inc. offline mirror (ops/mirror, #42): one nginx
 # image holding the pip index with every dependency, the docs sites and the
 # plugin marketplace, released as online/offline bundles the same way the apps
 # are, so an air-gapped host installs it with ./install.sh and upgrades with
@@ -13,14 +13,6 @@ on:
                 description: 'Release tag (semver; default vYYYY.M.D of today)'
                 required: false
                 default: ''
-            runner:
-                description: 'Runner environment to execute on'
-                required: false
-                default: 'self-hosted'
-                type: choice
-                options:
-                    - self-hosted
-                    - github-hosted
 
 concurrency:
     group: mirror-release
@@ -36,7 +28,7 @@ jobs:
     # no fork code reaches the pool.
     release:
         name: Build and release the mirror
-        runs-on: ${{ (inputs.runner == 'github-hosted' || vars.CI_RUNNER == 'github-hosted') && 'ubuntu-latest' || fromJSON('["self-hosted", "Linux"]') }}
+        runs-on: ubuntu-latest
         timeout-minutes: 60
 
         steps:
@@ -69,14 +61,14 @@ jobs:
               run: >-
                   python -m pip install --quiet --upgrade pip
                   "sb90-deploy[bundle]==0.6.0"
-                  --extra-index-url https://system-b90.github.io/.github/pypi/
+                  --extra-index-url https://ramot-systems-inc.github.io/.github/pypi/
 
             - name: Stage the site
               run: python ops/mirror/build_site.py "$RUNNER_TEMP/mirror" --tag "${{ steps.tag.outputs.tag }}"
 
             - name: Build and push the image
               env:
-                  IMAGE: ghcr.io/system-b90/mirror/web:${{ steps.tag.outputs.tag }}
+                  IMAGE: ghcr.io/ramot-systems-inc/mirror/web:${{ steps.tag.outputs.tag }}
               run: |
                   echo "${{ github.token }}" | docker login ghcr.io -u "${{ github.actor }}" --password-stdin
                   docker build --pull -t "$IMAGE" "$RUNNER_TEMP/mirror"
@@ -97,5 +89,5 @@ jobs:
                   TAG: ${{ steps.tag.outputs.tag }}
               run: |
                   gh release create "$TAG" --target "$GITHUB_SHA" --title "Mirror $TAG" \
-                      --notes "System-B90 offline mirror, a snapshot of main at $GITHUB_SHA. Air-gapped hosts: download sb90-mirror-offline-$TAG.tar.gz, extract, run ./install.sh (upgrade: ./update.sh --package <file>). See ops/mirror/README.md." \
+                      --notes "Ramot Systems Inc. offline mirror, a snapshot of main at $GITHUB_SHA. Air-gapped hosts: download sb90-mirror-offline-$TAG.tar.gz, extract, run ./install.sh (upgrade: ./update.sh --package <file>). See ops/mirror/README.md." \
                       "${{ steps.craft.outputs.online }}" "${{ steps.craft.outputs.offline }}"
