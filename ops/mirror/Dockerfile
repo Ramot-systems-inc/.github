@@ -1,4 +1,4 @@
-# System-B90 offline mirror (System-B90/.github#42). Built from the context
+# Ramot Systems Inc. offline mirror (Ramot-systems-inc/.github#42). Built from the context
 # ops/mirror/build_site.py stages, never from the repo root.
 FROM nginx:1.27.5-alpine
 

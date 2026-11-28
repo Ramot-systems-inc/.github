@@ -3,7 +3,7 @@
 # Name: ci-disk-reclaim.sh
 # Purpose: Keep the self-hosted CI host above a free-space floor by reclaiming
 #          regenerable Docker state. Installed after the third manual reclaim
-#          (System-B90/.github#19), where / reached 0 GB free and every
+#          (Ramot-systems-inc/.github#19), where / reached 0 GB free and every
 #          Hive-booting job in the org failed in `Set up Hive`.
 # Created: 2026-08-21
 # Author: Michael K. Steinberg
@@ -67,7 +67,7 @@ fi
 # accumulated forever. On 2026-09-03 that was ~47GB of the 455GB disk, with the
 # host at 8GB free and every Hive-booting job failing in `Set up Hive` while
 # this script reported "0B reclaimed, needs a human" each hour
-# (System-B90/.github#12).
+# (Ramot-systems-inc/.github#12).
 #
 # Two guards keep the original intent intact:
 #   - `dangling=true` is Docker's own "attached to no container, running or

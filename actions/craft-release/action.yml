@@ -1,7 +1,7 @@
 name: Craft release bundles
 description: >-
   Builds an app's online and offline release bundles with sb90-deploy
-  (System-B90/deploy-py): the app's deploy/app.json says which files ship; the
+  (Ramot-systems-inc/deploy-py): the app's deploy/app.json says which files ship; the
   images are read from its release compose file; the offline bundle vendors
   every wheel the bundle's bootstrap needs, for Linux and Windows. Replaces the
   hand-written "Prepare Workspace / Export Offline Images / Vendor wheels /
@@ -77,7 +77,7 @@ runs:
       run: >-
         python -m pip install --quiet --upgrade pip
         "sb90-deploy[bundle]==${{ inputs.sb90-deploy-version }}"
-        --extra-index-url https://system-b90.github.io/.github/pypi/
+        --extra-index-url https://ramot-systems-inc.github.io/.github/pypi/
 
     - name: Craft bundles
       id: craft

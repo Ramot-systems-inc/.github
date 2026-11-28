@@ -11,7 +11,7 @@ set -eu
 
 src=/srv/marketplace
 repo=/srv/git/marketplace.git
-pages=https://system-b90.github.io/.github
+pages=https://ramot-systems-inc.github.io/.github
 url="${MIRROR_URL:?MIRROR_URL is not set - run python3 bootstrap.py setup}"
 url="${url%/}"
 
@@ -26,8 +26,8 @@ git -C "$work" add -A
 # Fixed dates: the commit (and what `/plugin marketplace update` sees) changes
 # only when the plugins or the mirror's address do, not on every restart.
 GIT_AUTHOR_DATE=2000-01-01T00:00:00Z GIT_COMMITTER_DATE=2000-01-01T00:00:00Z \
-  git -C "$work" -c user.name="System-B90 mirror" -c user.email=mirror@localhost \
-  commit -q -m "System-B90 marketplace via $url"
+  git -C "$work" -c user.name="Ramot Systems Inc. mirror" -c user.email=mirror@localhost \
+  commit -q -m "Ramot Systems Inc. marketplace via $url"
 
 rm -rf "$repo"
 git clone -q --bare "$work" "$repo"

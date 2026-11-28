@@ -11,7 +11,7 @@ const { spawnSync } = require("child_process");
 const fs = require("fs");
 const path = require("path");
 
-const ORG_INDEX_URL = "https://system-b90.github.io/.github/pypi/";
+const ORG_INDEX_URL = "https://ramot-systems-inc.github.io/.github/pypi/";
 
 function commandExists() {
     const probe = spawnSync("bluz", ["--version"], { stdio: "ignore" });

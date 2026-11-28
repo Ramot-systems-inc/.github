@@ -8,7 +8,7 @@ A PEP 503 "simple" index for org packages that are not on PyPI
 Consume it from a `requirements.txt`:
 
 ```
---extra-index-url https://system-b90.github.io/.github/pypi/
+--extra-index-url https://ramot-systems-inc.github.io/.github/pypi/
 
 PyHiveLMS>=2.1.3
 ```
@@ -16,7 +16,7 @@ PyHiveLMS>=2.1.3
 Or for a one-off install:
 
 ```bash
-pip install --extra-index-url https://system-b90.github.io/.github/pypi/ PyHiveLMS
+pip install --extra-index-url https://ramot-systems-inc.github.io/.github/pypi/ PyHiveLMS
 ```
 
 ## Publishing a new version

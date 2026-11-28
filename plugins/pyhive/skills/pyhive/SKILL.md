@@ -36,7 +36,7 @@ EOF
 
 ```bash
 pyhive version            # installed? prints the PyHive version
-pip install PyHiveLMS --index-url https://system-b90.github.io/.github/pypi/   # if not
+pip install PyHiveLMS --index-url https://ramot-systems-inc.github.io/.github/pypi/   # if not
 ```
 
 ## Signing in without a browser

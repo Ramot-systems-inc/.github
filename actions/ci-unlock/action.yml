@@ -19,7 +19,7 @@ inputs:
   lock-repo:
     description: Repository (owner/name) holding the lock files.
     required: false
-    default: System-B90/.github
+    default: Ramot-systems-inc/.github
   lock-branch:
     description: Branch in lock-repo where lock files live.
     required: false

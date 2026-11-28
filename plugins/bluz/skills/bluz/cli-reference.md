@@ -337,7 +337,7 @@ bluz plugin install        # download from the instance, register + install via 
 
 ## Known server bugs (not CLI bugs — don't waste time debugging the CLI for these)
 
-None currently open. The two that used to live here — [#309](https://github.com/System-B90/Bluz/issues/309) (`weeks`/`days` list 500) and [#310](https://github.com/System-B90/Bluz/issues/310) (no parent id on gantt list/get) — are both fixed and closed. `weeks`/`days` now label by `number`/`dayIndex`, and parent ids are available via `bluz gantt <entity> list --with-parents`.
+None currently open. The two that used to live here — [#309](https://github.com/Ramot-systems-inc/Bluz/issues/309) (`weeks`/`days` list 500) and [#310](https://github.com/Ramot-systems-inc/Bluz/issues/310) (no parent id on gantt list/get) — are both fixed and closed. `weeks`/`days` now label by `number`/`dayIndex`, and parent ids are available via `bluz gantt <entity> list --with-parents`.
 
 If a command fails in a way that looks server-side, check the repo's open issues before assuming a CLI bug.
 

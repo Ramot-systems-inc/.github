@@ -2,21 +2,21 @@
 
 Claude Code plugin: teaches an agent to drive the `madash` CLI and auto-installs
 it if missing — **no source checkout required**. The app repo may be private;
-this plugin lives in the public `System-B90/.github` repo and
+this plugin lives in the public `Ramot-systems-inc/.github` repo and
 installs the CLI from the org's public pip index instead.
 
 ## Quick Start
 
 ```
-/plugin marketplace add System-B90/.github
-/plugin install madash@system-b90-marketplace
+/plugin marketplace add Ramot-systems-inc/.github
+/plugin install madash@ramot-systems-marketplace
 ```
 
-(`system-b90-marketplace` is the marketplace name from the repo-root
+(`ramot-systems-marketplace` is the marketplace name from the repo-root
 `.claude-plugin/marketplace.json` — not the plugin name.)
 
 On the next session start, the plugin checks whether `madash` is on PATH and
-installs it from `https://system-b90.github.io/.github/pypi/` (as an extra
+installs it from `https://ramot-systems-inc.github.io/.github/pypi/` (as an extra
 index — the CLI's dependencies come from PyPI)
 if it isn't — no auth, no clone.
 
@@ -39,5 +39,5 @@ the app's first release tag after the CLI landed.
 ## Uninstall
 
 ```
-/plugin uninstall madash@system-b90-marketplace
+/plugin uninstall madash@ramot-systems-marketplace
 ```

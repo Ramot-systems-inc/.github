@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Issue a dev TLS leaf cert signed by the System-B90 Dev Root CA.
+# Issue a dev TLS leaf cert signed by the Ramot Systems Inc. Dev Root CA.
 #
 # Usage: issue-cert.sh <name> <common-name> <SAN list> [ca-key] [out-dir]
 #   issue-cert.sh madash madash.localhost "DNS:madash.localhost,DNS:localhost,IP:127.0.0.1,IP:::1"
@@ -32,7 +32,7 @@ EOF
 (
     cd "$tmp"
     openssl ecparam -name prime256v1 -genkey -noout -out key
-    MSYS_NO_PATHCONV=1 openssl req -new -key key -subj "/O=System-B90/OU=Development/CN=$cn" -out csr
+    MSYS_NO_PATHCONV=1 openssl req -new -key key -subj "/O=Ramot-systems-inc/OU=Development/CN=$cn" -out csr
 )
 mv "$tmp/key" "$out/$name.key"
 openssl x509 -req -in "$tmp/csr" -CA "$ca_crt" -CAkey "$ca_key" -set_serial "0x$(openssl rand -hex 16)" \

@@ -1,6 +1,6 @@
 """
 Name: setup.py
-Purpose: Interactive wizard that writes the System-B90 mirror's .env and
+Purpose: Interactive wizard that writes the Ramot Systems Inc. mirror's .env and
     issues its TLS certificate.
 Created: 2026-10-27
 Author: Michael K. Steinberg

@@ -1,6 +1,6 @@
 name: Issue dev TLS cert
 
-# Signs a dev leaf cert with the System-B90 Dev Root CA. The CA key lives only in
+# Signs a dev leaf cert with the Ramot Systems Inc. Dev Root CA. The CA key lives only in
 # the SB90_DEV_ROOT_CA_KEY secret. Output is a workflow artifact holding the leaf
 # key — dev-only material, never use it for anything reachable from outside.
 on:
@@ -15,21 +15,13 @@ on:
             san:
                 description: SAN list (e.g. DNS:madash.localhost,DNS:localhost,IP:127.0.0.1,IP:::1)
                 required: true
-            runner:
-                description: 'Runner environment to execute on'
-                required: false
-                default: 'self-hosted'
-                type: choice
-                options:
-                    - self-hosted
-                    - github-hosted
 
 permissions:
     contents: read
 
 jobs:
     issue:
-        runs-on: ${{ (inputs.runner == 'github-hosted' || vars.CI_RUNNER == 'github-hosted') && 'ubuntu-latest' || fromJSON('["self-hosted", "Linux"]') }}
+        runs-on: ubuntu-latest
         steps:
             - uses: actions/checkout@v7
             - name: Sign leaf cert

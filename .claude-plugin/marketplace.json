@@ -1,9 +1,9 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
-  "name": "system-b90-marketplace",
-  "description": "System-B90 org plugins and tools for Claude Code",
+  "name": "ramot-systems-marketplace",
+  "description": "Ramot Systems Inc. org plugins and tools for Claude Code",
   "owner": {
-    "name": "System-B90"
+    "name": "Ramot Systems Inc."
   },
   "plugins": [
     {

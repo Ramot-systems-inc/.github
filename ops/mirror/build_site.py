@@ -1,7 +1,7 @@
 """
 Name: build_site.py
-Purpose: Stages the Docker build context of the System-B90 offline mirror
-         (System-B90/.github#42): the org pip index plus the dependency closure
+Purpose: Stages the Docker build context of the Ramot Systems Inc. offline mirror
+         (Ramot-systems-inc/.github#42): the org pip index plus the dependency closure
          of every package on it, the docs sites, and the plugin marketplace.
          The Dockerfile beside this script bakes the result into one nginx
          image. See README.md.
@@ -27,7 +27,7 @@ HERE = Path(__file__).resolve().parent
 # Every published page and plugin points here. nginx rewrites it to the
 # mirror's own address on the way out (nginx.conf), and 40-marketplace.sh does
 # the same inside the marketplace git repo, so neither is rewritten at build.
-PAGES_URL = "https://system-b90.github.io/.github"
+PAGES_URL = "https://ramot-systems-inc.github.io/.github"
 DOC_SITES = ("bluz", "pyhive")
 PYPI_TOOLING = {"README.md", "generate_index.py"}
 CONTEXT_FILES = ("Dockerfile", "nginx.conf", "40-marketplace.sh")
@@ -182,11 +182,11 @@ def landing_page(tag: str, projects: list[str], docs: list[str]) -> str:
     doc_links = "".join(f'<li><a href="{d}/">{d}</a></li>' for d in docs)
     return f"""<!DOCTYPE html>
 <html lang="en">
-<head><meta charset="utf-8"><title>System-B90 mirror</title>
+<head><meta charset="utf-8"><title>Ramot Systems Inc. mirror</title>
 <style>body{{font-family:system-ui,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem;line-height:1.5}}
 pre{{background:#f4f4f4;padding:.75rem;overflow-x:auto}}</style></head>
 <body>
-<h1>System-B90 mirror</h1>
+<h1>Ramot Systems Inc. mirror</h1>
 <p>Offline copy of the org's pip index, Claude Code plugins and docs. Release <code>{html.escape(tag)}</code>.</p>
 
 <h2>Trust this mirror</h2>
@@ -204,7 +204,7 @@ pip config set global.cert C:\\path\\to\\ca.crt</pre>
 
 <h2>Claude Code plugins</h2>
 <pre>/plugin marketplace add {PAGES_URL}/marketplace.git
-/plugin install bluz@system-b90-marketplace</pre>
+/plugin install bluz@ramot-systems-marketplace</pre>
 
 <h2>Docs</h2>
 <ul>{doc_links}</ul>
