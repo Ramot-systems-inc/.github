@@ -30,8 +30,8 @@ PROJECT=hive
 BASELINE_DB=hive_ci_baseline
 
 # Private image tags the instance runs from (see pin_images). The stack's own
-# hive/*:latest tags are shared with setup-hive on the same Docker daemon, which
-# re-points them whenever pyhive's hive-stack moves to a newer Hive.
+# hive/*:$HIVE_VERSION tags are shared with setup-hive on the same Docker daemon,
+# which re-points them whenever pyhive's hive-stack moves to a newer Hive.
 PIN_FILE=docker-compose.pin.yaml
 
 compose() {
@@ -43,7 +43,15 @@ psql_admin() { compose exec -T database psql -v ON_ERROR_STOP=1 -U root -d postg
 # Root inside a throwaway container, for files owned by container uids (the
 # runner user has no passwordless sudo). Uses a Hive image so nothing extra is
 # pulled — pulls from an SSH session can trip Docker Desktop's cred helper.
-as_root() { docker run --rm -v "$1" --entrypoint sh hive/redis:latest -c "$2"; }
+# Whichever redis tag is on the host: the stack's tag follows its HIVE_VERSION
+# (8.0.5, not latest), and the pins are hive-shared/*:<sha>. awk reads all of
+# docker's output so pipefail never sees a SIGPIPE.
+helper_image() {
+  docker image ls --format '{{.Repository}}:{{.Tag}}' |
+    awk '/^(hive|hive-shared)\/redis:/ && !/:<none>$/ && !found { print; found = 1 }
+         END { if (!found) print "hive/redis:latest" }'
+}
+as_root() { docker run --rm -v "$1" --entrypoint sh "$(helper_image)" -c "$2"; }
 log() { echo "[hive-shared] $*"; }
 
 wait_db() {
