@@ -596,8 +596,8 @@ runs:
     # rebuild — `docker load`/`docker pull` restore images, not layer cache).
     #
     # CI adaptations vs `manage_hive.py init`:
-    #  * build_deps first on a build-mode miss — prod's update skips it, but a
-    #    source build needs the base images (hive/*-base) built.
+    #  * on a build-mode miss, build the base images (hive/*-base) and then
+    #    the app images the way Hive's release does — prod mode won't build.
     #  * createsuperuser --noinput — init's is interactive and hangs.
     #  * dev-only `frontend yarn`/`dummy_db` omitted — prod serves a pre-built
     #    frontend and consumers seed Hive via pyhive.
@@ -647,8 +647,11 @@ runs:
           echo "Reusing cached Hive images — skipping build."
         else
           echo "No Hive image cache — building from source."
-          python3 manage_hive.py build_deps
-          $compose build
+          # Hive's release build (scripts/build_release.py): base images, then
+          # the runtime compose plus docker-compose.build.yaml.
+          # `manage_hive.py build_deps` refuses in prod mode.
+          docker compose --env-file .env.defaults -f docker-compose-dependencies.yaml build
+          docker compose --env-file .env.defaults -f docker-compose.yaml -f docker-compose.build.yaml build
           # Build cache/dangling layers from compiling nginx/frontend/core
           # from source aren't needed once the final images exist, and
           # `docker save` below needs roughly another full copy's worth of
