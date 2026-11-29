@@ -198,13 +198,28 @@ from pyhive.types import Assignment, AssignmentStatusEnum, ClearanceEnum, Subjec
 | `Module`     | `get_exercises()`, `get_exercise(name)`, `create_exercise(...)`, `delete()`, `.parent_subject`   |
 | `Exercise`   | `get_assignments()`, `save()`, `notify_students()`, `delete()`, `.parent_module`, `.parent_subject` |
 | `Assignment` | `get_responses()`, `.user`, `.checker`, `.exercise`                                              |
-| `AssignmentResponse` | `iter_contents()`, `.user`, `.assignment`                                                |
+| `AssignmentResponse` | `iter_contents()`, `.contents`, `.fields`, `.user`, `.assignment`                        |
+| `AssignmentResponseContent` | `.field`, `.content`, `.raw_content`, `.assignment_response`                      |
 | `User`       | `get_assignments()`, `update()`, `set_queue(q)`, `set_queues(...)`, `delete()`, `.mentor`, `.mentees`, `.classes`, `.program`, `.queue`, `.user_queue`, `.override_queue`, `.current_assignment` |
 | `Class`      | `update()`, `delete()`, `set_queue(q)`, `set_lesson(l)`, `.users`, `.program`                    |
 | `Lesson`     | `get_rules()`, `.module`                                                                         |
 | `Queue`      | `get_items()`, `add_item(...)`, `update(...)`, `duplicate(name)`, `delete()`, `.user`, `.module`, `.subject`, `.program` |
 | `QueueItem`  | `update(...)`, `move(n)`, `expand()`, `delete()`, `.exercise`, `.nested_queue`, `.order`, `.queue_rule` |
 | `Help`       | `delete()`, `.user`, `.checker`, `.for_exercise`                                                 |
+
+Form answers: each of a response's `contents` answers one form field.
+`content.content` is the value by the field's type: an `int` for a number, the
+choice's text for a single choice, a list of texts for a multiple choice
+(`raw_content` is what Hive stored, choice indexes as `"0,2"`). A value the
+field no longer describes, such as a choice index past choices staff since
+removed, is returned as stored. A response looks up its exercise's fields once
+for all its contents:
+
+```python
+for assignment in client.get_assignments(exercise__id=exercise.id, user__id__in=student_ids):
+    for response in assignment.get_responses():
+        answers = {c.field.name: c.content for c in response.contents}
+```
 
 Common enums: `ClearanceEnum` (`HANICH` = student, `CHECKER`, `SEGEL` = staff,
 `ADMIN`), `AssignmentStatusEnum` (`NEW`, `WORK_IN_PROGRESS`, `REDO`,
