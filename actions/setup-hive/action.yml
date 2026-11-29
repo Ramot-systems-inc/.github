@@ -17,17 +17,17 @@ inputs:
       within the same org — falls back to github.token if omitted, which
       only works if pyhive-repo is public or this repo has been granted
       explicit read access to it.
-      Pass the repo's secret, e.g. secrets.SYSTEM_B90_READ.
+      Pass the repo's secret, e.g. secrets.RAMOT_CI_TOKEN.
     required: false
     default: ""
   hive-repo:
     description: Hive repository (owner/name). Build mode only.
     required: false
-    default: hivelms/Hive
+    default: Ramot-systems-inc/Hive
   hive-ref:
-    description: Hive branch/ref to check out (build mode) or match in pyhive's hive-stack (registry mode).
+    description: Hive branch to check out. Build mode only; registry mode uses whatever pyhive's hive-stack/ was published from.
     required: false
-    default: feature/sso
+    default: master
   hive-path:
     description: Directory (relative to the workspace) to check Hive out into.
     required: false
@@ -39,8 +39,8 @@ inputs:
   hive-host-ip:
     description: >-
       Loopback address Hive's nginx publishes on, and therefore what
-      hive-hostname must resolve to on the runner. Matches the bind address in
-      pyhive's hive-stack/docker-compose.yaml; Hive keeps its own alias so a
+      hive-hostname must resolve to on the runner. Matches HIVE_BIND_ADDRESS in
+      pyhive's hive-stack/.env (build mode writes it into Hive's .env); Hive keeps its own alias so a
       co-located consumer (Bluz on 127.0.0.3) does not collide with it on
       :80/:443.
     required: false
@@ -52,17 +52,17 @@ inputs:
     required: false
     default: ""
   python-version:
-    description: Python version to set up (build mode only — Hive's manage script needs it).
+    description: Python version to set up (build mode only — Hive's setup and manage scripts need it).
     required: false
-    default: "3.11"
+    default: "3.13"
   image-source:
     description: >-
-      Where Hive runtime images come from. "build" clones hivelms/Hive
+      Where Hive runtime images come from. "build" clones hive-repo
       (private, needs hive-token) and builds from source, caching the built
       images keyed on the Hive commit SHA. "registry" (recommended) pulls
       prebuilt images published by pyhive-repo's "Publish Hive Images"
       workflow, and reads the matching docker-compose.yaml/.env from that
-      same repo's public hive-stack/ directory — no token needed at all.
+      same repo's hive-stack/ directory.
     required: false
     default: build
   pyhive-repo:
@@ -450,6 +450,31 @@ runs:
       working-directory: ${{ inputs.hive-path }}
       run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 
+    # Hive keeps no .env in git; compose needs one. Write it the way Hive's own
+    # CI does (stock values, fresh secrets), as pyhive's "Publish Hive Images"
+    # does for registry mode's hive-stack/.env.
+    - name: Write Hive .env (build mode)
+      if: inputs.image-source == 'build'
+      shell: bash
+      working-directory: ${{ inputs.hive-path }}
+      env:
+        HIVE_BIND_ADDRESS: ${{ inputs.hive-host-ip }}
+      run: |
+        pip install --quiet -r requirements-setup.txt
+        python setup_hive.py --non-interactive
+        # Fold the wizard's .env.override (the OIDC signing key) into .env:
+        # "Build & Initialize Hive" below rewrites .env.override.
+        if [ -f .env.override ]; then
+          keys=$(cut -d= -f1 .env.override | paste -sd'|')
+          grep -vE "^(${keys})=" .env > .env.merged
+          cat .env.override >> .env.merged
+          mv .env.merged .env
+          rm .env.override
+        fi
+        sed -i "s/^HIVE_BIND_ADDRESS=.*/HIVE_BIND_ADDRESS=${HIVE_BIND_ADDRESS}/" .env
+        grep -qx "HIVE_BIND_ADDRESS=${HIVE_BIND_ADDRESS}" .env \
+          || { echo "::error::Could not set HIVE_BIND_ADDRESS in Hive's .env"; exit 1; }
+
     # Appending blindly is fine on a throwaway VM, but a self-hosted box keeps
     # /etc/hosts across runs — an unconditional append grows the file by a few
     # lines on every single CI run, forever. Add each mapping only if the exact
@@ -571,14 +596,14 @@ runs:
     # rebuild — `docker load`/`docker pull` restore images, not layer cache).
     #
     # CI adaptations vs `manage_hive.py init`:
-    #  * build_deps first on a build-mode miss — prod's update skips it, but a
-    #    source build needs the base images (hive/*-base) built.
+    #  * on a build-mode miss, build the base images (hive/*-base) and then
+    #    the app images the way Hive's release does — prod mode won't build.
     #  * createsuperuser --noinput — init's is interactive and hangs.
     #  * dev-only `frontend yarn`/`dummy_db` omitted — prod serves a pre-built
     #    frontend and consumers seed Hive via pyhive.
     # Prod omits the dev override, so pin -f docker-compose.yaml. Hive's
-    # committed .env sets HIVE_HOSTNAME_PLAIN=hive.org, ships sample SSL keys,
-    # and its nginx publishes 80/443.
+    # generated .env sets HIVE_HOSTNAME_PLAIN=hive.org, Hive ships sample SSL
+    # keys, and its nginx publishes 80/443 on HIVE_BIND_ADDRESS.
     - name: Build & Initialize Hive
       shell: bash
       working-directory: ${{ inputs.hive-path }}
@@ -587,7 +612,7 @@ runs:
         HIVE_CACHE_HIT: ${{ steps.hive_images_cache.outputs.cache-hit }}
         DB_WAIT_ATTEMPTS: ${{ inputs.db-wait-attempts }}
       run: |
-        # Cap Hive's prod resource footprint for CI. Hive's committed .env
+        # Cap Hive's prod resource footprint for CI. Hive's .env
         # sets HIVE_CORE_WORKERS=10 × HIVE_CORE_THREADS=8 gunicorn workers,
         # which on a 2-vCPU runner starves the consumer app's build/runtime
         # (OOM/crash-loop → never ready). docker-compose.yaml loads
@@ -622,8 +647,11 @@ runs:
           echo "Reusing cached Hive images — skipping build."
         else
           echo "No Hive image cache — building from source."
-          python3 manage_hive.py build_deps
-          $compose build
+          # Hive's release build (scripts/build_release.py): base images, then
+          # the runtime compose plus docker-compose.build.yaml.
+          # `manage_hive.py build_deps` refuses in prod mode.
+          docker compose --env-file .env.defaults -f docker-compose-dependencies.yaml build
+          docker compose --env-file .env.defaults -f docker-compose.yaml -f docker-compose.build.yaml build
           # Build cache/dangling layers from compiling nginx/frontend/core
           # from source aren't needed once the final images exist, and
           # `docker save` below needs roughly another full copy's worth of
