@@ -15,12 +15,11 @@ schedule and help requests.
 ## Install
 
 ```bash
-pip install PyHiveLMS --index-url https://ramot-systems-inc.github.io/.github/pypi/
+pip install PyHiveLMS
 pyhive version
 ```
 
-Each release is published to both PyPI (`pip install PyHiveLMS`) and the System-B90
-package index above. Python 3.10 or newer.
+Releases are published to [PyPI](https://pypi.org/project/PyHiveLMS/). Python 3.10 or newer.
 
 ## Try it
 

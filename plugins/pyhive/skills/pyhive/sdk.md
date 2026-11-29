@@ -17,13 +17,9 @@ with HiveClient.from_sso("https://hive.org") as client:
 ## Install
 
 ```bash
-pip install PyHiveLMS --index-url https://ramot-systems-inc.github.io/.github/pypi/
+pip install PyHiveLMS
 ```
 
-To skip `--index-url` from now on:
-`pip config set global.extra-index-url https://ramot-systems-inc.github.io/.github/pypi/`.
-In a `requirements.txt`, put
-`--extra-index-url https://ramot-systems-inc.github.io/.github/pypi/` above `PyHiveLMS`.
 Python 3.10 or newer.
 
 ## Connecting
