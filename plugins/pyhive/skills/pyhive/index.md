@@ -50,8 +50,8 @@ called `pyhive`. Install it one of two ways:
 pyhive docs install-skill
 
 # Or as a plugin, which also installs PyHive when it is missing:
-claude plugin marketplace add System-B90/.github
-claude plugin install pyhive@system-b90-marketplace
+claude plugin marketplace add Ramot-systems-inc/.github
+claude plugin install pyhive@ramot-systems-marketplace
 ```
 
 Without Claude Code, point an agent at `pyhive docs show skill`: it prints the
