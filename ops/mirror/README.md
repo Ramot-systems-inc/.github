@@ -82,7 +82,7 @@ import ensure_certificate as e; e('ssl', 'localhost')"` makes a pair.
 
 ## Not mirrored
 
-- **npm packages** (`@system-b90/*` on GitHub Packages). They need a registry
+- **npm packages** (`@ramot-systems-inc/*` on GitHub Packages). They need a registry
   that speaks npm's API (e.g. Verdaccio), not static files.
 - **The apps themselves.** Bluz, madash and peek-a-boo already ship their own
   offline bundles.
