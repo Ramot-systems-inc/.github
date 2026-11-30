@@ -8,7 +8,7 @@
 
 > **useReadOnlyHint**(): `string`
 
-Defined in: [ui/src/components/base/IterationProvider.tsx:49](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/base/IterationProvider.tsx#L49)
+Defined in: [ui/src/components/base/IterationProvider.tsx:49](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/base/IterationProvider.tsx#L49)
 
 Tooltip for a write control disabled as read-only. Reads only the auth
 context (optional), so leaf menus need no IterationProvider above them.

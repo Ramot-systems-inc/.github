@@ -8,7 +8,7 @@
 
 > **CutPlanReport** = `object`
 
-Defined in: [ui/src/api-shared/gantt/cut-planner.ts:275](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/gantt/cut-planner.ts#L275)
+Defined in: [ui/src/api-shared/gantt/cut-planner.ts:275](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/gantt/cut-planner.ts#L275)
 
 Everything the balancer and the break pass did, for the preview and dialog.
 
@@ -18,7 +18,7 @@ Everything the balancer and the break pass did, for the preview and dialog.
 
 > **breaks**: [`GeneratedBreak`](../../cut-breaks/type-aliases/GeneratedBreak.md) & `object`[]
 
-Defined in: [ui/src/api-shared/gantt/cut-planner.ts:283](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/gantt/cut-planner.ts#L283)
+Defined in: [ui/src/api-shared/gantt/cut-planner.ts:283](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/gantt/cut-planner.ts#L283)
 
 Breaks the post-pass inserted, keyed to the day they landed on.
 
@@ -28,7 +28,7 @@ Breaks the post-pass inserted, keyed to the day they landed on.
 
 > **constraintProposals**: [`ConstraintMoveProposal`](../../cut-constraints/type-aliases/ConstraintMoveProposal.md)[]
 
-Defined in: [ui/src/api-shared/gantt/cut-planner.ts:285](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/gantt/cut-planner.ts#L285)
+Defined in: [ui/src/api-shared/gantt/cut-planner.ts:285](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/gantt/cut-planner.ts#L285)
 
 Cross-day moves the constraint solver would like to make.
 
@@ -38,7 +38,7 @@ Cross-day moves the constraint solver would like to make.
 
 > **constraintViolations**: [`ConstraintViolation`](../../cut-constraints/type-aliases/ConstraintViolation.md)[]
 
-Defined in: [ui/src/api-shared/gantt/cut-planner.ts:287](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/gantt/cut-planner.ts#L287)
+Defined in: [ui/src/api-shared/gantt/cut-planner.ts:287](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/gantt/cut-planner.ts#L287)
 
 Constraints no legal placement satisfies.
 
@@ -48,7 +48,7 @@ Constraints no legal placement satisfies.
 
 > **decisions**: [`CutDecision`](CutDecision.md)[]
 
-Defined in: [ui/src/api-shared/gantt/cut-planner.ts:289](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/gantt/cut-planner.ts#L289)
+Defined in: [ui/src/api-shared/gantt/cut-planner.ts:289](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/gantt/cut-planner.ts#L289)
 
 Open questions for the dialog, in the order they should be asked.
 
@@ -58,7 +58,7 @@ Open questions for the dialog, in the order they should be asked.
 
 > **moves**: [`SpillMove`](../../cut-balancer/type-aliases/SpillMove.md)[]
 
-Defined in: [ui/src/api-shared/gantt/cut-planner.ts:277](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/gantt/cut-planner.ts#L277)
+Defined in: [ui/src/api-shared/gantt/cut-planner.ts:277](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/gantt/cut-planner.ts#L277)
 
 Occurrences the balancer relocated to a later day in the same week.
 
@@ -68,7 +68,7 @@ Occurrences the balancer relocated to a later day in the same week.
 
 > **overflows**: [`WeekOverflow`](../../cut-balancer/type-aliases/WeekOverflow.md)[]
 
-Defined in: [ui/src/api-shared/gantt/cut-planner.ts:281](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/gantt/cut-planner.ts#L281)
+Defined in: [ui/src/api-shared/gantt/cut-planner.ts:281](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/gantt/cut-planner.ts#L281)
 
 Weeks that still exceed their working hours after balancing.
 
@@ -78,6 +78,6 @@ Weeks that still exceed their working hours after balancing.
 
 > **spills**: [`CutSpillDetail`](CutSpillDetail.md)[]
 
-Defined in: [ui/src/api-shared/gantt/cut-planner.ts:279](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/gantt/cut-planner.ts#L279)
+Defined in: [ui/src/api-shared/gantt/cut-planner.ts:279](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/gantt/cut-planner.ts#L279)
 
 The same relocations, resolved to titles and dates for display.

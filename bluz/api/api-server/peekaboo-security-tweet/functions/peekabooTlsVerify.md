@@ -8,7 +8,7 @@
 
 > **peekabooTlsVerify**(`value?`): `boolean`
 
-Defined in: [ui/src/api-server/peekaboo-security-tweet.ts:26](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-server/peekaboo-security-tweet.ts#L26)
+Defined in: [ui/src/api-server/peekaboo-security-tweet.ts:26](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/peekaboo-security-tweet.ts#L26)
 
 Peek-a-Boo usually sits behind an internal, self-signed certificate, and an
 alert that dies on a TLS handshake is worse than none: certificate checks

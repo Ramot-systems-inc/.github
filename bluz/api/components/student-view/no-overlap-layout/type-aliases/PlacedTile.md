@@ -8,7 +8,7 @@
 
 > **PlacedTile**\<`TEvent`\> = `object`
 
-Defined in: [ui/src/components/student-view/no-overlap-layout.ts:78](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/student-view/no-overlap-layout.ts#L78)
+Defined in: [ui/src/components/student-view/no-overlap-layout.ts:78](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/student-view/no-overlap-layout.ts#L78)
 
 Side-by-side day layout shared by the staff calendar and the student board
 (#1031), which never draws one tile over another.
@@ -38,7 +38,7 @@ over neighbouring columns it has to itself.
 
 > **column**: `number`
 
-Defined in: [ui/src/components/student-view/no-overlap-layout.ts:82](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/student-view/no-overlap-layout.ts#L82)
+Defined in: [ui/src/components/student-view/no-overlap-layout.ts:82](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/student-view/no-overlap-layout.ts#L82)
 
 ***
 
@@ -46,7 +46,7 @@ Defined in: [ui/src/components/student-view/no-overlap-layout.ts:82](https://git
 
 > **event**: `TEvent`
 
-Defined in: [ui/src/components/student-view/no-overlap-layout.ts:79](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/student-view/no-overlap-layout.ts#L79)
+Defined in: [ui/src/components/student-view/no-overlap-layout.ts:79](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/student-view/no-overlap-layout.ts#L79)
 
 ***
 
@@ -54,7 +54,7 @@ Defined in: [ui/src/components/student-view/no-overlap-layout.ts:79](https://git
 
 > **geometry**: `object`
 
-Defined in: [ui/src/components/student-view/no-overlap-layout.ts:81](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/student-view/no-overlap-layout.ts#L81)
+Defined in: [ui/src/components/student-view/no-overlap-layout.ts:81](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/student-view/no-overlap-layout.ts#L81)
 
 All percentages of the day column.
 

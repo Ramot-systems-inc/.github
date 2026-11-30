@@ -8,6 +8,6 @@
 
 > **DailyPrayer** = [`ARVIT`](../../event/enumerations/PrayerType.md#arvit) \| [`MINCHA`](../../event/enumerations/PrayerType.md#mincha) \| [`SHACHARIT`](../../event/enumerations/PrayerType.md#shacharit)
 
-Defined in: [ui/src/api-shared/types/prayer-windows.ts:6](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/prayer-windows.ts#L6)
+Defined in: [ui/src/api-shared/types/prayer-windows.ts:6](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/prayer-windows.ts#L6)
 
 The three daily prayers; the other prayer types are hand-made events only.

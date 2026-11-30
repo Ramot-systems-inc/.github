@@ -8,7 +8,7 @@
 
 > `const` **GET**: (`request`, `context?`) => `Promise`\<`Response`\>
 
-Defined in: [ui/src/app/api/week-templates/links/route.ts:23](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/app/api/week-templates/links/route.ts#L23)
+Defined in: [ui/src/app/api/week-templates/links/route.ts:23](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/app/api/week-templates/links/route.ts#L23)
 
 GET /api/week-templates/links?week=YYYY-MM-DD — the template the week is
 linked to (#997). Read-only, so a past iteration (`?it=`) may be asked too.

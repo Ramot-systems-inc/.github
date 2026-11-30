@@ -6,11 +6,11 @@
 
 # Class: HiveClient
 
-Defined in: [ui/src/api-server/hive/client.ts:33](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-server/hive/client.ts#L33)
+Defined in: [ui/src/api-server/hive/client.ts:33](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/hive/client.ts#L33)
 
 Bluz's Hive client: the request core (token refresh, 401 retry, 500
 backoff, network-error classification, users/classes, lessons and lesson
-rules, subjects, modules) lives in `@system-b90/hive-core`; this subclass
+rules, subjects, modules) lives in `@ramot-systems-inc/hive-core`; this subclass
 adds rooms, a cached student-group list and clearing a group's lesson.
 
 ## Extends
@@ -23,7 +23,7 @@ adds rooms, a cached student-group list and clearing a group's lesson.
 
 > **new HiveClient**(`accessToken`, `refreshToken?`, `hiveBaseUrl?`): `HiveClient`
 
-Defined in: node\_modules/@system-b90/hive-core/dist/client.d.ts:173
+Defined in: node\_modules/@ramot-systems-inc/hive-core/dist/client.d.ts:173
 
 #### Parameters
 
@@ -53,7 +53,7 @@ Defined in: node\_modules/@system-b90/hive-core/dist/client.d.ts:173
 
 > **clearClassLesson**(`classId`): `Promise`\<`void`\>
 
-Defined in: [ui/src/api-server/hive/client.ts:117](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-server/hive/client.ts#L117)
+Defined in: [ui/src/api-server/hive/client.ts:117](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/hive/client.ts#L117)
 
 #### Parameters
 
@@ -71,10 +71,10 @@ Defined in: [ui/src/api-server/hive/client.ts:117](https://github.com/System-B90
 
 > **currentAccessToken**(): `string`
 
-Defined in: [ui/src/api-server/hive/client.ts:112](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-server/hive/client.ts#L112)
+Defined in: [ui/src/api-server/hive/client.ts:112](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/hive/client.ts#L112)
 
 The access token this client currently holds, for calling another
-System-B90 app (Peek-a-Boo) that checks it against Hive.
+Ramot Systems app (Peek-a-Boo) that checks it against Hive.
 
 #### Returns
 
@@ -86,7 +86,7 @@ System-B90 app (Peek-a-Boo) that checks it against Hive.
 
 > **getClasses**(): `Promise`\<`Class`[]\>
 
-Defined in: [ui/src/api-server/hive/client.ts:41](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-server/hive/client.ts#L41)
+Defined in: [ui/src/api-server/hive/client.ts:41](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/hive/client.ts#L41)
 
 Student groups change rarely and Bluz never writes them, yet every cut,
 activation tick and feed fetches them: share one request per Hive instance
@@ -107,7 +107,7 @@ the in-flight request; a failure is dropped so the next call retries.
 
 > **getEventCategories**(): `Promise`\<[`HiveEventCategory`](../type-aliases/HiveEventCategory.md)[]\>
 
-Defined in: [ui/src/api-server/hive/client.ts:95](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-server/hive/client.ts#L95)
+Defined in: [ui/src/api-server/hive/client.ts:95](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/hive/client.ts#L95)
 
 Hive's schedule event categories (Segel clearance reads them).
 
@@ -121,7 +121,7 @@ Hive's schedule event categories (Segel clearance reads them).
 
 > **getOwnVisibleStudentGroups**(): `Promise`\<`Class`[]\>
 
-Defined in: [ui/src/api-server/hive/client.ts:80](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-server/hive/client.ts#L80)
+Defined in: [ui/src/api-server/hive/client.ts:80](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/hive/client.ts#L80)
 
 The student groups *this caller's* Hive permissions let them list,
 bypassing the shared cache in both directions: a restricted view (a
@@ -138,7 +138,7 @@ callers read, nor may it be served a broader view another caller filled.
 
 > **getRooms**(): `Promise`\<[`HiveRoom`](../../../../api-shared/types/room/type-aliases/HiveRoom.md)[]\>
 
-Defined in: [ui/src/api-server/hive/client.ts:85](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-server/hive/client.ts#L85)
+Defined in: [ui/src/api-server/hive/client.ts:85](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/hive/client.ts#L85)
 
 #### Returns
 
@@ -150,7 +150,7 @@ Defined in: [ui/src/api-server/hive/client.ts:85](https://github.com/System-B90/
 
 > **refreshClasses**(): `Promise`\<`Class`[]\>
 
-Defined in: [ui/src/api-server/hive/client.ts:68](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-server/hive/client.ts#L68)
+Defined in: [ui/src/api-server/hive/client.ts:68](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/hive/client.ts#L68)
 
 Drops this Hive's cached student groups and fetches them again, for a
 caller that just missed a group that may have been created since the

@@ -8,7 +8,7 @@
 
 > **ShuffleAlignmentRequest** = `object`
 
-Defined in: [ui/src/api-shared/shuffle-alignment.ts:240](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/shuffle-alignment.ts#L240)
+Defined in: [ui/src/api-shared/shuffle-alignment.ts:240](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/shuffle-alignment.ts#L240)
 
 Body of `POST /api/calendar/validate/shuffle-alignment`: one source.
 
@@ -18,7 +18,7 @@ Body of `POST /api/calendar/validate/shuffle-alignment`: one source.
 
 > `optional` **draftId?**: `string`
 
-Defined in: [ui/src/api-shared/shuffle-alignment.ts:243](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/shuffle-alignment.ts#L243)
+Defined in: [ui/src/api-shared/shuffle-alignment.ts:243](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/shuffle-alignment.ts#L243)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [ui/src/api-shared/shuffle-alignment.ts:243](https://github.com/Syst
 
 > `optional` **end?**: `string`
 
-Defined in: [ui/src/api-shared/shuffle-alignment.ts:242](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/shuffle-alignment.ts#L242)
+Defined in: [ui/src/api-shared/shuffle-alignment.ts:242](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/shuffle-alignment.ts#L242)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [ui/src/api-shared/shuffle-alignment.ts:242](https://github.com/Syst
 
 > `optional` **events?**: [`DbEventDocument`](../../types/event/type-aliases/DbEventDocument.md)[]
 
-Defined in: [ui/src/api-shared/shuffle-alignment.ts:244](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/shuffle-alignment.ts#L244)
+Defined in: [ui/src/api-shared/shuffle-alignment.ts:244](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/shuffle-alignment.ts#L244)
 
 ***
 
@@ -42,4 +42,4 @@ Defined in: [ui/src/api-shared/shuffle-alignment.ts:244](https://github.com/Syst
 
 > `optional` **start?**: `string`
 
-Defined in: [ui/src/api-shared/shuffle-alignment.ts:241](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/shuffle-alignment.ts#L241)
+Defined in: [ui/src/api-shared/shuffle-alignment.ts:241](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/shuffle-alignment.ts#L241)

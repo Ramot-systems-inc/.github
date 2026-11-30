@@ -8,4 +8,4 @@
 
 > `const` **OutsiderListCard**: [`ListCard`](../../../common/type-aliases/ListCard.md)\<[`Outsider`](../../../../../../../api-shared/types/outsider/type-aliases/Outsider.md)\>
 
-Defined in: [ui/src/components/settings-dialog/tabs/global/outsider-settings/OutsiderListCard.tsx:20](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/settings-dialog/tabs/global/outsider-settings/OutsiderListCard.tsx#L20)
+Defined in: [ui/src/components/settings-dialog/tabs/global/outsider-settings/OutsiderListCard.tsx:20](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/settings-dialog/tabs/global/outsider-settings/OutsiderListCard.tsx#L20)

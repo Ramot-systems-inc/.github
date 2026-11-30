@@ -8,7 +8,7 @@
 
 > **halfWorkingMs**(`event`): `number`
 
-Defined in: [ui/src/components/schedule/event-context-menu/SliceDialog.tsx:39](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/schedule/event-context-menu/SliceDialog.tsx#L39)
+Defined in: [ui/src/components/schedule/event-context-menu/SliceDialog.tsx:39](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/event-context-menu/SliceDialog.tsx#L39)
 
 Half the event's working time, rounded to the nearest 5 minutes, so both
 pieces are multiples of 5 whenever the whole is (45 → 25 + 20). An event too

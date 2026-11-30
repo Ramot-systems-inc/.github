@@ -8,7 +8,7 @@
 
 > **HiveScheduleFeed** = `object`
 
-Defined in: [ui/src/api-server/hive/schedule-feed.ts:415](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-server/hive/schedule-feed.ts#L415)
+Defined in: [ui/src/api-server/hive/schedule-feed.ts:415](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/hive/schedule-feed.ts#L415)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/api-server/hive/schedule-feed.ts:415](https://github.com/Sys
 
 > **body**: `string`
 
-Defined in: [ui/src/api-server/hive/schedule-feed.ts:416](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-server/hive/schedule-feed.ts#L416)
+Defined in: [ui/src/api-server/hive/schedule-feed.ts:416](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/hive/schedule-feed.ts#L416)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [ui/src/api-server/hive/schedule-feed.ts:416](https://github.com/Sys
 
 > `optional` **calendarFile?**: `string`
 
-Defined in: [ui/src/api-server/hive/schedule-feed.ts:419](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-server/hive/schedule-feed.ts#L419)
+Defined in: [ui/src/api-server/hive/schedule-feed.ts:419](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/hive/schedule-feed.ts#L419)
 
 Where the sidecar should write it; unset ⇒ the sidecar's default.
 
@@ -34,4 +34,4 @@ Where the sidecar should write it; unset ⇒ the sidecar's default.
 
 > **etag**: `string`
 
-Defined in: [ui/src/api-server/hive/schedule-feed.ts:417](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-server/hive/schedule-feed.ts#L417)
+Defined in: [ui/src/api-server/hive/schedule-feed.ts:417](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/hive/schedule-feed.ts#L417)

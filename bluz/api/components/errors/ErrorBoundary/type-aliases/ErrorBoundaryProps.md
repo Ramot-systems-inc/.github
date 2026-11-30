@@ -8,7 +8,7 @@
 
 > **ErrorBoundaryProps** = `object`
 
-Defined in: [ui/src/components/errors/ErrorBoundary.tsx:8](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/errors/ErrorBoundary.tsx#L8)
+Defined in: [ui/src/components/errors/ErrorBoundary.tsx:8](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/errors/ErrorBoundary.tsx#L8)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/components/errors/ErrorBoundary.tsx:8](https://github.com/Sy
 
 > **children**: `React.ReactNode`
 
-Defined in: [ui/src/components/errors/ErrorBoundary.tsx:9](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/errors/ErrorBoundary.tsx#L9)
+Defined in: [ui/src/components/errors/ErrorBoundary.tsx:9](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/errors/ErrorBoundary.tsx#L9)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [ui/src/components/errors/ErrorBoundary.tsx:9](https://github.com/Sy
 
 > **fallback**: [`ErrorBoundaryFallback`](ErrorBoundaryFallback.md)
 
-Defined in: [ui/src/components/errors/ErrorBoundary.tsx:10](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/errors/ErrorBoundary.tsx#L10)
+Defined in: [ui/src/components/errors/ErrorBoundary.tsx:10](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/errors/ErrorBoundary.tsx#L10)
 
 ***
 
@@ -32,6 +32,6 @@ Defined in: [ui/src/components/errors/ErrorBoundary.tsx:10](https://github.com/S
 
 > `optional` **scope?**: `string`
 
-Defined in: [ui/src/components/errors/ErrorBoundary.tsx:12](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/errors/ErrorBoundary.tsx#L12)
+Defined in: [ui/src/components/errors/ErrorBoundary.tsx:12](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/errors/ErrorBoundary.tsx#L12)
 
 Label used in the console log so a crash can be traced to its subtree.

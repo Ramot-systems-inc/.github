@@ -8,7 +8,7 @@
 
 > **ApiStudentMonitorGetResponse** = `object`
 
-Defined in: [ui/src/api-shared/types/student-monitor.ts:24](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/student-monitor.ts#L24)
+Defined in: [ui/src/api-shared/types/student-monitor.ts:24](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/student-monitor.ts#L24)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/api-shared/types/student-monitor.ts:24](https://github.com/S
 
 > **date**: `string`
 
-Defined in: [ui/src/api-shared/types/student-monitor.ts:26](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/student-monitor.ts#L26)
+Defined in: [ui/src/api-shared/types/student-monitor.ts:26](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/student-monitor.ts#L26)
 
 `yyyy-MM-dd`, app timezone.
 
@@ -26,6 +26,6 @@ Defined in: [ui/src/api-shared/types/student-monitor.ts:26](https://github.com/S
 
 > **rows**: [`StudentMonitorRow`](StudentMonitorRow.md)[]
 
-Defined in: [ui/src/api-shared/types/student-monitor.ts:28](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/student-monitor.ts#L28)
+Defined in: [ui/src/api-shared/types/student-monitor.ts:28](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/student-monitor.ts#L28)
 
 Students with attempts first, then by focused time.

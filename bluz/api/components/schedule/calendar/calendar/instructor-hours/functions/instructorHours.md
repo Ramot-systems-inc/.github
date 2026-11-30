@@ -8,13 +8,14 @@
 
 > **instructorHours**(`events`, `from`, `to`, `earlyBefore`): [`InstructorHours`](../type-aliases/InstructorHours.md)[]
 
-Defined in: [ui/src/components/schedule/calendar/calendar/instructor-hours.ts:23](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/schedule/calendar/calendar/instructor-hours.ts#L23)
+Defined in: [ui/src/components/schedule/calendar/calendar/instructor-hours.ts:40](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/calendar/calendar/instructor-hours.ts#L40)
 
-Minutes each staff member (instructors + staff lecturers) teaches inside
-`[from, to)`, longest first, plus how many days they start early. Overlapping
-events of one person count once — a double booking is still one hour of
-their time. Parked events, unavailabilities, breaks and prayers are not
-teaching.
+Each staff member's instructing and lecturing time inside `[from, to)`,
+longest total first, plus how many days they start early. Lecturing is the
+person's role whenever they are in `lecturers` (even when also an
+instructor), and wins over a parallel instructing slot. Overlapping events
+of one role count once — a double booking is still one hour of their time.
+Parked events, unavailabilities, breaks and prayers are not teaching.
 
 ## Parameters
 

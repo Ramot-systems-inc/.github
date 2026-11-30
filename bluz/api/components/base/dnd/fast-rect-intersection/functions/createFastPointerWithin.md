@@ -8,7 +8,7 @@
 
 > **createFastPointerWithin**(): `CollisionDetection`
 
-Defined in: [ui/src/components/base/dnd/fast-rect-intersection.ts:174](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/base/dnd/fast-rect-intersection.ts#L174)
+Defined in: [ui/src/components/base/dnd/fast-rect-intersection.ts:174](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/base/dnd/fast-rect-intersection.ts#L174)
 
 dnd-kit's `pointerWithin`, with the same caching as
 [createFastRectIntersection](createFastRectIntersection.md). For drags aimed with the pointer rather

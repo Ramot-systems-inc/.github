@@ -8,7 +8,7 @@
 
 > **getConstraintsTargetingEntity**(`targetId`, `targetType`): `Promise`\<`object`[]\>
 
-Defined in: [ui/src/api-server/gantt/db-constraints.ts:54](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-server/gantt/db-constraints.ts#L54)
+Defined in: [ui/src/api-server/gantt/db-constraints.ts:54](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/gantt/db-constraints.ts#L54)
 
 Retrieves constraints targeting a specific Event or Module.
 Useful for cascade checking, highlighting dependencies in the UI, or cyclic dependency resolution.

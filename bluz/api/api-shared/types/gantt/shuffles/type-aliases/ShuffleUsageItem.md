@@ -8,7 +8,7 @@
 
 > **ShuffleUsageItem** = `object`
 
-Defined in: [ui/src/api-shared/types/gantt/shuffles.ts:5](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/gantt/shuffles.ts#L5)
+Defined in: [ui/src/api-shared/types/gantt/shuffles.ts:5](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/gantt/shuffles.ts#L5)
 
 Modules and events that carry a given set of shuffle names — the payload the
 shuffle-deletion dialog lists before the user confirms the cascade (#485).
@@ -19,7 +19,7 @@ shuffle-deletion dialog lists before the user confirms the cascade (#485).
 
 > **id**: `string`
 
-Defined in: [ui/src/api-shared/types/gantt/shuffles.ts:6](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/gantt/shuffles.ts#L6)
+Defined in: [ui/src/api-shared/types/gantt/shuffles.ts:6](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/gantt/shuffles.ts#L6)
 
 ***
 
@@ -27,7 +27,7 @@ Defined in: [ui/src/api-shared/types/gantt/shuffles.ts:6](https://github.com/Sys
 
 > **shuffles**: `string`[]
 
-Defined in: [ui/src/api-shared/types/gantt/shuffles.ts:7](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/gantt/shuffles.ts#L7)
+Defined in: [ui/src/api-shared/types/gantt/shuffles.ts:7](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/gantt/shuffles.ts#L7)
 
 ***
 
@@ -35,4 +35,4 @@ Defined in: [ui/src/api-shared/types/gantt/shuffles.ts:7](https://github.com/Sys
 
 > **title**: `string`
 
-Defined in: [ui/src/api-shared/types/gantt/shuffles.ts:8](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/gantt/shuffles.ts#L8)
+Defined in: [ui/src/api-shared/types/gantt/shuffles.ts:8](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/gantt/shuffles.ts#L8)

@@ -8,6 +8,6 @@
 
 > `const` **LIST\_EXTRA\_FIELDS**: readonly \[`"type"`, `"rooms"`, `"courses"`, `"instructors"`, `"lecturers"`, `"locked"`, `"hidden"`, `"fake"`, `"color"`, `"notes"`\]
 
-Defined in: [ui/src/api-server/ai/tools/list-row.ts:16](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-server/ai/tools/list-row.ts#L16)
+Defined in: [ui/src/api-server/ai/tools/list-row.ts:16](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/ai/tools/list-row.ts#L16)
 
 Columns the model may ask list_events for; get_event returns all of them.

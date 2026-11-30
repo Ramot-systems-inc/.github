@@ -8,7 +8,7 @@
 
 > **HiveLessonCheckContext** = `object`
 
-Defined in: [ui/src/components/schedule/hive-lesson-check.ts:26](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/schedule/hive-lesson-check.ts#L26)
+Defined in: [ui/src/components/schedule/hive-lesson-check.ts:26](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/hive-lesson-check.ts#L26)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/components/schedule/hive-lesson-check.ts:26](https://github.
 
 > `optional` **getLesson?**: (`id`) => [`HiveLesson`](../../../../api-shared/types/hive/type-aliases/HiveLesson.md) \| `undefined`
 
-Defined in: [ui/src/components/schedule/hive-lesson-check.ts:28](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/schedule/hive-lesson-check.ts#L28)
+Defined in: [ui/src/components/schedule/hive-lesson-check.ts:28](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/hive-lesson-check.ts#L28)
 
 Hive's lessons; undefined while they load, so nothing is claimed missing.
 
@@ -36,7 +36,7 @@ Hive's lessons; undefined while they load, so nothing is claimed missing.
 
 > `optional` **unmatchedCourses?**: (`courseIds`) => `string`[]
 
-Defined in: [ui/src/components/schedule/hive-lesson-check.ts:33](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/schedule/hive-lesson-check.ts#L33)
+Defined in: [ui/src/components/schedule/hive-lesson-check.ts:33](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/hive-lesson-check.ts#L33)
 
 The given courses that reach no Hive group, by name; undefined while
 Hive's groups load or are unreachable. See [unmatchedCoursesResolver](../functions/unmatchedCoursesResolver.md).

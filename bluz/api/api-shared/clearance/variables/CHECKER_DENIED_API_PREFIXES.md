@@ -8,7 +8,7 @@
 
 > `const` **CHECKER\_DENIED\_API\_PREFIXES**: `ReadonlyArray`\<`string`\>
 
-Defined in: [ui/src/api-shared/clearance.ts:42](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/clearance.ts#L42)
+Defined in: [ui/src/api-shared/clearance.ts:42](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/clearance.ts#L42)
 
 API prefixes a Checker may not reach even for reads: the gantt, minting
 credentials, AI (its tools act as the caller), per-user integrations, the

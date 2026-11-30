@@ -8,7 +8,7 @@
 
 > **DraggedCourseData** = `object`
 
-Defined in: [ui/src/components/settings-dialog/tabs/global/course-settings/dnd-types.ts:8](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/settings-dialog/tabs/global/course-settings/dnd-types.ts#L8)
+Defined in: [ui/src/components/settings-dialog/tabs/global/course-settings/dnd-types.ts:8](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/settings-dialog/tabs/global/course-settings/dnd-types.ts#L8)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/components/settings-dialog/tabs/global/course-settings/dnd-t
 
 > **courseId**: [`CourseId`](../../../../../../../api-shared/types/course/type-aliases/CourseId.md)
 
-Defined in: [ui/src/components/settings-dialog/tabs/global/course-settings/dnd-types.ts:10](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/settings-dialog/tabs/global/course-settings/dnd-types.ts#L10)
+Defined in: [ui/src/components/settings-dialog/tabs/global/course-settings/dnd-types.ts:10](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/settings-dialog/tabs/global/course-settings/dnd-types.ts#L10)
 
 ***
 
@@ -24,4 +24,4 @@ Defined in: [ui/src/components/settings-dialog/tabs/global/course-settings/dnd-t
 
 > **type**: `"COURSE"`
 
-Defined in: [ui/src/components/settings-dialog/tabs/global/course-settings/dnd-types.ts:9](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/settings-dialog/tabs/global/course-settings/dnd-types.ts#L9)
+Defined in: [ui/src/components/settings-dialog/tabs/global/course-settings/dnd-types.ts:9](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/settings-dialog/tabs/global/course-settings/dnd-types.ts#L9)

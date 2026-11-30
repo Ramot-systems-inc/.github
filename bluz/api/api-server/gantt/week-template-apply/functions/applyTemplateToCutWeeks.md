@@ -8,7 +8,7 @@
 
 > **applyTemplateToCutWeeks**(`template`): `Promise`\<[`ApiWeekTemplateApplyResult`](../../../../api-shared/types/week-template/type-aliases/ApiWeekTemplateApplyResult.md)\>
 
-Defined in: [ui/src/api-server/gantt/week-template-apply.ts:74](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-server/gantt/week-template-apply.ts#L74)
+Defined in: [ui/src/api-server/gantt/week-template-apply.ts:74](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/gantt/week-template-apply.ts#L74)
 
 Re-plan every week of the current iteration that was cut with `template`.
 This is a gantt reload limited to those weeks, so events a person edited

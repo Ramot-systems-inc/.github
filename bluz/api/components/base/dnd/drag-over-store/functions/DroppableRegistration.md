@@ -8,7 +8,7 @@
 
 > **DroppableRegistration**(`__namedParameters`): `null`
 
-Defined in: [ui/src/components/base/dnd/drag-over-store.tsx:174](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/base/dnd/drag-over-store.tsx#L174)
+Defined in: [ui/src/components/base/dnd/drag-over-store.tsx:174](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/base/dnd/drag-over-store.tsx#L174)
 
 Registers the element behind `slot` as a dnd-kit droppable.
 

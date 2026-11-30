@@ -8,7 +8,7 @@
 
 > **duplicateOf**(`event`): [`Event`](../../../../../api-shared/types/event/type-aliases/Event.md)
 
-Defined in: [ui/src/components/schedule/event-context-menu/actions.ts:59](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/schedule/event-context-menu/actions.ts#L59)
+Defined in: [ui/src/components/schedule/event-context-menu/actions.ts:59](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/event-context-menu/actions.ts#L59)
 
 A brand-new event seeded from an existing one, in the same slot. The grid
 lays the two side by side, which is what makes the copy visible without

@@ -8,7 +8,7 @@
 
 > **hiveFeedWindow**(`now`, `hours`): `object`
 
-Defined in: [ui/src/api-server/hive/schedule-feed.ts:85](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-server/hive/schedule-feed.ts#L85)
+Defined in: [ui/src/api-server/hive/schedule-feed.ts:85](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/hive/schedule-feed.ts#L85)
 
 The span the feed publishes: `hours` before the start of the current day
 and `hours` after its end, the day taken in Israel time. The default 24

@@ -10,7 +10,10 @@
 
 - [PaCoverage](type-aliases/PaCoverage.md)
 - [PaCoverageEvent](type-aliases/PaCoverageEvent.md)
+- [Span](type-aliases/Span.md)
 
 ## Functions
 
+- [mergeSpans](functions/mergeSpans.md)
 - [paCoverage](functions/paCoverage.md)
+- [subtract](functions/subtract.md)

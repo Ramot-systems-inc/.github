@@ -8,7 +8,7 @@
 
 > **requestGoogleAuthCode**(`clientId`, `scopes`): `Promise`\<`string`\>
 
-Defined in: [ui/src/api-client/google-identity.ts:59](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-client/google-identity.ts#L59)
+Defined in: [ui/src/api-client/google-identity.ts:59](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-client/google-identity.ts#L59)
 
 Opens the Google consent popup and resolves with the authorization code.
 Rejects when the popup is closed/blocked or Google reports an error.

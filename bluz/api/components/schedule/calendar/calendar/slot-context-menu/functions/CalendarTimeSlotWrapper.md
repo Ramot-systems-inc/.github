@@ -8,7 +8,7 @@
 
 > **CalendarTimeSlotWrapper**(`__namedParameters`): `ReactNode`
 
-Defined in: [ui/src/components/schedule/calendar/calendar/slot-context-menu.tsx:32](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/schedule/calendar/calendar/slot-context-menu.tsx#L32)
+Defined in: [ui/src/components/schedule/calendar/calendar/slot-context-menu.tsx:32](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/calendar/calendar/slot-context-menu.tsx#L32)
 
 react-big-calendar `timeSlotWrapper`: stamps each slot with its start time
 and room column so a right-click can be resolved to a paste target. Events

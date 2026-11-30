@@ -8,7 +8,7 @@
 
 > **checkHiveLesson**(`event`, `context`): [`HiveLessonIssue`](../type-aliases/HiveLessonIssue.md)[]
 
-Defined in: [ui/src/components/schedule/hive-lesson-check.ts:76](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/schedule/hive-lesson-check.ts#L76)
+Defined in: [ui/src/components/schedule/hive-lesson-check.ts:76](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/hive-lesson-check.ts#L76)
 
 Everything wrong with an event's Hive lesson, worst first; empty when the
 lesson will reach every shuffle of the event.

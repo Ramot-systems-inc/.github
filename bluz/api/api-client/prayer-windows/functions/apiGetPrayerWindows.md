@@ -8,7 +8,7 @@
 
 > **apiGetPrayerWindows**(`date`, `iterationId?`, `props?`): `Promise`\<[`DayPrayerWindow`](../../../api-shared/types/prayer-windows/type-aliases/DayPrayerWindow.md)[]\>
 
-Defined in: [ui/src/api-client/prayer-windows.ts:11](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-client/prayer-windows.ts#L11)
+Defined in: [ui/src/api-client/prayer-windows.ts:11](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-client/prayer-windows.ts#L11)
 
 Daily prayer windows of the week containing `date` (`YYYY-MM-DD`).
 

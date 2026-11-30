@@ -8,7 +8,7 @@
 
 > **ReloadDiff** = `object`
 
-Defined in: [ui/src/api-shared/types/gantt/reload.ts:75](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/gantt/reload.ts#L75)
+Defined in: [ui/src/api-shared/types/gantt/reload.ts:75](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/gantt/reload.ts#L75)
 
 Everything the reload intends to do, before anything is written.
 
@@ -18,7 +18,7 @@ Everything the reload intends to do, before anything is written.
 
 > **additions**: [`ReloadAddition`](ReloadAddition.md)[]
 
-Defined in: [ui/src/api-shared/types/gantt/reload.ts:76](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/gantt/reload.ts#L76)
+Defined in: [ui/src/api-shared/types/gantt/reload.ts:76](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/gantt/reload.ts#L76)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [ui/src/api-shared/types/gantt/reload.ts:76](https://github.com/Syst
 
 > **conflicts**: [`ReloadConflict`](ReloadConflict.md)[]
 
-Defined in: [ui/src/api-shared/types/gantt/reload.ts:79](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/gantt/reload.ts#L79)
+Defined in: [ui/src/api-shared/types/gantt/reload.ts:79](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/gantt/reload.ts#L79)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [ui/src/api-shared/types/gantt/reload.ts:79](https://github.com/Syst
 
 > **removals**: [`ReloadRemoval`](ReloadRemoval.md)[]
 
-Defined in: [ui/src/api-shared/types/gantt/reload.ts:78](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/gantt/reload.ts#L78)
+Defined in: [ui/src/api-shared/types/gantt/reload.ts:78](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/gantt/reload.ts#L78)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [ui/src/api-shared/types/gantt/reload.ts:78](https://github.com/Syst
 
 > **unchanged**: `number`
 
-Defined in: [ui/src/api-shared/types/gantt/reload.ts:81](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/gantt/reload.ts#L81)
+Defined in: [ui/src/api-shared/types/gantt/reload.ts:81](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/gantt/reload.ts#L81)
 
 Occurrences already matching the plan.
 
@@ -52,4 +52,4 @@ Occurrences already matching the plan.
 
 > **updates**: [`ReloadUpdate`](ReloadUpdate.md)[]
 
-Defined in: [ui/src/api-shared/types/gantt/reload.ts:77](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/gantt/reload.ts#L77)
+Defined in: [ui/src/api-shared/types/gantt/reload.ts:77](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/gantt/reload.ts#L77)

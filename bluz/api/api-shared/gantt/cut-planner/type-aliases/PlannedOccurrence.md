@@ -8,7 +8,7 @@
 
 > **PlannedOccurrence** = `object`
 
-Defined in: [ui/src/api-shared/gantt/cut-planner.ts:193](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/gantt/cut-planner.ts#L193)
+Defined in: [ui/src/api-shared/gantt/cut-planner.ts:193](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/gantt/cut-planner.ts#L193)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/api-shared/gantt/cut-planner.ts:193](https://github.com/Syst
 
 > **endTime**: `Date`
 
-Defined in: [ui/src/api-shared/gantt/cut-planner.ts:198](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/gantt/cut-planner.ts#L198)
+Defined in: [ui/src/api-shared/gantt/cut-planner.ts:198](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/gantt/cut-planner.ts#L198)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [ui/src/api-shared/gantt/cut-planner.ts:198](https://github.com/Syst
 
 > **ganttEventId**: `string`
 
-Defined in: [ui/src/api-shared/gantt/cut-planner.ts:194](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/gantt/cut-planner.ts#L194)
+Defined in: [ui/src/api-shared/gantt/cut-planner.ts:194](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/gantt/cut-planner.ts#L194)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [ui/src/api-shared/gantt/cut-planner.ts:194](https://github.com/Syst
 
 > `optional` **generatedBreak?**: `object`
 
-Defined in: [ui/src/api-shared/gantt/cut-planner.ts:219](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/gantt/cut-planner.ts#L219)
+Defined in: [ui/src/api-shared/gantt/cut-planner.ts:219](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/gantt/cut-planner.ts#L219)
 
 Set on occurrences the break post-pass generated rather than the gantt.
 These are real הפסקה events in the schedule, tagged so a pull-back
@@ -58,7 +58,7 @@ Prayer this break was positioned to cover, when any.
 
 > **isRecurrenceEcho**: `boolean`
 
-Defined in: [ui/src/api-shared/gantt/cut-planner.ts:200](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/gantt/cut-planner.ts#L200)
+Defined in: [ui/src/api-shared/gantt/cut-planner.ts:200](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/gantt/cut-planner.ts#L200)
 
 True when this is a recurrence echo rather than the mapped start day.
 
@@ -68,7 +68,7 @@ True when this is a recurrence echo rather than the mapped start day.
 
 > **occurrenceDate**: `string`
 
-Defined in: [ui/src/api-shared/gantt/cut-planner.ts:196](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/gantt/cut-planner.ts#L196)
+Defined in: [ui/src/api-shared/gantt/cut-planner.ts:196](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/gantt/cut-planner.ts#L196)
 
 ISO date (yyyy-MM-dd) of the occurrence — also the recurrence disambiguator.
 
@@ -78,7 +78,7 @@ ISO date (yyyy-MM-dd) of the occurrence — also the recurrence disambiguator.
 
 > `optional` **parked?**: `boolean`
 
-Defined in: [ui/src/api-shared/gantt/cut-planner.ts:213](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/gantt/cut-planner.ts#L213)
+Defined in: [ui/src/api-shared/gantt/cut-planner.ts:213](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/gantt/cut-planner.ts#L213)
 
 Cut straight into the schedule's unassigned box (ארגז) instead of onto
 the grid: a week-only mapping under `parkWeekOnly`, or work that did not
@@ -91,7 +91,7 @@ placeholder.
 
 > `optional` **spilledFromDayId?**: `string`
 
-Defined in: [ui/src/api-shared/gantt/cut-planner.ts:206](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/gantt/cut-planner.ts#L206)
+Defined in: [ui/src/api-shared/gantt/cut-planner.ts:206](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/gantt/cut-planner.ts#L206)
 
 Set when the balancer relocated this occurrence off the day it was mapped
 to — the id of that original day. Drives the preview's moved/unmoved
@@ -103,4 +103,4 @@ highlight.
 
 > **startTime**: `Date`
 
-Defined in: [ui/src/api-shared/gantt/cut-planner.ts:197](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/gantt/cut-planner.ts#L197)
+Defined in: [ui/src/api-shared/gantt/cut-planner.ts:197](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/gantt/cut-planner.ts#L197)

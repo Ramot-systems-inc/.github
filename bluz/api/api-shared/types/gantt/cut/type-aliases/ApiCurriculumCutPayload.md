@@ -8,7 +8,7 @@
 
 > **ApiCurriculumCutPayload** = `object`
 
-Defined in: [ui/src/api-shared/types/gantt/cut.ts:17](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/gantt/cut.ts#L17)
+Defined in: [ui/src/api-shared/types/gantt/cut.ts:17](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/gantt/cut.ts#L17)
 
 API contract for the curriculum → schedule cut ("גזירה ללו"ז", #118).
 The endpoint materializes a published curriculum's gantt data into schedule
@@ -21,7 +21,7 @@ from the curriculum id, so the request carries no payload.
 
 > `optional` **acceptedConstraintMoves?**: `string`[]
 
-Defined in: [ui/src/api-shared/types/gantt/cut.ts:47](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/gantt/cut.ts#L47)
+Defined in: [ui/src/api-shared/types/gantt/cut.ts:47](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/gantt/cut.ts#L47)
 
 Event ids whose constraint-solver moves the user accepted in the dialog.
 Anything not listed is reported but never moved.
@@ -32,7 +32,7 @@ Anything not listed is reported but never moved.
 
 > `optional` **assignInstructors?**: `boolean`
 
-Defined in: [ui/src/api-shared/types/gantt/cut.ts:37](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/gantt/cut.ts#L37)
+Defined in: [ui/src/api-shared/types/gantt/cut.ts:37](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/gantt/cut.ts#L37)
 
 Place each event's orchestrator as its instructor. Defaults to on.
 
@@ -42,7 +42,7 @@ Place each event's orchestrator as its instructor. Defaults to on.
 
 > `optional` **autoSpillover?**: `boolean`
 
-Defined in: [ui/src/api-shared/types/gantt/cut.ts:28](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/gantt/cut.ts#L28)
+Defined in: [ui/src/api-shared/types/gantt/cut.ts:28](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/gantt/cut.ts#L28)
 
 Rebalance each week so no day exceeds its working window, cascading work
 forward within the week. Defaults to on.
@@ -53,7 +53,7 @@ forward within the week. Defaults to on.
 
 > `optional` **force?**: `boolean`
 
-Defined in: [ui/src/api-shared/types/gantt/cut.ts:23](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/gantt/cut.ts#L23)
+Defined in: [ui/src/api-shared/types/gantt/cut.ts:23](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/gantt/cut.ts#L23)
 
 Cut anyway despite unmapped events / unsatisfied recurrences (an
 unfinished gantt). The user explicitly acknowledges the gap; those
@@ -65,7 +65,7 @@ events are dropped from the cut instead of blocking it.
 
 > `optional` **insertBreaks?**: `boolean`
 
-Defined in: [ui/src/api-shared/types/gantt/cut.ts:33](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/gantt/cut.ts#L33)
+Defined in: [ui/src/api-shared/types/gantt/cut.ts:33](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/gantt/cut.ts#L33)
 
 Spread each day's leftover slack through the day as real הפסקה events
 instead of leaving it as an empty tail. Defaults to on.
@@ -76,7 +76,7 @@ instead of leaving it as an empty tail. Defaults to on.
 
 > `optional` **parkNonTemplate?**: `boolean`
 
-Defined in: [ui/src/api-shared/types/gantt/cut.ts:68](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/gantt/cut.ts#L68)
+Defined in: [ui/src/api-shared/types/gantt/cut.ts:68](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/gantt/cut.ts#L68)
 
 Place only what the week template places and park the rest in the
 unassigned box, instead of auto-placing it around the template's
@@ -88,7 +88,7 @@ events. Defaults to off.
 
 > `optional` **parkWeekOnly?**: `boolean`
 
-Defined in: [ui/src/api-shared/types/gantt/cut.ts:42](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/gantt/cut.ts#L42)
+Defined in: [ui/src/api-shared/types/gantt/cut.ts:42](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/gantt/cut.ts#L42)
 
 Put week-only mappings in the schedule's unassigned box (ארגז) instead
 of auto-scheduling them. Defaults to off.
@@ -99,7 +99,7 @@ of auto-scheduling them. Defaults to off.
 
 > `optional` **templateId?**: `string`
 
-Defined in: [ui/src/api-shared/types/gantt/cut.ts:62](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/gantt/cut.ts#L62)
+Defined in: [ui/src/api-shared/types/gantt/cut.ts:62](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/gantt/cut.ts#L62)
 
 Week template to cut with (#997): its events' placements and its day
 start, meal and prayer times. Omitted ⇒ the default template.
@@ -110,7 +110,7 @@ start, meal and prayer times. Omitted ⇒ the default template.
 
 > `optional` **weekId?**: `string`
 
-Defined in: [ui/src/api-shared/types/gantt/cut.ts:57](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/gantt/cut.ts#L57)
+Defined in: [ui/src/api-shared/types/gantt/cut.ts:57](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/gantt/cut.ts#L57)
 
 Cut only this timeline week (#970). Its earlier cut events are replaced;
 every other week is left as it is. Omitted ⇒ the whole curriculum.
@@ -121,7 +121,7 @@ every other week is left as it is. Omitted ⇒ the whole curriculum.
 
 > `optional` **weekOverflowResolutions?**: `Record`\<`string`, [`WeekOverflowResolution`](../../../../gantt/cut-rules/type-aliases/WeekOverflowResolution.md)\>
 
-Defined in: [ui/src/api-shared/types/gantt/cut.ts:52](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/gantt/cut.ts#L52)
+Defined in: [ui/src/api-shared/types/gantt/cut.ts:52](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/gantt/cut.ts#L52)
 
 The user's answer to each `week-overflow` decision, keyed by week id.
 Weeks left out fall back to `OVERFLOW_RULES.defaultResolution`.

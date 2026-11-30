@@ -8,7 +8,7 @@
 
 > **CurriculumShuffle** = `object`
 
-Defined in: [ui/src/components/settings-dialog/tabs/global/hive-group-links/use-curriculum-shuffles.ts:17](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/settings-dialog/tabs/global/hive-group-links/use-curriculum-shuffles.ts#L17)
+Defined in: [ui/src/components/settings-dialog/tabs/global/hive-group-links/use-curriculum-shuffles.ts:17](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/settings-dialog/tabs/global/hive-group-links/use-curriculum-shuffles.ts#L17)
 
 One shuffle name across a curriculum. The cut turns each name into a single
 course, so the same name in several syllabuses is the same Hive group.
@@ -19,7 +19,7 @@ course, so the same name in several syllabuses is the same Hive group.
 
 > **linkedIds**: `number`[]
 
-Defined in: [ui/src/components/settings-dialog/tabs/global/hive-group-links/use-curriculum-shuffles.ts:21](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/settings-dialog/tabs/global/hive-group-links/use-curriculum-shuffles.ts#L21)
+Defined in: [ui/src/components/settings-dialog/tabs/global/hive-group-links/use-curriculum-shuffles.ts:21](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/settings-dialog/tabs/global/hive-group-links/use-curriculum-shuffles.ts#L21)
 
 Distinct ids its syllabuses link it to; more than one is a conflict.
 
@@ -29,7 +29,7 @@ Distinct ids its syllabuses link it to; more than one is a conflict.
 
 > **name**: `string`
 
-Defined in: [ui/src/components/settings-dialog/tabs/global/hive-group-links/use-curriculum-shuffles.ts:18](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/settings-dialog/tabs/global/hive-group-links/use-curriculum-shuffles.ts#L18)
+Defined in: [ui/src/components/settings-dialog/tabs/global/hive-group-links/use-curriculum-shuffles.ts:18](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/settings-dialog/tabs/global/hive-group-links/use-curriculum-shuffles.ts#L18)
 
 ***
 
@@ -37,7 +37,7 @@ Defined in: [ui/src/components/settings-dialog/tabs/global/hive-group-links/use-
 
 > **syllabuses**: `object`[]
 
-Defined in: [ui/src/components/settings-dialog/tabs/global/hive-group-links/use-curriculum-shuffles.ts:19](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/settings-dialog/tabs/global/hive-group-links/use-curriculum-shuffles.ts#L19)
+Defined in: [ui/src/components/settings-dialog/tabs/global/hive-group-links/use-curriculum-shuffles.ts:19](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/settings-dialog/tabs/global/hive-group-links/use-curriculum-shuffles.ts#L19)
 
 #### id
 

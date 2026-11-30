@@ -8,7 +8,7 @@
 
 > **Subject** = `object`
 
-Defined in: [ui/src/api-shared/types/subject.ts:1](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/subject.ts#L1)
+Defined in: [ui/src/api-shared/types/subject.ts:1](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/subject.ts#L1)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/api-shared/types/subject.ts:1](https://github.com/System-B90
 
 > `optional` **color?**: `string`
 
-Defined in: [ui/src/api-shared/types/subject.ts:5](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/subject.ts#L5)
+Defined in: [ui/src/api-shared/types/subject.ts:5](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/subject.ts#L5)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [ui/src/api-shared/types/subject.ts:5](https://github.com/System-B90
 
 > `optional` **defaultGroupIDs?**: `string`[]
 
-Defined in: [ui/src/api-shared/types/subject.ts:8](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/subject.ts#L8)
+Defined in: [ui/src/api-shared/types/subject.ts:8](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/subject.ts#L8)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [ui/src/api-shared/types/subject.ts:8](https://github.com/System-B90
 
 > **displayName**: `string`
 
-Defined in: [ui/src/api-shared/types/subject.ts:4](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/subject.ts#L4)
+Defined in: [ui/src/api-shared/types/subject.ts:4](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/subject.ts#L4)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [ui/src/api-shared/types/subject.ts:4](https://github.com/System-B90
 
 > **id**: `string`
 
-Defined in: [ui/src/api-shared/types/subject.ts:2](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/subject.ts#L2)
+Defined in: [ui/src/api-shared/types/subject.ts:2](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/subject.ts#L2)
 
 ***
 
@@ -48,7 +48,7 @@ Defined in: [ui/src/api-shared/types/subject.ts:2](https://github.com/System-B90
 
 > **name**: `string`
 
-Defined in: [ui/src/api-shared/types/subject.ts:3](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/subject.ts#L3)
+Defined in: [ui/src/api-shared/types/subject.ts:3](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/subject.ts#L3)
 
 ***
 
@@ -56,6 +56,6 @@ Defined in: [ui/src/api-shared/types/subject.ts:3](https://github.com/System-B90
 
 > `optional` **symbol?**: `string`
 
-Defined in: [ui/src/api-shared/types/subject.ts:7](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/subject.ts#L7)
+Defined in: [ui/src/api-shared/types/subject.ts:7](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/subject.ts#L7)
 
 Hive short symbol, e.g. "פא".

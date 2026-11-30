@@ -8,7 +8,7 @@
 
 > **ApiWeekTemplateApplyResult** = `object`
 
-Defined in: [ui/src/api-shared/types/week-template.ts:103](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/week-template.ts#L103)
+Defined in: [ui/src/api-shared/types/week-template.ts:103](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/week-template.ts#L103)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/api-shared/types/week-template.ts:103](https://github.com/Sy
 
 > **skippedConflicts**: `number`
 
-Defined in: [ui/src/api-shared/types/week-template.ts:108](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/week-template.ts#L108)
+Defined in: [ui/src/api-shared/types/week-template.ts:108](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/week-template.ts#L108)
 
 Events left alone because a person edited them after the cut.
 
@@ -26,7 +26,7 @@ Events left alone because a person edited them after the cut.
 
 > **updatedEvents**: `number`
 
-Defined in: [ui/src/api-shared/types/week-template.ts:106](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/week-template.ts#L106)
+Defined in: [ui/src/api-shared/types/week-template.ts:106](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/week-template.ts#L106)
 
 ***
 
@@ -34,6 +34,6 @@ Defined in: [ui/src/api-shared/types/week-template.ts:106](https://github.com/Sy
 
 > **weeks**: `number`
 
-Defined in: [ui/src/api-shared/types/week-template.ts:105](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/week-template.ts#L105)
+Defined in: [ui/src/api-shared/types/week-template.ts:105](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/week-template.ts#L105)
 
 Cut weeks the template was re-applied to.

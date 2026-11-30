@@ -8,7 +8,7 @@
 
 > **GanttConstraintState** = `object`
 
-Defined in: [ui/src/components/gantt/state/constraints/types.ts:6](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/gantt/state/constraints/types.ts#L6)
+Defined in: [ui/src/components/gantt/state/constraints/types.ts:6](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/gantt/state/constraints/types.ts#L6)
 
 State representation for the Gantt constraints context provider.
 
@@ -18,7 +18,7 @@ State representation for the Gantt constraints context provider.
 
 > **constraints**: `Record`\<`string`, [`GanttConstraint`](../../../../../../api-shared/types/gantt/models/constraint/type-aliases/GanttConstraint.md)\>
 
-Defined in: [ui/src/components/gantt/state/constraints/types.ts:8](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/gantt/state/constraints/types.ts#L8)
+Defined in: [ui/src/components/gantt/state/constraints/types.ts:8](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/gantt/state/constraints/types.ts#L8)
 
 Map of constraint IDs to their constraint records.
 
@@ -28,6 +28,6 @@ Map of constraint IDs to their constraint records.
 
 > **isLoading**: `boolean`
 
-Defined in: [ui/src/components/gantt/state/constraints/types.ts:11](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/gantt/state/constraints/types.ts#L11)
+Defined in: [ui/src/components/gantt/state/constraints/types.ts:11](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/gantt/state/constraints/types.ts#L11)
 
 Flag indicating if the constraints are currently loading.

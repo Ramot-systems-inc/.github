@@ -8,7 +8,7 @@
 
 > **GanttExecutionContextType** = `object`
 
-Defined in: [ui/src/components/gantt/state/execution/context.ts:14](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/gantt/state/execution/context.ts#L14)
+Defined in: [ui/src/components/gantt/state/execution/context.ts:14](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/gantt/state/execution/context.ts#L14)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/components/gantt/state/execution/context.ts:14](https://gith
 
 > **recreateOccurrence**: (`ganttEventId`, `occurrenceDate`) => `Promise`\<`void`\>
 
-Defined in: [ui/src/components/gantt/state/execution/context.ts:22](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/gantt/state/execution/context.ts#L22)
+Defined in: [ui/src/components/gantt/state/execution/context.ts:22](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/gantt/state/execution/context.ts#L22)
 
 Re-creates the schedule event for one deleted occurrence (#682), then
 refreshes the comparison so the new "actual" side shows up.
@@ -41,7 +41,7 @@ refreshes the comparison so the new "actual" side shows up.
 
 > **refreshExecution**: () => `Promise`\<`void`\>
 
-Defined in: [ui/src/components/gantt/state/execution/context.ts:17](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/gantt/state/execution/context.ts#L17)
+Defined in: [ui/src/components/gantt/state/execution/context.ts:17](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/gantt/state/execution/context.ts#L17)
 
 Re-fetches the execution comparison from the server.
 
@@ -55,4 +55,4 @@ Re-fetches the execution comparison from the server.
 
 > **state**: [`GanttExecutionState`](GanttExecutionState.md)
 
-Defined in: [ui/src/components/gantt/state/execution/context.ts:15](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/gantt/state/execution/context.ts#L15)
+Defined in: [ui/src/components/gantt/state/execution/context.ts:15](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/gantt/state/execution/context.ts#L15)

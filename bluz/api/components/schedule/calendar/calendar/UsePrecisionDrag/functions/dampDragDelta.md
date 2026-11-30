@@ -8,7 +8,7 @@
 
 > **dampDragDelta**(`deltaMs`, `isPrecise`): `number`
 
-Defined in: [ui/src/components/schedule/calendar/calendar/UsePrecisionDrag.ts:22](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/schedule/calendar/calendar/UsePrecisionDrag.ts#L22)
+Defined in: [ui/src/components/schedule/calendar/calendar/UsePrecisionDrag.ts:22](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/calendar/calendar/UsePrecisionDrag.ts#L22)
 
 The delta a drag of `deltaMs` on screen should actually apply. Pure, so the
 damping rule is testable without a pointer.

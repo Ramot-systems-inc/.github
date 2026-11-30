@@ -8,7 +8,7 @@
 
 > **syncEventToInstructorsGoogleCalendars**(`event`, `action`, `iterationId?`, `previous?`): `void`
 
-Defined in: [ui/src/api-server/google/google-calendar-sync.ts:99](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-server/google/google-calendar-sync.ts#L99)
+Defined in: [ui/src/api-server/google/google-calendar-sync.ts:99](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/google/google-calendar-sync.ts#L99)
 
 Fire-and-forget: mirrors the given event into every linked Google calendar
 that wants it — one write per calendar, however many users share it. A

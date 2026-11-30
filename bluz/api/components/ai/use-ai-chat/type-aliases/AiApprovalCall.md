@@ -8,7 +8,7 @@
 
 > **AiApprovalCall** = `object`
 
-Defined in: [ui/src/components/ai/use-ai-chat.ts:78](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/ai/use-ai-chat.ts#L78)
+Defined in: [ui/src/components/ai/use-ai-chat.ts:78](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/ai/use-ai-chat.ts#L78)
 
 One write call inside an approval card.
 
@@ -18,7 +18,7 @@ One write call inside an approval card.
 
 > **arguments**: `unknown`
 
-Defined in: [ui/src/components/ai/use-ai-chat.ts:85](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/ai/use-ai-chat.ts#L85)
+Defined in: [ui/src/components/ai/use-ai-chat.ts:85](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/ai/use-ai-chat.ts#L85)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [ui/src/components/ai/use-ai-chat.ts:85](https://github.com/System-B
 
 > **danger**: [`AiToolDanger`](../../../../api-shared/types/ai/enumerations/AiToolDanger.md)
 
-Defined in: [ui/src/components/ai/use-ai-chat.ts:82](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/ai/use-ai-chat.ts#L82)
+Defined in: [ui/src/components/ai/use-ai-chat.ts:82](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/ai/use-ai-chat.ts#L82)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [ui/src/components/ai/use-ai-chat.ts:82](https://github.com/System-B
 
 > **impact**: `string`[]
 
-Defined in: [ui/src/components/ai/use-ai-chat.ts:84](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/ai/use-ai-chat.ts#L84)
+Defined in: [ui/src/components/ai/use-ai-chat.ts:84](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/ai/use-ai-chat.ts#L84)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [ui/src/components/ai/use-ai-chat.ts:84](https://github.com/System-B
 
 > **name**: `string`
 
-Defined in: [ui/src/components/ai/use-ai-chat.ts:80](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/ai/use-ai-chat.ts#L80)
+Defined in: [ui/src/components/ai/use-ai-chat.ts:80](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/ai/use-ai-chat.ts#L80)
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [ui/src/components/ai/use-ai-chat.ts:80](https://github.com/System-B
 
 > **summary**: `string`
 
-Defined in: [ui/src/components/ai/use-ai-chat.ts:83](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/ai/use-ai-chat.ts#L83)
+Defined in: [ui/src/components/ai/use-ai-chat.ts:83](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/ai/use-ai-chat.ts#L83)
 
 ***
 
@@ -58,7 +58,7 @@ Defined in: [ui/src/components/ai/use-ai-chat.ts:83](https://github.com/System-B
 
 > **title**: `string`
 
-Defined in: [ui/src/components/ai/use-ai-chat.ts:81](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/ai/use-ai-chat.ts#L81)
+Defined in: [ui/src/components/ai/use-ai-chat.ts:81](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/ai/use-ai-chat.ts#L81)
 
 ***
 
@@ -66,4 +66,4 @@ Defined in: [ui/src/components/ai/use-ai-chat.ts:81](https://github.com/System-B
 
 > **toolCallId**: `string`
 
-Defined in: [ui/src/components/ai/use-ai-chat.ts:79](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/ai/use-ai-chat.ts#L79)
+Defined in: [ui/src/components/ai/use-ai-chat.ts:79](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/ai/use-ai-chat.ts#L79)

@@ -8,7 +8,7 @@
 
 > **User** = `object`
 
-Defined in: [ui/src/components/schedule/types/user.ts:3](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/schedule/types/user.ts#L3)
+Defined in: [ui/src/components/schedule/types/user.ts:3](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/types/user.ts#L3)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/components/schedule/types/user.ts:3](https://github.com/Syst
 
 > `optional` **email?**: `string`
 
-Defined in: [ui/src/components/schedule/types/user.ts:8](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/schedule/types/user.ts#L8)
+Defined in: [ui/src/components/schedule/types/user.ts:8](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/types/user.ts#L8)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [ui/src/components/schedule/types/user.ts:8](https://github.com/Syst
 
 > **id**: `string`
 
-Defined in: [ui/src/components/schedule/types/user.ts:4](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/schedule/types/user.ts#L4)
+Defined in: [ui/src/components/schedule/types/user.ts:4](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/types/user.ts#L4)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [ui/src/components/schedule/types/user.ts:4](https://github.com/Syst
 
 > **name**: `string`
 
-Defined in: [ui/src/components/schedule/types/user.ts:5](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/schedule/types/user.ts#L5)
+Defined in: [ui/src/components/schedule/types/user.ts:5](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/types/user.ts#L5)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [ui/src/components/schedule/types/user.ts:5](https://github.com/Syst
 
 > **type**: [`UserType`](UserType.md)
 
-Defined in: [ui/src/components/schedule/types/user.ts:6](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/schedule/types/user.ts#L6)
+Defined in: [ui/src/components/schedule/types/user.ts:6](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/types/user.ts#L6)
 
 ***
 
@@ -48,4 +48,4 @@ Defined in: [ui/src/components/schedule/types/user.ts:6](https://github.com/Syst
 
 > `optional` **username?**: `string`
 
-Defined in: [ui/src/components/schedule/types/user.ts:7](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/schedule/types/user.ts#L7)
+Defined in: [ui/src/components/schedule/types/user.ts:7](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/types/user.ts#L7)

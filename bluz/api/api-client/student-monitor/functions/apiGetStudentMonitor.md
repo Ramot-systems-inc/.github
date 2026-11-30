@@ -8,7 +8,7 @@
 
 > **apiGetStudentMonitor**(`date`, `props?`): `Promise`\<[`ApiStudentMonitorGetResponse`](../../../api-shared/types/student-monitor/type-aliases/ApiStudentMonitorGetResponse.md)\>
 
-Defined in: [ui/src/api-client/student-monitor.ts:8](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-client/student-monitor.ts#L8)
+Defined in: [ui/src/api-client/student-monitor.ts:8](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-client/student-monitor.ts#L8)
 
 Staff-only: focused time and security attempts of every student for a day.
 

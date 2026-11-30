@@ -8,7 +8,7 @@
 
 > **fetchWithKey**(`key`, `authHeaders`, `url`, `init`): `Promise`\<`Response`\>
 
-Defined in: [ui/src/api-server/ai/key-source.ts:30](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-server/ai/key-source.ts#L30)
+Defined in: [ui/src/api-server/ai/key-source.ts:30](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/ai/key-source.ts#L30)
 
 `aiFetch` with auth headers built from the current token, retried once on
 a 401 from an expiring key.

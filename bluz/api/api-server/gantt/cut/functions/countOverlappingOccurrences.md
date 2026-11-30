@@ -8,7 +8,7 @@
 
 > **countOverlappingOccurrences**(`occurrences`, `events`): `number`
 
-Defined in: [ui/src/api-server/gantt/cut.ts:550](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-server/gantt/cut.ts#L550)
+Defined in: [ui/src/api-server/gantt/cut.ts:550](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/gantt/cut.ts#L550)
 
 Number of overlapping pairs of occurrences: two occurrences on the same date
 whose time ranges intersect. Purely informational for the cut summary.

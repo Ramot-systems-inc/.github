@@ -8,7 +8,7 @@
 
 > **useParkArmed**(`dragStore`, `readOnly`): `boolean`
 
-Defined in: [ui/src/components/schedule/calendar/parked-box/ParkedEventsPanel.tsx:35](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/schedule/calendar/parked-box/ParkedEventsPanel.tsx#L35)
+Defined in: [ui/src/components/schedule/calendar/parked-box/ParkedEventsPanel.tsx:35](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/calendar/parked-box/ParkedEventsPanel.tsx#L35)
 
 True while a grid tile is being moved and may be released onto the box,
 which is when every park drop target lights up.

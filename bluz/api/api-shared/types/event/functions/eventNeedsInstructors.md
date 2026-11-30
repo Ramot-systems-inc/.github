@@ -8,7 +8,7 @@
 
 > **eventNeedsInstructors**(`type`): `boolean`
 
-Defined in: [ui/src/api-shared/types/event.ts:202](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/event.ts#L202)
+Defined in: [ui/src/api-shared/types/event.ts:202](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/event.ts#L202)
 
 Whether an event type is expected to have a מבזר, i.e. whether one missing
 is worth flagging. Prayers and breaks run without one — a break may still

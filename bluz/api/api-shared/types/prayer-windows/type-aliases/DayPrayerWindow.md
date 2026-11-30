@@ -8,7 +8,7 @@
 
 > **DayPrayerWindow** = `object`
 
-Defined in: [ui/src/api-shared/types/prayer-windows.ts:12](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/prayer-windows.ts#L12)
+Defined in: [ui/src/api-shared/types/prayer-windows.ts:12](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/prayer-windows.ts#L12)
 
 When one daily prayer holds the students on one civil day, in Israel local
 time (Beer Sheva). Drawn as a schedule tint, never stored as an event.
@@ -19,7 +19,7 @@ time (Beer Sheva). Drawn as a schedule tint, never stored as an event.
 
 > **date**: `string`
 
-Defined in: [ui/src/api-shared/types/prayer-windows.ts:14](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/prayer-windows.ts#L14)
+Defined in: [ui/src/api-shared/types/prayer-windows.ts:14](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/prayer-windows.ts#L14)
 
 Civil date, `YYYY-MM-DD`.
 
@@ -29,7 +29,7 @@ Civil date, `YYYY-MM-DD`.
 
 > **end**: `string`
 
-Defined in: [ui/src/api-shared/types/prayer-windows.ts:18](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/prayer-windows.ts#L18)
+Defined in: [ui/src/api-shared/types/prayer-windows.ts:18](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/prayer-windows.ts#L18)
 
 ***
 
@@ -37,7 +37,7 @@ Defined in: [ui/src/api-shared/types/prayer-windows.ts:18](https://github.com/Sy
 
 > **prayer**: [`DailyPrayer`](DailyPrayer.md)
 
-Defined in: [ui/src/api-shared/types/prayer-windows.ts:15](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/prayer-windows.ts#L15)
+Defined in: [ui/src/api-shared/types/prayer-windows.ts:15](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/prayer-windows.ts#L15)
 
 ***
 
@@ -45,7 +45,7 @@ Defined in: [ui/src/api-shared/types/prayer-windows.ts:15](https://github.com/Sy
 
 > **reasons**: `string`[]
 
-Defined in: [ui/src/api-shared/types/prayer-windows.ts:20](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/prayer-windows.ts#L20)
+Defined in: [ui/src/api-shared/types/prayer-windows.ts:20](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/prayer-windows.ts#L20)
 
 Hebrew names of what lengthens it (ראש חודש, קריאת התורה, …). Empty on a plain day.
 
@@ -55,6 +55,6 @@ Hebrew names of what lengthens it (ראש חודש, קריאת התורה, …).
 
 > **start**: `string`
 
-Defined in: [ui/src/api-shared/types/prayer-windows.ts:17](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/prayer-windows.ts#L17)
+Defined in: [ui/src/api-shared/types/prayer-windows.ts:17](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/prayer-windows.ts#L17)
 
 Zero-padded `HH:mm`; `end` is `"24:00"` when the prayer runs past midnight.

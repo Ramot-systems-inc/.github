@@ -8,7 +8,7 @@
 
 > **calendarWantsEvent**(`event`, `subscribers`): `boolean`
 
-Defined in: [ui/src/api-server/google/google-calendar-scope.ts:31](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-server/google/google-calendar-scope.ts#L31)
+Defined in: [ui/src/api-server/google/google-calendar-scope.ts:31](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/google/google-calendar-scope.ts#L31)
 
 A calendar holds an event when at least one of the users mirroring into it
 either syncs everything or is assigned to the event.

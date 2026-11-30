@@ -8,7 +8,7 @@
 
 > `const` **STUDENT\_SYNC\_ID**: `"students:current"` = `"students:current"`
 
-Defined in: [session-server/session-common.ts:130](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/session-server/session-common.ts#L130)
+Defined in: [session-server/session-common.ts:130](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/session-server/session-common.ts#L130)
 
 Sync-object id for the student refresh channel.
 

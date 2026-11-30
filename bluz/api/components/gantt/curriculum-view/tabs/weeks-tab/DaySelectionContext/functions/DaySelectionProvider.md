@@ -8,7 +8,7 @@
 
 > **DaySelectionProvider**(`orderedDayIds`): `Element`
 
-Defined in: [ui/src/components/gantt/curriculum-view/tabs/weeks-tab/DaySelectionContext.tsx:47](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/gantt/curriculum-view/tabs/weeks-tab/DaySelectionContext.tsx#L47)
+Defined in: [ui/src/components/gantt/curriculum-view/tabs/weeks-tab/DaySelectionContext.tsx:47](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/gantt/curriculum-view/tabs/weeks-tab/DaySelectionContext.tsx#L47)
 
 Selection state for the weeks grid's day cells. Lives above the rows so a
 range can span weeks, and holds nothing but ids — the cells stay the owners

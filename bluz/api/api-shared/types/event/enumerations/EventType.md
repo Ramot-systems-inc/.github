@@ -6,7 +6,7 @@
 
 # Enumeration: EventType
 
-Defined in: [ui/src/api-shared/types/event.ts:11](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/event.ts#L11)
+Defined in: [ui/src/api-shared/types/event.ts:11](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/event.ts#L11)
 
 Standardized Hebrew event types for the calendar engine,
 fully aligning with the Gantt engine event types.
@@ -17,7 +17,7 @@ fully aligning with the Gantt engine event types.
 
 > **BREAK**: `"הפסקה"`
 
-Defined in: [ui/src/api-shared/types/event.ts:18](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/event.ts#L18)
+Defined in: [ui/src/api-shared/types/event.ts:18](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/event.ts#L18)
 
 ***
 
@@ -25,7 +25,7 @@ Defined in: [ui/src/api-shared/types/event.ts:18](https://github.com/System-B90/
 
 > **EXERCISE**: "ע\"ע"
 
-Defined in: [ui/src/api-shared/types/event.ts:13](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/event.ts#L13)
+Defined in: [ui/src/api-shared/types/event.ts:13](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/event.ts#L13)
 
 ***
 
@@ -33,7 +33,7 @@ Defined in: [ui/src/api-shared/types/event.ts:13](https://github.com/System-B90/
 
 > **LECTURE**: `"הרצאה"`
 
-Defined in: [ui/src/api-shared/types/event.ts:14](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/event.ts#L14)
+Defined in: [ui/src/api-shared/types/event.ts:14](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/event.ts#L14)
 
 ***
 
@@ -41,7 +41,7 @@ Defined in: [ui/src/api-shared/types/event.ts:14](https://github.com/System-B90/
 
 > **OTHER**: `"אחר"`
 
-Defined in: [ui/src/api-shared/types/event.ts:20](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/event.ts#L20)
+Defined in: [ui/src/api-shared/types/event.ts:20](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/event.ts#L20)
 
 ***
 
@@ -49,7 +49,7 @@ Defined in: [ui/src/api-shared/types/event.ts:20](https://github.com/System-B90/
 
 > **PHYSICAL\_TRAINING**: "א\"ג"
 
-Defined in: [ui/src/api-shared/types/event.ts:17](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/event.ts#L17)
+Defined in: [ui/src/api-shared/types/event.ts:17](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/event.ts#L17)
 
 ***
 
@@ -57,7 +57,7 @@ Defined in: [ui/src/api-shared/types/event.ts:17](https://github.com/System-B90/
 
 > **PRAYER**: `"תפילה"`
 
-Defined in: [ui/src/api-shared/types/event.ts:19](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/event.ts#L19)
+Defined in: [ui/src/api-shared/types/event.ts:19](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/event.ts#L19)
 
 ***
 
@@ -65,7 +65,7 @@ Defined in: [ui/src/api-shared/types/event.ts:19](https://github.com/System-B90/
 
 > **SELF\_TEACHING**: "ל\"ע"
 
-Defined in: [ui/src/api-shared/types/event.ts:16](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/event.ts#L16)
+Defined in: [ui/src/api-shared/types/event.ts:16](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/event.ts#L16)
 
 ***
 
@@ -73,7 +73,7 @@ Defined in: [ui/src/api-shared/types/event.ts:16](https://github.com/System-B90/
 
 > **UNAVAILABILITY**: `"אי זמינות"`
 
-Defined in: [ui/src/api-shared/types/event.ts:26](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/event.ts#L26)
+Defined in: [ui/src/api-shared/types/event.ts:26](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/event.ts#L26)
 
 A staff member marking time they cannot instruct (אי זמינות). Lives in
 the "אי זמינויות" pseudo-room, never reaches students, and carries only
@@ -85,4 +85,4 @@ its people, times and notes — see `api-shared/unavailability.ts`.
 
 > **WORKSHOP**: `"סדנה"`
 
-Defined in: [ui/src/api-shared/types/event.ts:15](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/event.ts#L15)
+Defined in: [ui/src/api-shared/types/event.ts:15](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/event.ts#L15)

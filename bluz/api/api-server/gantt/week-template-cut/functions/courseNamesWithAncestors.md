@@ -8,7 +8,7 @@
 
 > **courseNamesWithAncestors**(`courseIds`, `courses`): `string`[]
 
-Defined in: [ui/src/api-server/gantt/week-template-cut.ts:100](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-server/gantt/week-template-cut.ts#L100)
+Defined in: [ui/src/api-server/gantt/week-template-cut.ts:100](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/gantt/week-template-cut.ts#L100)
 
 Names of the courses an event's course ids stand for, plus every ancestor.
 Templates ignore shuffles, so a template event for "Apollo" must still match

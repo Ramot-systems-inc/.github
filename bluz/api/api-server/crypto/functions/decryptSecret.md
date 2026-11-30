@@ -8,7 +8,7 @@
 
 > **decryptSecret**(`stored`): `string`
 
-Defined in: [ui/src/api-server/crypto.ts:45](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-server/crypto.ts#L45)
+Defined in: [ui/src/api-server/crypto.ts:45](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/crypto.ts#L45)
 
 Decrypts a value produced by [encryptSecret](encryptSecret.md). A value without the
 `enc:v1:` prefix is returned unchanged — covers "" and any row written

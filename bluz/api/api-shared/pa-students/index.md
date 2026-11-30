@@ -8,5 +8,6 @@
 
 ## Functions
 
+- [eventMenteesResolver](functions/eventMenteesResolver.md)
 - [menteeIds](functions/menteeIds.md)
 - [paCandidateStudents](functions/paCandidateStudents.md)

@@ -6,7 +6,7 @@
 
 # Enumeration: SnapshotChange
 
-Defined in: [ui/src/components/schedule/calendar/calendar/snapshot-diff.ts:22](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/schedule/calendar/calendar/snapshot-diff.ts#L22)
+Defined in: [ui/src/components/schedule/calendar/calendar/snapshot-diff.ts:22](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/calendar/calendar/snapshot-diff.ts#L22)
 
 How one event differs between a snapshot and the live schedule.
 
@@ -16,7 +16,7 @@ How one event differs between a snapshot and the live schedule.
 
 > **Added**: `"added"`
 
-Defined in: [ui/src/components/schedule/calendar/calendar/snapshot-diff.ts:29](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/schedule/calendar/calendar/snapshot-diff.ts#L29)
+Defined in: [ui/src/components/schedule/calendar/calendar/snapshot-diff.ts:29](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/calendar/calendar/snapshot-diff.ts#L29)
 
 Live only (added since): restoring removes it.
 
@@ -26,7 +26,7 @@ Live only (added since): restoring removes it.
 
 > **Changed**: `"changed"`
 
-Defined in: [ui/src/components/schedule/calendar/calendar/snapshot-diff.ts:25](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/schedule/calendar/calendar/snapshot-diff.ts#L25)
+Defined in: [ui/src/components/schedule/calendar/calendar/snapshot-diff.ts:25](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/calendar/calendar/snapshot-diff.ts#L25)
 
 In both, with different content: restoring writes the snapshot's back.
 
@@ -36,6 +36,6 @@ In both, with different content: restoring writes the snapshot's back.
 
 > **Deleted**: `"deleted"`
 
-Defined in: [ui/src/components/schedule/calendar/calendar/snapshot-diff.ts:27](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/schedule/calendar/calendar/snapshot-diff.ts#L27)
+Defined in: [ui/src/components/schedule/calendar/calendar/snapshot-diff.ts:27](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/calendar/calendar/snapshot-diff.ts#L27)
 
 In the snapshot only (deleted since): restoring re-creates it.

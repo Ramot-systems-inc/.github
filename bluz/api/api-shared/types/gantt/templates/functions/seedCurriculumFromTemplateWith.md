@@ -8,7 +8,7 @@
 
 > **seedCurriculumFromTemplateWith**(`curriculumId`, `template`, `ops`): `Promise`\<`void`\>
 
-Defined in: [ui/src/api-shared/types/gantt/templates.ts:93](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/gantt/templates.ts#L93)
+Defined in: [ui/src/api-shared/types/gantt/templates.ts:93](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/gantt/templates.ts#L93)
 
 Seeds a (blank) curriculum's weeks and per-day working minutes from a
 template: exactly `template.weekCount` weeks, each day's

@@ -8,7 +8,7 @@
 
 > **diffSnapshot**(`snapshotEvents`, `liveEvents`, `range`): [`SnapshotDiffEntry`](../type-aliases/SnapshotDiffEntry.md)[]
 
-Defined in: [ui/src/components/schedule/calendar/calendar/snapshot-diff.ts:72](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/schedule/calendar/calendar/snapshot-diff.ts#L72)
+Defined in: [ui/src/components/schedule/calendar/calendar/snapshot-diff.ts:72](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/calendar/calendar/snapshot-diff.ts#L72)
 
 Every event a restore of the snapshot would touch, in calendar order.
 Unchanged events are left out: restoring them does nothing.

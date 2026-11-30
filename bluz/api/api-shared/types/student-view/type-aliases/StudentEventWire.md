@@ -8,7 +8,7 @@
 
 > **StudentEventWire** = `Omit`\<[`StudentEvent`](StudentEvent.md), `"courses"` \| `"relatedCourses"` \| `"rooms"`\> & `object`
 
-Defined in: [ui/src/api-shared/types/student-view.ts:59](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/student-view.ts#L59)
+Defined in: [ui/src/api-shared/types/student-view.ts:59](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/student-view.ts#L59)
 
 Wire form of `StudentEvent`. Course and room names are shared by most of a
 day's events, and `relatedCourses` can span a whole course tree, so each

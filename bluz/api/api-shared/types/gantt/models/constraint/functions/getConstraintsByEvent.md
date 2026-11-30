@@ -8,7 +8,7 @@
 
 > **getConstraintsByEvent**(`constraints`, `eventIdsByModule`): `Record`\<`string`, [`GanttConstraint`](../type-aliases/GanttConstraint.md)[]\>
 
-Defined in: [ui/src/api-shared/types/gantt/models/constraint.ts:126](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/gantt/models/constraint.ts#L126)
+Defined in: [ui/src/api-shared/types/gantt/models/constraint.ts:126](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/gantt/models/constraint.ts#L126)
 
 Every constraint that binds each event: its own plus those of every module
 containing it. Events don't carry their constraints in the curriculum

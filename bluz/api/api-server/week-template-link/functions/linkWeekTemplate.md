@@ -8,7 +8,7 @@
 
 > **linkWeekTemplate**(`date`, `templateId`, `controller`): `Promise`\<\{ `link`: [`WeekTemplateLink`](../../../api-shared/types/week-template/type-aliases/WeekTemplateLink.md); `updatedEvents`: `number`; \}\>
 
-Defined in: [ui/src/api-server/week-template-link.ts:80](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-server/week-template-link.ts#L80)
+Defined in: [ui/src/api-server/week-template-link.ts:80](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/week-template-link.ts#L80)
 
 Link the week holding `date` to `templateId` without re-cutting it: every
 live cut event of the week is restamped, so its prayer tint and its next

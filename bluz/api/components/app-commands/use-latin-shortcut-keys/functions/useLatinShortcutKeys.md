@@ -8,7 +8,7 @@
 
 > **useLatinShortcutKeys**(): `void`
 
-Defined in: [ui/src/components/app-commands/use-latin-shortcut-keys.ts:39](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/app-commands/use-latin-shortcut-keys.ts#L39)
+Defined in: [ui/src/components/app-commands/use-latin-shortcut-keys.ts:39](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/app-commands/use-latin-shortcut-keys.ts#L39)
 
 Makes Ctrl/Cmd+letter shortcuts layout-independent (#989). The palette and
 the calendar match `KeyboardEvent.key`, so on the Hebrew layout Ctrl+Z

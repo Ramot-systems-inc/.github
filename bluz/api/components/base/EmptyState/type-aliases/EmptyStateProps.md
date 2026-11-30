@@ -8,7 +8,7 @@
 
 > **EmptyStateProps** = `object`
 
-Defined in: [ui/src/components/base/EmptyState.tsx:15](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/base/EmptyState.tsx#L15)
+Defined in: [ui/src/components/base/EmptyState.tsx:15](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/base/EmptyState.tsx#L15)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/components/base/EmptyState.tsx:15](https://github.com/System
 
 > `optional` **actionLabel?**: `string`
 
-Defined in: [ui/src/components/base/EmptyState.tsx:20](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/base/EmptyState.tsx#L20)
+Defined in: [ui/src/components/base/EmptyState.tsx:20](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/base/EmptyState.tsx#L20)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [ui/src/components/base/EmptyState.tsx:20](https://github.com/System
 
 > `optional` **hint?**: `string`
 
-Defined in: [ui/src/components/base/EmptyState.tsx:19](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/base/EmptyState.tsx#L19)
+Defined in: [ui/src/components/base/EmptyState.tsx:19](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/base/EmptyState.tsx#L19)
 
 Secondary line, e.g. what the call to action will do.
 
@@ -34,7 +34,7 @@ Secondary line, e.g. what the call to action will do.
 
 > `optional` **icon?**: `React.ElementType`
 
-Defined in: [ui/src/components/base/EmptyState.tsx:23](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/base/EmptyState.tsx#L23)
+Defined in: [ui/src/components/base/EmptyState.tsx:23](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/base/EmptyState.tsx#L23)
 
 Replaces the variant's icon, e.g. the ארגז box.
 
@@ -44,7 +44,7 @@ Replaces the variant's icon, e.g. the ארגז box.
 
 > **message**: `string`
 
-Defined in: [ui/src/components/base/EmptyState.tsx:17](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/base/EmptyState.tsx#L17)
+Defined in: [ui/src/components/base/EmptyState.tsx:17](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/base/EmptyState.tsx#L17)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [ui/src/components/base/EmptyState.tsx:17](https://github.com/System
 
 > `optional` **onAction?**: () => `void`
 
-Defined in: [ui/src/components/base/EmptyState.tsx:21](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/base/EmptyState.tsx#L21)
+Defined in: [ui/src/components/base/EmptyState.tsx:21](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/base/EmptyState.tsx#L21)
 
 #### Returns
 
@@ -64,4 +64,4 @@ Defined in: [ui/src/components/base/EmptyState.tsx:21](https://github.com/System
 
 > `optional` **variant?**: [`EmptyStateVariant`](EmptyStateVariant.md)
 
-Defined in: [ui/src/components/base/EmptyState.tsx:16](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/base/EmptyState.tsx#L16)
+Defined in: [ui/src/components/base/EmptyState.tsx:16](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/base/EmptyState.tsx#L16)

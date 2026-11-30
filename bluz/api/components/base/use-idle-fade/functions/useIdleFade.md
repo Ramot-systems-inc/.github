@@ -8,7 +8,7 @@
 
 > **useIdleFade**(`active`): `object`
 
-Defined in: [ui/src/components/base/use-idle-fade.ts:21](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/base/use-idle-fade.ts#L21)
+Defined in: [ui/src/components/base/use-idle-fade.ts:21](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/base/use-idle-fade.ts#L21)
 
 Fades floating chrome (the fullscreen exit button) once the user stops
 moving, so it does not sit over the grid on a wall display. Any activity

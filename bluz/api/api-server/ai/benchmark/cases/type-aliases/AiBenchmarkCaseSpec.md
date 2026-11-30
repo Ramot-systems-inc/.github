@@ -8,7 +8,7 @@
 
 > **AiBenchmarkCaseSpec** = `object`
 
-Defined in: [ui/src/api-server/ai/benchmark/cases.ts:50](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-server/ai/benchmark/cases.ts#L50)
+Defined in: [ui/src/api-server/ai/benchmark/cases.ts:50](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/ai/benchmark/cases.ts#L50)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/api-server/ai/benchmark/cases.ts:50](https://github.com/Syst
 
 > **checks**: `object`[]
 
-Defined in: [ui/src/api-server/ai/benchmark/cases.ts:54](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-server/ai/benchmark/cases.ts#L54)
+Defined in: [ui/src/api-server/ai/benchmark/cases.ts:54](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/ai/benchmark/cases.ts#L54)
 
 #### detail
 
@@ -48,7 +48,7 @@ Shown when the check fails, to explain what was expected.
 
 > **id**: `string`
 
-Defined in: [ui/src/api-server/ai/benchmark/cases.ts:51](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-server/ai/benchmark/cases.ts#L51)
+Defined in: [ui/src/api-server/ai/benchmark/cases.ts:51](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/ai/benchmark/cases.ts#L51)
 
 ***
 
@@ -56,7 +56,7 @@ Defined in: [ui/src/api-server/ai/benchmark/cases.ts:51](https://github.com/Syst
 
 > **prompt**: `string`
 
-Defined in: [ui/src/api-server/ai/benchmark/cases.ts:53](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-server/ai/benchmark/cases.ts#L53)
+Defined in: [ui/src/api-server/ai/benchmark/cases.ts:53](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/ai/benchmark/cases.ts#L53)
 
 ***
 
@@ -64,4 +64,4 @@ Defined in: [ui/src/api-server/ai/benchmark/cases.ts:53](https://github.com/Syst
 
 > **title**: `string`
 
-Defined in: [ui/src/api-server/ai/benchmark/cases.ts:52](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-server/ai/benchmark/cases.ts#L52)
+Defined in: [ui/src/api-server/ai/benchmark/cases.ts:52](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/ai/benchmark/cases.ts#L52)

@@ -8,7 +8,7 @@
 
 > **settledChange**(`id`, `outcome`, `sent`): [`SettledChange`](../type-aliases/SettledChange.md) \| `null`
 
-Defined in: [ui/src/components/schedule/calendar/calendar-provider/hooks/write-ledger.ts:124](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/schedule/calendar/calendar-provider/hooks/write-ledger.ts#L124)
+Defined in: [ui/src/components/schedule/calendar/calendar-provider/hooks/write-ledger.ts:124](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/calendar/calendar-provider/hooks/write-ledger.ts#L124)
 
 Turns a write outcome into the local-state change it calls for. A
 confirmation only re-applies a real server-side normalization (#156); a

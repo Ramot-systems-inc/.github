@@ -8,7 +8,7 @@
 
 > **disambiguatedSyllabusTitles**(`syllabuses`, `getCourse`): `Record`\<`string`, `string`\>
 
-Defined in: [ui/src/api-shared/gantt/syllabus-titles.ts:14](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/gantt/syllabus-titles.ts#L14)
+Defined in: [ui/src/api-shared/gantt/syllabus-titles.ts:14](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/gantt/syllabus-titles.ts#L14)
 
 Display titles for syllabuses. A title shared by several syllabuses gets its
 course names in brackets ("דמות (אפולו)"), so namesakes stay distinguishable.

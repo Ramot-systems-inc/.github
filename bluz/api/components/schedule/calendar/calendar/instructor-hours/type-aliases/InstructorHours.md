@@ -8,7 +8,7 @@
 
 > **InstructorHours** = `object`
 
-Defined in: [ui/src/components/schedule/calendar/calendar/instructor-hours.ts:5](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/schedule/calendar/calendar/instructor-hours.ts#L5)
+Defined in: [ui/src/components/schedule/calendar/calendar/instructor-hours.ts:6](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/calendar/calendar/instructor-hours.ts#L6)
 
 ## Properties
 
@@ -16,17 +16,27 @@ Defined in: [ui/src/components/schedule/calendar/calendar/instructor-hours.ts:5]
 
 > **earlyDays**: `number`
 
-Defined in: [ui/src/components/schedule/calendar/calendar/instructor-hours.ts:10](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/schedule/calendar/calendar/instructor-hours.ts#L10)
+Defined in: [ui/src/components/schedule/calendar/calendar/instructor-hours.ts:17](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/calendar/calendar/instructor-hours.ts#L17)
 
 Days (Israel time) whose first teaching starts before the early cutoff.
 
 ***
 
-### eventCount
+### instructingEvents
 
-> **eventCount**: `number`
+> **instructingEvents**: `number`
 
-Defined in: [ui/src/components/schedule/calendar/calendar/instructor-hours.ts:8](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/schedule/calendar/calendar/instructor-hours.ts#L8)
+Defined in: [ui/src/components/schedule/calendar/calendar/instructor-hours.ts:14](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/calendar/calendar/instructor-hours.ts#L14)
+
+***
+
+### instructingMinutes
+
+> **instructingMinutes**: `number`
+
+Defined in: [ui/src/components/schedule/calendar/calendar/instructor-hours.ts:9](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/calendar/calendar/instructor-hours.ts#L9)
+
+Instructing minutes, minus any time they lecture at the same moment.
 
 ***
 
@@ -34,7 +44,25 @@ Defined in: [ui/src/components/schedule/calendar/calendar/instructor-hours.ts:8]
 
 > **instructorId**: `number`
 
-Defined in: [ui/src/components/schedule/calendar/calendar/instructor-hours.ts:6](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/schedule/calendar/calendar/instructor-hours.ts#L6)
+Defined in: [ui/src/components/schedule/calendar/calendar/instructor-hours.ts:7](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/calendar/calendar/instructor-hours.ts#L7)
+
+***
+
+### lecturingEvents
+
+> **lecturingEvents**: `number`
+
+Defined in: [ui/src/components/schedule/calendar/calendar/instructor-hours.ts:15](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/calendar/calendar/instructor-hours.ts#L15)
+
+***
+
+### lecturingMinutes
+
+> **lecturingMinutes**: `number`
+
+Defined in: [ui/src/components/schedule/calendar/calendar/instructor-hours.ts:11](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/calendar/calendar/instructor-hours.ts#L11)
+
+Lecturing minutes (in `lecturers`: lectures, workshops).
 
 ***
 
@@ -42,4 +70,6 @@ Defined in: [ui/src/components/schedule/calendar/calendar/instructor-hours.ts:6]
 
 > **minutes**: `number`
 
-Defined in: [ui/src/components/schedule/calendar/calendar/instructor-hours.ts:7](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/schedule/calendar/calendar/instructor-hours.ts#L7)
+Defined in: [ui/src/components/schedule/calendar/calendar/instructor-hours.ts:13](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/calendar/calendar/instructor-hours.ts#L13)
+
+Both together; no moment counts twice.

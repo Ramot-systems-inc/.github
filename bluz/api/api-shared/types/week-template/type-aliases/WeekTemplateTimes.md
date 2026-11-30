@@ -8,7 +8,7 @@
 
 > **WeekTemplateTimes** = `object`
 
-Defined in: [ui/src/api-shared/types/week-template.ts:28](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/week-template.ts#L28)
+Defined in: [ui/src/api-shared/types/week-template.ts:28](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/week-template.ts#L28)
 
 The times a template hands the cut planner. They replace the old global
 day-start, meal and prayer preferences, so they can differ per template.
@@ -20,7 +20,7 @@ All are venue-local `"HH:mm"`.
 
 > **arvitTime**: `string`
 
-Defined in: [ui/src/api-shared/types/week-template.ts:37](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/week-template.ts#L37)
+Defined in: [ui/src/api-shared/types/week-template.ts:37](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/week-template.ts#L37)
 
 ***
 
@@ -28,7 +28,7 @@ Defined in: [ui/src/api-shared/types/week-template.ts:37](https://github.com/Sys
 
 > **breakfastTime**: `string`
 
-Defined in: [ui/src/api-shared/types/week-template.ts:32](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/week-template.ts#L32)
+Defined in: [ui/src/api-shared/types/week-template.ts:32](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/week-template.ts#L32)
 
 ***
 
@@ -36,7 +36,7 @@ Defined in: [ui/src/api-shared/types/week-template.ts:32](https://github.com/Sys
 
 > **dayStartTime**: `string`
 
-Defined in: [ui/src/api-shared/types/week-template.ts:29](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/week-template.ts#L29)
+Defined in: [ui/src/api-shared/types/week-template.ts:29](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/week-template.ts#L29)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [ui/src/api-shared/types/week-template.ts:29](https://github.com/Sys
 
 > **dinnerTime**: `string`
 
-Defined in: [ui/src/api-shared/types/week-template.ts:34](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/week-template.ts#L34)
+Defined in: [ui/src/api-shared/types/week-template.ts:34](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/week-template.ts#L34)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [ui/src/api-shared/types/week-template.ts:34](https://github.com/Sys
 
 > **lunchTime**: `string`
 
-Defined in: [ui/src/api-shared/types/week-template.ts:33](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/week-template.ts#L33)
+Defined in: [ui/src/api-shared/types/week-template.ts:33](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/week-template.ts#L33)
 
 ***
 
@@ -60,7 +60,7 @@ Defined in: [ui/src/api-shared/types/week-template.ts:33](https://github.com/Sys
 
 > **minchaTime**: `string`
 
-Defined in: [ui/src/api-shared/types/week-template.ts:36](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/week-template.ts#L36)
+Defined in: [ui/src/api-shared/types/week-template.ts:36](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/week-template.ts#L36)
 
 ***
 
@@ -68,7 +68,7 @@ Defined in: [ui/src/api-shared/types/week-template.ts:36](https://github.com/Sys
 
 > **shacharitTime**: `string`
 
-Defined in: [ui/src/api-shared/types/week-template.ts:35](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/week-template.ts#L35)
+Defined in: [ui/src/api-shared/types/week-template.ts:35](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/week-template.ts#L35)
 
 ***
 
@@ -76,6 +76,6 @@ Defined in: [ui/src/api-shared/types/week-template.ts:35](https://github.com/Sys
 
 > **weekendHomeStartTime**: `string`
 
-Defined in: [ui/src/api-shared/types/week-template.ts:31](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/week-template.ts#L31)
+Defined in: [ui/src/api-shared/types/week-template.ts:31](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/week-template.ts#L31)
 
 Day start after a weekend spent at home.

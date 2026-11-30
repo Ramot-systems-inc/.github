@@ -8,7 +8,7 @@
 
 > **ApiWeekTemplateCreatePayload** = `object`
 
-Defined in: [ui/src/api-shared/types/week-template.ts:79](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/week-template.ts#L79)
+Defined in: [ui/src/api-shared/types/week-template.ts:79](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/week-template.ts#L79)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/api-shared/types/week-template.ts:79](https://github.com/Sys
 
 > `optional` **copyTimesFrom?**: [`WeekTemplateId`](WeekTemplateId.md)
 
-Defined in: [ui/src/api-shared/types/week-template.ts:82](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/week-template.ts#L82)
+Defined in: [ui/src/api-shared/types/week-template.ts:82](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/week-template.ts#L82)
 
 Copy times from this template instead of the defaults.
 
@@ -26,4 +26,4 @@ Copy times from this template instead of the defaults.
 
 > **name**: `string`
 
-Defined in: [ui/src/api-shared/types/week-template.ts:80](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/api-shared/types/week-template.ts#L80)
+Defined in: [ui/src/api-shared/types/week-template.ts:80](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/week-template.ts#L80)

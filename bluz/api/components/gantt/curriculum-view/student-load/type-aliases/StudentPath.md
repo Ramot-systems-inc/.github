@@ -8,7 +8,7 @@
 
 > **StudentPath** = `object`
 
-Defined in: [ui/src/components/gantt/curriculum-view/student-load.ts:41](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/gantt/curriculum-view/student-load.ts#L41)
+Defined in: [ui/src/components/gantt/curriculum-view/student-load.ts:41](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/gantt/curriculum-view/student-load.ts#L41)
 
 One kind of student: a root-to-leaf chain through the course tree.
 
@@ -18,7 +18,7 @@ One kind of student: a root-to-leaf chain through the course tree.
 
 > **courseIds**: `string`[]
 
-Defined in: [ui/src/components/gantt/curriculum-view/student-load.ts:44](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/gantt/curriculum-view/student-load.ts#L44)
+Defined in: [ui/src/components/gantt/curriculum-view/student-load.ts:44](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/gantt/curriculum-view/student-load.ts#L44)
 
 Course ids from the root down to the leaf; empty when no courses exist.
 
@@ -28,7 +28,7 @@ Course ids from the root down to the leaf; empty when no courses exist.
 
 > **id**: `string`
 
-Defined in: [ui/src/components/gantt/curriculum-view/student-load.ts:42](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/gantt/curriculum-view/student-load.ts#L42)
+Defined in: [ui/src/components/gantt/curriculum-view/student-load.ts:42](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/gantt/curriculum-view/student-load.ts#L42)
 
 ***
 
@@ -36,6 +36,6 @@ Defined in: [ui/src/components/gantt/curriculum-view/student-load.ts:42](https:/
 
 > **label**: `string`
 
-Defined in: [ui/src/components/gantt/curriculum-view/student-load.ts:46](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/gantt/curriculum-view/student-load.ts#L46)
+Defined in: [ui/src/components/gantt/curriculum-view/student-load.ts:46](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/gantt/curriculum-view/student-load.ts#L46)
 
 Display name — the chain below the root, e.g. "אפולו › צוות א".

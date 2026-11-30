@@ -8,7 +8,7 @@
 
 > **ConstraintRowsProps** = `object`
 
-Defined in: [ui/src/components/gantt/module-dialog/constraints/ConstraintRows.tsx:13](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/gantt/module-dialog/constraints/ConstraintRows.tsx#L13)
+Defined in: [ui/src/components/gantt/module-dialog/constraints/ConstraintRows.tsx:13](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/gantt/module-dialog/constraints/ConstraintRows.tsx#L13)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/components/gantt/module-dialog/constraints/ConstraintRows.ts
 
 > **editor**: [`ConstraintEditor`](../../use-constraint-editor/type-aliases/ConstraintEditor.md)
 
-Defined in: [ui/src/components/gantt/module-dialog/constraints/ConstraintRows.tsx:14](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/gantt/module-dialog/constraints/ConstraintRows.tsx#L14)
+Defined in: [ui/src/components/gantt/module-dialog/constraints/ConstraintRows.tsx:14](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/gantt/module-dialog/constraints/ConstraintRows.tsx#L14)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [ui/src/components/gantt/module-dialog/constraints/ConstraintRows.ts
 
 > **emptyText**: `string`
 
-Defined in: [ui/src/components/gantt/module-dialog/constraints/ConstraintRows.tsx:16](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/gantt/module-dialog/constraints/ConstraintRows.tsx#L16)
+Defined in: [ui/src/components/gantt/module-dialog/constraints/ConstraintRows.tsx:16](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/gantt/module-dialog/constraints/ConstraintRows.tsx#L16)
 
 Shown when there are no saved constraints and no open draft.
 
@@ -34,6 +34,6 @@ Shown when there are no saved constraints and no open draft.
 
 > `optional` **prefix?**: `ReactNode`
 
-Defined in: [ui/src/components/gantt/module-dialog/constraints/ConstraintRows.tsx:18](https://github.com/System-B90/Bluz/blob/04ebae9cb334a01c6e7a55f885993f021e83cd92/ui/src/components/gantt/module-dialog/constraints/ConstraintRows.tsx#L18)
+Defined in: [ui/src/components/gantt/module-dialog/constraints/ConstraintRows.tsx:18](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/gantt/module-dialog/constraints/ConstraintRows.tsx#L18)
 
 Read-only rows rendered above the editable ones (e.g. virtual ones).
