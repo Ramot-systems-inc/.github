@@ -8,7 +8,7 @@
 
 > **buildStudentSchedule**(`date`, `controller`, `ownGroups?`): `Promise`\<[`ApiStudentScheduleGetResponse`](../../../api-shared/types/student-view/type-aliases/ApiStudentScheduleGetResponse.md)\>
 
-Defined in: [ui/src/api-server/student-view.ts:231](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/student-view.ts#L231)
+Defined in: [ui/src/api-server/student-view.ts:231](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/student-view.ts#L231)
 
 Builds the student projection of a single day's schedule.
 
@@ -29,7 +29,7 @@ events are excluded by `DbEvent.getInRange` itself.
 
 ### ownGroups?
 
-[`OwnHiveGroups`](../../student-own-groups/type-aliases/OwnHiveGroups.md) \| `Promise`\<[`OwnHiveGroups`](../../student-own-groups/type-aliases/OwnHiveGroups.md) \| `null`\> \| `null`
+[`OwnHiveGroups`](../../student-own-groups/type-aliases/OwnHiveGroups.md) \| `Promise`\<[`OwnHiveGroups`](../../student-own-groups/type-aliases/OwnHiveGroups.md) \| `null`\> \| `null` = `null`
 
 The viewer's own Hive groups (`getOwnHiveGroups`), or null
 for staff and when Hive could not say. They only pick the board's default

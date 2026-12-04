@@ -8,7 +8,7 @@
 
 > **isDeletedBreak**(`document`, `manuallyDeletedKeys`): `boolean`
 
-Defined in: [ui/src/api-shared/gantt/reload-diff.ts:47](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/gantt/reload-diff.ts#L47)
+Defined in: [ui/src/api-shared/gantt/reload-diff.ts:47](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/gantt/reload-diff.ts#L47)
 
 Whether a planned occurrence is a break a human deleted from the schedule.
 Other deleted occurrences come back parked for the user to place; a parked

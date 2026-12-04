@@ -6,7 +6,7 @@
 
 # Enumeration: AiToolDanger
 
-Defined in: [ui/src/api-shared/types/ai.ts:66](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/ai.ts#L66)
+Defined in: [ui/src/api-shared/types/ai.ts:66](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/ai.ts#L66)
 
 How much damage running a tool can do. Drives the color, the wording and
 the extra confirmation on the approval card — a reversible edit and an
@@ -18,7 +18,7 @@ irreversible delete must not look alike.
 
 > **Caution**: `"caution"`
 
-Defined in: [ui/src/api-shared/types/ai.ts:70](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/ai.ts#L70)
+Defined in: [ui/src/api-shared/types/ai.ts:70](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/ai.ts#L70)
 
 Changes stored data; recoverable through history.
 
@@ -28,7 +28,7 @@ Changes stored data; recoverable through history.
 
 > **Destructive**: `"destructive"`
 
-Defined in: [ui/src/api-shared/types/ai.ts:72](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/ai.ts#L72)
+Defined in: [ui/src/api-shared/types/ai.ts:72](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/ai.ts#L72)
 
 Destroys or overwrites data at scale. Needs an explicit re-confirm.
 
@@ -38,6 +38,6 @@ Destroys or overwrites data at scale. Needs an explicit re-confirm.
 
 > **Safe**: `"safe"`
 
-Defined in: [ui/src/api-shared/types/ai.ts:68](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/ai.ts#L68)
+Defined in: [ui/src/api-shared/types/ai.ts:68](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/ai.ts#L68)
 
 Reads only, or a write that loses nothing.

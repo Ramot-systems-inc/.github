@@ -8,10 +8,13 @@
 
 > **ReservationFields**(`__namedParameters`): `Element`
 
-Defined in: [ui/src/components/schedule/event-dialog/ReservationFields.tsx:18](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/event-dialog/ReservationFields.tsx#L18)
+Defined in: [ui/src/components/schedule/event-dialog/ReservationFields.tsx:32](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/event-dialog/ReservationFields.tsx#L32)
 
-The event dialog's body in its שיריון כיתה mode: the type picker (to switch
-back), the rooms and times the drag seeded, and who the reservation is for.
+A room reservation's fields, laid out in the event dialog's own order so
+the two read alike: who (where an event has its name) beside the date and
+times, then notes, then the type and rooms (where an event classifies
+itself). Shared by the event dialog's שיריון כיתה mode and the
+reservation dialog.
 
 ## Parameters
 
@@ -25,9 +28,12 @@ back), the rooms and times the drag seeded, and who the reservation is for.
 
 (`update`) => `void`
 
-#### onReservingChange
+#### onReservingChange?
 
 (`reserving`) => `void`
+
+Shows the type picker, to switch back to an event. Omitted for a saved
+reservation: it never turns into an event.
 
 #### onUpdate
 
@@ -35,7 +41,7 @@ back), the rooms and times the drag seeded, and who the reservation is for.
 
 #### reserver
 
-[`ReserverDetails`](../../../../settings-dialog/tabs/global/room-settings/reservations/ReserverFields/type-aliases/ReserverDetails.md)
+[`ReserverDetails`](../../ReserverField/type-aliases/ReserverDetails.md)
 
 ## Returns
 

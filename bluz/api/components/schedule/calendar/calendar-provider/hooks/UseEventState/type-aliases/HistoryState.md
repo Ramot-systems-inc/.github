@@ -8,7 +8,7 @@
 
 > **HistoryState** = `object`
 
-Defined in: [ui/src/components/schedule/calendar/calendar-provider/hooks/UseEventState.ts:24](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/calendar/calendar-provider/hooks/UseEventState.ts#L24)
+Defined in: [ui/src/components/schedule/calendar/calendar-provider/hooks/UseEventState.ts:24](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/calendar-provider/hooks/UseEventState.ts#L24)
 
 Undo history as per-event inverse operations, not whole-array snapshots
 (#935). A snapshot also captured every *other* user's state at that moment,
@@ -20,7 +20,7 @@ so undo reverted their live edits too - and pushed that to the server.
 
 > **future**: `HistoryEntry`[]
 
-Defined in: [ui/src/components/schedule/calendar/calendar-provider/hooks/UseEventState.ts:27](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/calendar/calendar-provider/hooks/UseEventState.ts#L27)
+Defined in: [ui/src/components/schedule/calendar/calendar-provider/hooks/UseEventState.ts:27](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/calendar-provider/hooks/UseEventState.ts#L27)
 
 ***
 
@@ -28,7 +28,7 @@ Defined in: [ui/src/components/schedule/calendar/calendar-provider/hooks/UseEven
 
 > **past**: `HistoryEntry`[]
 
-Defined in: [ui/src/components/schedule/calendar/calendar-provider/hooks/UseEventState.ts:25](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/calendar/calendar-provider/hooks/UseEventState.ts#L25)
+Defined in: [ui/src/components/schedule/calendar/calendar-provider/hooks/UseEventState.ts:25](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/calendar-provider/hooks/UseEventState.ts#L25)
 
 ***
 
@@ -36,4 +36,4 @@ Defined in: [ui/src/components/schedule/calendar/calendar-provider/hooks/UseEven
 
 > **present**: [`Event`](../../../../../../../api-shared/types/event/type-aliases/Event.md)[]
 
-Defined in: [ui/src/components/schedule/calendar/calendar-provider/hooks/UseEventState.ts:26](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/calendar/calendar-provider/hooks/UseEventState.ts#L26)
+Defined in: [ui/src/components/schedule/calendar/calendar-provider/hooks/UseEventState.ts:26](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/calendar-provider/hooks/UseEventState.ts#L26)

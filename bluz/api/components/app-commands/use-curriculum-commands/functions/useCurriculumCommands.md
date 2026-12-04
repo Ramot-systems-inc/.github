@@ -8,7 +8,7 @@
 
 > **useCurriculumCommands**(`__namedParameters`): `void`
 
-Defined in: [ui/src/components/app-commands/use-curriculum-commands.tsx:28](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/app-commands/use-curriculum-commands.tsx#L28)
+Defined in: [ui/src/components/app-commands/use-curriculum-commands.tsx:28](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/app-commands/use-curriculum-commands.tsx#L28)
 
 Entity lane over the curriculum list — the palette equivalent of opening the
 curriculum drawer and picking one. Contributed by the drawer itself, which

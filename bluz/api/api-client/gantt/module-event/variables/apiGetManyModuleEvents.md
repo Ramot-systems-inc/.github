@@ -8,7 +8,7 @@
 
 > **apiGetManyModuleEvents**: (`ids`, `options?`) => `Promise`\<`Record`\<`string`, `object` & [`BaseGantItem`](../../../../api-shared/types/gantt/models/shared/type-aliases/BaseGantItem.md) & [`BaseDocument`](../../base/type-aliases/BaseDocument.md)\>\>
 
-Defined in: [ui/src/api-client/gantt/module-event.ts:18](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-client/gantt/module-event.ts#L18)
+Defined in: [ui/src/api-client/gantt/module-event.ts:18](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-client/gantt/module-event.ts#L18)
 
 ## Parameters
 

@@ -8,7 +8,7 @@
 
 > **futureDateParam**(`searchParams`, `now?`): `string` \| `null`
 
-Defined in: [ui/src/api-server/student-future-date.ts:13](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/student-future-date.ts#L13)
+Defined in: [ui/src/api-server/student-future-date.ts:13](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/student-future-date.ts#L13)
 
 The first `?date=` value that points more than [FUTURE\_DATE\_PROBE\_MS](../../../api-shared/types/student-view/variables/FUTURE_DATE_PROBE_MS.md)
 past `now`, or null. A bare `yyyy-MM-dd` means the start of that day in

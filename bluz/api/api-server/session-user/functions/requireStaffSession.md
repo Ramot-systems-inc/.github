@@ -8,7 +8,7 @@
 
 > **requireStaffSession**(): `Promise`\<`AuthSessionUser` & `object`\>
 
-Defined in: [ui/src/api-server/session-user.ts:264](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/session-user.ts#L264)
+Defined in: [ui/src/api-server/session-user.ts:264](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/session-user.ts#L264)
 
 Gates a route to Segel/Admin clearance (#199). Accepts a browser session or
 a personal access token. Throws so callers can just

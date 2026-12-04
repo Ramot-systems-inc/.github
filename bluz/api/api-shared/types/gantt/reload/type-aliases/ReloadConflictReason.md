@@ -8,7 +8,7 @@
 
 > **ReloadConflictReason** = `object`
 
-Defined in: [ui/src/api-shared/types/gantt/reload.ts:50](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/gantt/reload.ts#L50)
+Defined in: [ui/src/api-shared/types/gantt/reload.ts:50](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/gantt/reload.ts#L50)
 
 Why a change was withheld: the event carries a manual edit.
 
@@ -18,7 +18,7 @@ Why a change was withheld: the event carries a manual edit.
 
 > **actorName**: `null` \| `string`
 
-Defined in: [ui/src/api-shared/types/gantt/reload.ts:53](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/gantt/reload.ts#L53)
+Defined in: [ui/src/api-shared/types/gantt/reload.ts:53](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/gantt/reload.ts#L53)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [ui/src/api-shared/types/gantt/reload.ts:53](https://github.com/Ramo
 
 > **changedAt**: `string`
 
-Defined in: [ui/src/api-shared/types/gantt/reload.ts:55](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/gantt/reload.ts#L55)
+Defined in: [ui/src/api-shared/types/gantt/reload.ts:55](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/gantt/reload.ts#L55)
 
 ISO datetime of the last manual change.
 
@@ -36,6 +36,6 @@ ISO datetime of the last manual change.
 
 > **initiator**: `string`
 
-Defined in: [ui/src/api-shared/types/gantt/reload.ts:52](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/gantt/reload.ts#L52)
+Defined in: [ui/src/api-shared/types/gantt/reload.ts:52](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/gantt/reload.ts#L52)
 
 Initiator of the last manual change.

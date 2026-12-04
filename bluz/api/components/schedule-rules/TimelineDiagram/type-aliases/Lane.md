@@ -8,7 +8,7 @@
 
 > **Lane** = `object`
 
-Defined in: [ui/src/components/schedule-rules/TimelineDiagram.tsx:36](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule-rules/TimelineDiagram.tsx#L36)
+Defined in: [ui/src/components/schedule-rules/TimelineDiagram.tsx:36](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule-rules/TimelineDiagram.tsx#L36)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/components/schedule-rules/TimelineDiagram.tsx:36](https://gi
 
 > **label**: `string`
 
-Defined in: [ui/src/components/schedule-rules/TimelineDiagram.tsx:36](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule-rules/TimelineDiagram.tsx#L36)
+Defined in: [ui/src/components/schedule-rules/TimelineDiagram.tsx:36](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule-rules/TimelineDiagram.tsx#L36)
 
 ***
 
@@ -24,4 +24,4 @@ Defined in: [ui/src/components/schedule-rules/TimelineDiagram.tsx:36](https://gi
 
 > **segments**: [`Segment`](Segment.md)[]
 
-Defined in: [ui/src/components/schedule-rules/TimelineDiagram.tsx:36](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule-rules/TimelineDiagram.tsx#L36)
+Defined in: [ui/src/components/schedule-rules/TimelineDiagram.tsx:36](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule-rules/TimelineDiagram.tsx#L36)

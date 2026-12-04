@@ -8,6 +8,6 @@
 
 > `const` **UNAVAILABILITY\_ROOM**: [`CustomRoom`](../../types/room/type-aliases/CustomRoom.md)
 
-Defined in: [ui/src/api-shared/unavailability.ts:12](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/unavailability.ts#L12)
+Defined in: [ui/src/api-shared/unavailability.ts:12](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/unavailability.ts#L12)
 
 The pseudo-room's day-view column.

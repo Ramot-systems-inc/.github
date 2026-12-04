@@ -8,7 +8,7 @@
 
 > `const` **get**: () => `Promise`\<[`CustomColor`](../../../../../api-shared/types/custom-color/type-aliases/CustomColor.md)[]\> = `getDbCustomColors`
 
-Defined in: [ui/src/api-server/db-custom-colors.ts:55](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/db-custom-colors.ts#L55)
+Defined in: [ui/src/api-server/db-custom-colors.ts:55](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/db-custom-colors.ts#L55)
 
 ## Returns
 

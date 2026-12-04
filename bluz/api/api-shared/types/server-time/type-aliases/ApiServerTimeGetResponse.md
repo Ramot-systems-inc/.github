@@ -8,7 +8,7 @@
 
 > **ApiServerTimeGetResponse** = `object`
 
-Defined in: [ui/src/api-shared/types/server-time.ts:5](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/server-time.ts#L5)
+Defined in: [ui/src/api-shared/types/server-time.ts:5](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/server-time.ts#L5)
 
 `GET /api/server-time` — the server clock, for students and staff alike.
 Part of the student surface: the envelope is closed, `now` and nothing else.
@@ -19,6 +19,6 @@ Part of the student surface: the envelope is closed, `now` and nothing else.
 
 > **now**: `number`
 
-Defined in: [ui/src/api-shared/types/server-time.ts:7](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/server-time.ts#L7)
+Defined in: [ui/src/api-shared/types/server-time.ts:7](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/server-time.ts#L7)
 
 Epoch ms when the response was built.

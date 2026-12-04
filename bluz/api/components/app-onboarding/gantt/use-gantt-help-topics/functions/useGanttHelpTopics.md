@@ -8,7 +8,7 @@
 
 > **useGanttHelpTopics**(): `void`
 
-Defined in: [ui/src/components/app-onboarding/gantt/use-gantt-help-topics.tsx:26](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/app-onboarding/gantt/use-gantt-help-topics.tsx#L26)
+Defined in: [ui/src/components/app-onboarding/gantt/use-gantt-help-topics.tsx:26](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/app-onboarding/gantt/use-gantt-help-topics.tsx#L26)
 
 The returning-user half of #659: the same concepts as the tour, readable at
 any time from the "?" panel, without a spotlight chasing the screen.

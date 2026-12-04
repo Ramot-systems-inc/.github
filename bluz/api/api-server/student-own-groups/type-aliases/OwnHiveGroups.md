@@ -8,7 +8,7 @@
 
 > **OwnHiveGroups** = `object`
 
-Defined in: [ui/src/api-server/student-own-groups.ts:5](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/student-own-groups.ts#L5)
+Defined in: [ui/src/api-server/student-own-groups.ts:5](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/student-own-groups.ts#L5)
 
 A student's own Hive student groups, as their own Hive login sees them.
 
@@ -18,7 +18,7 @@ A student's own Hive student groups, as their own Hive login sees them.
 
 > **groups**: `Pick`\<`Class`, `"id"` \| `"name"`\>[]
 
-Defined in: [ui/src/api-server/student-own-groups.ts:12](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/student-own-groups.ts#L12)
+Defined in: [ui/src/api-server/student-own-groups.ts:12](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/student-own-groups.ts#L12)
 
 Student groups the student's token could list, for name matching. Empty
 when Hive refuses a Hanich the listing: explicit links still resolve.
@@ -29,6 +29,6 @@ when Hive refuses a Hanich the listing: explicit links still resolve.
 
 > **memberOf**: `ReadonlySet`\<`number`\>
 
-Defined in: [ui/src/api-server/student-own-groups.ts:7](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/student-own-groups.ts#L7)
+Defined in: [ui/src/api-server/student-own-groups.ts:7](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/student-own-groups.ts#L7)
 
 Hive group ids the student is a member of (`me.classes`).

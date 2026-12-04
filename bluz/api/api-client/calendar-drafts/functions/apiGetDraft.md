@@ -8,7 +8,7 @@
 
 > **apiGetDraft**(`draftId`, `iterationId?`): `Promise`\<\{ `draft`: [`CalendarDraft`](../../../api-shared/types/type-aliases/CalendarDraft.md); `events`: [`Event`](../../../api-shared/types/event/type-aliases/Event.md)[]; \}\>
 
-Defined in: [ui/src/api-client/calendar-drafts.ts:67](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-client/calendar-drafts.ts#L67)
+Defined in: [ui/src/api-client/calendar-drafts.ts:67](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-client/calendar-drafts.ts#L67)
 
 Fetches one draft including its events, mapped into the client Event shape.
 

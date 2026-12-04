@@ -8,4 +8,4 @@
 
 > `const` **dayApi**: [`BasicGantApi`](../../base/type-aliases/BasicGantApi.md)\<[`GanttDay`](../../../../api-shared/types/gantt/models/day/type-aliases/GanttDay.md), [`CreateGanttDayPayload`](../../../../api-shared/types/gantt/create-payloads/type-aliases/CreateGanttDayPayload.md)\>
 
-Defined in: [ui/src/api-client/gantt/day.ts:12](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-client/gantt/day.ts#L12)
+Defined in: [ui/src/api-client/gantt/day.ts:12](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-client/gantt/day.ts#L12)

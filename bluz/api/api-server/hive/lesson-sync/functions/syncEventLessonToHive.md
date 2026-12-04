@@ -8,7 +8,7 @@
 
 > **syncEventLessonToHive**(`event`, `action`, `controller?`, `previous?`): `void`
 
-Defined in: [ui/src/api-server/hive/lesson-sync.ts:122](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/hive/lesson-sync.ts#L122)
+Defined in: [ui/src/api-server/hive/lesson-sync.ts:122](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/hive/lesson-sync.ts#L122)
 
 Fire-and-forget hook on the event write routes, mirroring how Google
 Calendar sync is attached: it can never fail the Bluz write it accompanies.

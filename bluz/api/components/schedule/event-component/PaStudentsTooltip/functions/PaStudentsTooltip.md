@@ -8,7 +8,7 @@
 
 > **PaStudentsTooltip**(`__namedParameters`): `Element`
 
-Defined in: [ui/src/components/schedule/event-component/PaStudentsTooltip.tsx:23](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/event-component/PaStudentsTooltip.tsx#L23)
+Defined in: [ui/src/components/schedule/event-component/PaStudentsTooltip.tsx:23](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/event-component/PaStudentsTooltip.tsx#L23)
 
 Tooltip body of an event's פ"א icon: which of the PA instructor's students
 (Hive mentees) are in the event's shuffles/courses, and so can be taken out

@@ -8,7 +8,7 @@
 
 > **resolveWritableIterationFromRequest**(`request`): `Promise`\<[`ResolvedIteration`](../type-aliases/ResolvedIteration.md)\>
 
-Defined in: [ui/src/api-server/iteration-request.ts:74](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/iteration-request.ts#L74)
+Defined in: [ui/src/api-server/iteration-request.ts:74](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/iteration-request.ts#L74)
 
 Same as [resolveIterationFromRequest](resolveIterationFromRequest.md) but rejects writes to a past
 (non-current) iteration. Use for POST/PUT/PATCH/DELETE handlers.

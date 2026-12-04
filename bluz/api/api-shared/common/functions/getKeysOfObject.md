@@ -6,9 +6,9 @@
 
 # Function: getKeysOfObject()
 
-> **getKeysOfObject**\<`T`\>(`obj`): keyof `T`[]
+> **getKeysOfObject**\<`T`\>(`obj`): (keyof `T`)[]
 
-Defined in: [ui/src/api-shared/common.ts:8](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/common.ts#L8)
+Defined in: [ui/src/api-shared/common.ts:8](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/common.ts#L8)
 
 ## Type Parameters
 
@@ -24,4 +24,4 @@ Defined in: [ui/src/api-shared/common.ts:8](https://github.com/Ramot-systems-inc
 
 ## Returns
 
-keyof `T`[]
+(keyof `T`)[]

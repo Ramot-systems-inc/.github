@@ -8,7 +8,7 @@
 
 > **ShuffleDeleteDialogProps** = `object`
 
-Defined in: [ui/src/components/gantt/syllabus-dialog/ShuffleDeleteDialog.tsx:22](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/gantt/syllabus-dialog/ShuffleDeleteDialog.tsx#L22)
+Defined in: [ui/src/components/gantt/syllabus-dialog/ShuffleDeleteDialog.tsx:22](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/syllabus-dialog/ShuffleDeleteDialog.tsx#L22)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/components/gantt/syllabus-dialog/ShuffleDeleteDialog.tsx:22]
 
 > **onCancel**: () => `void`
 
-Defined in: [ui/src/components/gantt/syllabus-dialog/ShuffleDeleteDialog.tsx:28](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/gantt/syllabus-dialog/ShuffleDeleteDialog.tsx#L28)
+Defined in: [ui/src/components/gantt/syllabus-dialog/ShuffleDeleteDialog.tsx:28](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/syllabus-dialog/ShuffleDeleteDialog.tsx#L28)
 
 #### Returns
 
@@ -28,7 +28,7 @@ Defined in: [ui/src/components/gantt/syllabus-dialog/ShuffleDeleteDialog.tsx:28]
 
 > **onConfirm**: () => `void`
 
-Defined in: [ui/src/components/gantt/syllabus-dialog/ShuffleDeleteDialog.tsx:29](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/gantt/syllabus-dialog/ShuffleDeleteDialog.tsx#L29)
+Defined in: [ui/src/components/gantt/syllabus-dialog/ShuffleDeleteDialog.tsx:29](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/syllabus-dialog/ShuffleDeleteDialog.tsx#L29)
 
 #### Returns
 
@@ -40,7 +40,7 @@ Defined in: [ui/src/components/gantt/syllabus-dialog/ShuffleDeleteDialog.tsx:29]
 
 > **open**: `boolean`
 
-Defined in: [ui/src/components/gantt/syllabus-dialog/ShuffleDeleteDialog.tsx:23](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/gantt/syllabus-dialog/ShuffleDeleteDialog.tsx#L23)
+Defined in: [ui/src/components/gantt/syllabus-dialog/ShuffleDeleteDialog.tsx:23](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/syllabus-dialog/ShuffleDeleteDialog.tsx#L23)
 
 ***
 
@@ -48,7 +48,7 @@ Defined in: [ui/src/components/gantt/syllabus-dialog/ShuffleDeleteDialog.tsx:23]
 
 > **removed**: `string`[]
 
-Defined in: [ui/src/components/gantt/syllabus-dialog/ShuffleDeleteDialog.tsx:25](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/gantt/syllabus-dialog/ShuffleDeleteDialog.tsx#L25)
+Defined in: [ui/src/components/gantt/syllabus-dialog/ShuffleDeleteDialog.tsx:25](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/syllabus-dialog/ShuffleDeleteDialog.tsx#L25)
 
 Shuffle names about to be deleted from the syllabus.
 
@@ -58,6 +58,6 @@ Shuffle names about to be deleted from the syllabus.
 
 > **usages**: [`ShuffleUsages`](../../../../../api-shared/types/gantt/shuffles/type-aliases/ShuffleUsages.md)
 
-Defined in: [ui/src/components/gantt/syllabus-dialog/ShuffleDeleteDialog.tsx:27](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/gantt/syllabus-dialog/ShuffleDeleteDialog.tsx#L27)
+Defined in: [ui/src/components/gantt/syllabus-dialog/ShuffleDeleteDialog.tsx:27](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/syllabus-dialog/ShuffleDeleteDialog.tsx#L27)
 
 Modules and events currently tagged with those names.

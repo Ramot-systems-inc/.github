@@ -8,7 +8,7 @@
 
 > **buildGanttEventLink**(`event`, `iterationId?`): `string` \| `undefined`
 
-Defined in: [ui/src/components/schedule/event-dialog/utils.ts:20](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/event-dialog/utils.ts#L20)
+Defined in: [ui/src/components/schedule/event-dialog/utils.ts:20](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/event-dialog/utils.ts#L20)
 
 Builds the "go to gantt event" link. `gc` and `it` must both ride along
 or the gantt page has no curriculum/iteration to load and `ge` is a

@@ -8,7 +8,7 @@
 
 > **ScheduleTourDeps** = `object`
 
-Defined in: [ui/src/components/app-onboarding/schedule/tours/types.ts:4](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/app-onboarding/schedule/tours/types.ts#L4)
+Defined in: [ui/src/components/app-onboarding/schedule/tours/types.ts:4](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/app-onboarding/schedule/tours/types.ts#L4)
 
 What the schedule's tours need from the screen, to drive it as they go.
 
@@ -18,7 +18,7 @@ What the schedule's tours need from the screen, to drive it as they go.
 
 > **openDockPanel**: (`panel`) => `void`
 
-Defined in: [ui/src/components/app-onboarding/schedule/tours/types.ts:6](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/app-onboarding/schedule/tours/types.ts#L6)
+Defined in: [ui/src/components/app-onboarding/schedule/tours/types.ts:6](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/app-onboarding/schedule/tours/types.ts#L6)
 
 Opens a side-dock panel, so a step can point into it.
 

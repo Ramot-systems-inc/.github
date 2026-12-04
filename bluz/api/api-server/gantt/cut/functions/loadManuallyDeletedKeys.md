@@ -8,7 +8,7 @@
 
 > **loadManuallyDeletedKeys**(`controller`, `curriculumId`, `week?`): `Promise`\<`Set`\<`string`\>\>
 
-Defined in: [ui/src/api-server/gantt/cut.ts:1001](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/gantt/cut.ts#L1001)
+Defined in: [ui/src/api-server/gantt/cut.ts:1001](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/gantt/cut.ts#L1001)
 
 Occurrences a human deleted from the schedule since the cut: archived cut
 events whose change log holds a non-gantt archive row. Archives written by

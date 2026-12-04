@@ -8,7 +8,7 @@
 
 > **HoursFormat** = `"clock"` \| `"decimal"` \| `"minutes"`
 
-Defined in: [ui/src/components/gantt/curriculum-view/gantt-time-utils.ts:60](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/gantt/curriculum-view/gantt-time-utils.ts#L60)
+Defined in: [ui/src/components/gantt/curriculum-view/gantt-time-utils.ts:60](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/curriculum-view/gantt-time-utils.ts#L60)
 
 How hour amounts render: decimal hours (0.75), clock (0:45) or whole
 minutes (45). Per viewer, picked in the gantt toolbar (#813).

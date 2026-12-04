@@ -8,7 +8,7 @@
 
 > **ganttLinkCandidates**(`curriculum`, `event`): [`GanttLinkCandidate`](../type-aliases/GanttLinkCandidate.md)[]
 
-Defined in: [ui/src/components/schedule/event-dialog/gantt-link-candidates.ts:24](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/event-dialog/gantt-link-candidates.ts#L24)
+Defined in: [ui/src/components/schedule/event-dialog/gantt-link-candidates.ts:24](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/event-dialog/gantt-link-candidates.ts#L24)
 
 Every event of the linked curriculum, in gantt order, scored against the
 schedule event's Hive lesson (3), module (2) or subject (1) so the likely

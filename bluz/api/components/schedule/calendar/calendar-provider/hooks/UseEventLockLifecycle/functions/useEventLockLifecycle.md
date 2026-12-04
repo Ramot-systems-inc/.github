@@ -8,7 +8,7 @@
 
 > **useEventLockLifecycle**(`openId`, `lockEvent`, `unlockEvent`): `void`
 
-Defined in: [ui/src/components/schedule/calendar/calendar-provider/hooks/UseEventLockLifecycle.ts:20](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/calendar/calendar-provider/hooks/UseEventLockLifecycle.ts#L20)
+Defined in: [ui/src/components/schedule/calendar/calendar-provider/hooks/UseEventLockLifecycle.ts:20](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/calendar-provider/hooks/UseEventLockLifecycle.ts#L20)
 
 Holds an event lock for as long as its dialog is open.
 

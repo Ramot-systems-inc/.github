@@ -8,7 +8,7 @@
 
 > **importRow**(`table`, `source`, `typeName`, `id`, `now`): `Record`\<`string`, `unknown`\>
 
-Defined in: [ui/src/api-server/gantt/import-tree.ts:53](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/gantt/import-tree.ts#L53)
+Defined in: [ui/src/api-server/gantt/import-tree.ts:53](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/gantt/import-tree.ts#L53)
 
 Builds an insert row for an exported entity: every real column of the
 target table is carried over (recurrence, shuffles, lecturers, room

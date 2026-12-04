@@ -8,7 +8,7 @@
 
 > **ErrorSurfaceProps** = `object`
 
-Defined in: [ui/src/components/errors/ErrorSurface.tsx:14](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/errors/ErrorSurface.tsx#L14)
+Defined in: [ui/src/components/errors/ErrorSurface.tsx:14](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/errors/ErrorSurface.tsx#L14)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/components/errors/ErrorSurface.tsx:14](https://github.com/Ra
 
 > `optional` **actions?**: [`ErrorSurfaceAction`](ErrorSurfaceAction.md)[]
 
-Defined in: [ui/src/components/errors/ErrorSurface.tsx:19](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/errors/ErrorSurface.tsx#L19)
+Defined in: [ui/src/components/errors/ErrorSurface.tsx:19](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/errors/ErrorSurface.tsx#L19)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [ui/src/components/errors/ErrorSurface.tsx:19](https://github.com/Ra
 
 > **description**: `string`
 
-Defined in: [ui/src/components/errors/ErrorSurface.tsx:16](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/errors/ErrorSurface.tsx#L16)
+Defined in: [ui/src/components/errors/ErrorSurface.tsx:16](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/errors/ErrorSurface.tsx#L16)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [ui/src/components/errors/ErrorSurface.tsx:16](https://github.com/Ra
 
 > `optional` **details?**: `string`
 
-Defined in: [ui/src/components/errors/ErrorSurface.tsx:18](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/errors/ErrorSurface.tsx#L18)
+Defined in: [ui/src/components/errors/ErrorSurface.tsx:18](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/errors/ErrorSurface.tsx#L18)
 
 Short technical hint (digest / message). Rendered monospace, muted.
 
@@ -42,4 +42,4 @@ Short technical hint (digest / message). Rendered monospace, muted.
 
 > **title**: `string`
 
-Defined in: [ui/src/components/errors/ErrorSurface.tsx:15](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/errors/ErrorSurface.tsx#L15)
+Defined in: [ui/src/components/errors/ErrorSurface.tsx:15](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/errors/ErrorSurface.tsx#L15)

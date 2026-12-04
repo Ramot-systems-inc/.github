@@ -8,7 +8,7 @@
 
 > **DragOverState** = `object`
 
-Defined in: [ui/src/components/base/dnd/drag-over-store.tsx:38](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/base/dnd/drag-over-store.tsx#L38)
+Defined in: [ui/src/components/base/dnd/drag-over-store.tsx:38](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/dnd/drag-over-store.tsx#L38)
 
 The drag in flight inside one `DndContext`, as its drop targets read it.
 
@@ -26,7 +26,7 @@ crossing re-renders only the target the drag left and the one it entered.
 
 > **active**: \{ `data`: `Data` \| `undefined`; `id`: `UniqueIdentifier`; \} \| `null`
 
-Defined in: [ui/src/components/base/dnd/drag-over-store.tsx:40](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/base/dnd/drag-over-store.tsx#L40)
+Defined in: [ui/src/components/base/dnd/drag-over-store.tsx:40](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/dnd/drag-over-store.tsx#L40)
 
 The dragged item, or null when nothing is being dragged.
 
@@ -36,6 +36,6 @@ The dragged item, or null when nothing is being dragged.
 
 > **overId**: `null` \| `UniqueIdentifier`
 
-Defined in: [ui/src/components/base/dnd/drag-over-store.tsx:42](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/base/dnd/drag-over-store.tsx#L42)
+Defined in: [ui/src/components/base/dnd/drag-over-store.tsx:42](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/dnd/drag-over-store.tsx#L42)
 
 The droppable currently under the drag, if any.

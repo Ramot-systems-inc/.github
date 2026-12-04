@@ -8,7 +8,7 @@
 
 > **useAppearanceCommands**(): `void`
 
-Defined in: [ui/src/components/app-commands/use-appearance-commands.tsx:13](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/app-commands/use-appearance-commands.tsx#L13)
+Defined in: [ui/src/components/app-commands/use-appearance-commands.tsx:13](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/app-commands/use-appearance-commands.tsx#L13)
 
 Theme switching. Registered app-wide.
 

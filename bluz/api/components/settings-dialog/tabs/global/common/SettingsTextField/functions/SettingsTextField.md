@@ -8,7 +8,7 @@
 
 > **SettingsTextField**(`props`): `Element`
 
-Defined in: [ui/src/components/settings-dialog/tabs/global/common/SettingsTextField.tsx:8](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/settings-dialog/tabs/global/common/SettingsTextField.tsx#L8)
+Defined in: [ui/src/components/settings-dialog/tabs/global/common/SettingsTextField.tsx:8](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/settings-dialog/tabs/global/common/SettingsTextField.tsx#L8)
 
 `TextField` with the settings-form look: small and full width. The input
 radius is the theme's, like every other field in the app

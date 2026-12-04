@@ -6,7 +6,7 @@
 
 # Class: ErrorBoundary
 
-Defined in: [ui/src/components/errors/ErrorBoundary.tsx:27](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/errors/ErrorBoundary.tsx#L27)
+Defined in: [ui/src/components/errors/ErrorBoundary.tsx:27](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/errors/ErrorBoundary.tsx#L27)
 
 React render-phase errors escape the notistack path entirely: a throw
 unmounts the tree holding `SnackbarProvider`, so nothing is left to show a
@@ -27,7 +27,7 @@ granularity — it replaces the whole page.
 
 > **new ErrorBoundary**(`props`): `ErrorBoundary`
 
-Defined in: node\_modules/@types/react/index.d.ts:958
+Defined in: node\_modules/@types/react/index.d.ts:965
 
 #### Parameters
 
@@ -41,13 +41,13 @@ Defined in: node\_modules/@types/react/index.d.ts:958
 
 #### Inherited from
 
-`React.Component< ErrorBoundaryProps, ErrorBoundaryState >.constructor`
+`React.Component<ErrorBoundaryProps, ErrorBoundaryState>.constructor`
 
 ### Constructor
 
 > **new ErrorBoundary**(`props`, `context`): `ErrorBoundary`
 
-Defined in: node\_modules/@types/react/index.d.ts:966
+Defined in: node\_modules/@types/react/index.d.ts:973
 
 #### Parameters
 
@@ -68,7 +68,7 @@ in `contextType`.
 
 #### Inherited from
 
-`React.Component< ErrorBoundaryProps, ErrorBoundaryState >.constructor`
+`React.Component<ErrorBoundaryProps, ErrorBoundaryState>.constructor`
 
 ## Properties
 
@@ -76,7 +76,7 @@ in `contextType`.
 
 > **state**: `ErrorBoundaryState`
 
-Defined in: [ui/src/components/errors/ErrorBoundary.tsx:32](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/errors/ErrorBoundary.tsx#L32)
+Defined in: [ui/src/components/errors/ErrorBoundary.tsx:32](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/errors/ErrorBoundary.tsx#L32)
 
 #### Overrides
 
@@ -88,7 +88,7 @@ Defined in: [ui/src/components/errors/ErrorBoundary.tsx:32](https://github.com/R
 
 > **componentDidCatch**(`error`, `info`): `void`
 
-Defined in: [ui/src/components/errors/ErrorBoundary.tsx:39](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/errors/ErrorBoundary.tsx#L39)
+Defined in: [ui/src/components/errors/ErrorBoundary.tsx:39](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/errors/ErrorBoundary.tsx#L39)
 
 Catches exceptions generated in descendant components. Unhandled exceptions will cause
 the entire component tree to unmount.
@@ -117,7 +117,7 @@ the entire component tree to unmount.
 
 > **render**(): `ReactNode`
 
-Defined in: [ui/src/components/errors/ErrorBoundary.tsx:50](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/errors/ErrorBoundary.tsx#L50)
+Defined in: [ui/src/components/errors/ErrorBoundary.tsx:50](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/errors/ErrorBoundary.tsx#L50)
 
 #### Returns
 
@@ -133,7 +133,7 @@ Defined in: [ui/src/components/errors/ErrorBoundary.tsx:50](https://github.com/R
 
 > `static` **getDerivedStateFromError**(`error`): `ErrorBoundaryState`
 
-Defined in: [ui/src/components/errors/ErrorBoundary.tsx:34](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/errors/ErrorBoundary.tsx#L34)
+Defined in: [ui/src/components/errors/ErrorBoundary.tsx:34](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/errors/ErrorBoundary.tsx#L34)
 
 #### Parameters
 

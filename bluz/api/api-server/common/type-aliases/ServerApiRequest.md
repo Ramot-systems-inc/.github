@@ -8,7 +8,13 @@
 
 > **ServerApiRequest**\<`T`\> = `Omit`\<`NextRequest`, `"json"`\> & `object`
 
-Defined in: [ui/src/api-server/common.ts:388](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/common.ts#L388)
+Defined in: [ui/src/api-server/common.ts:388](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/common.ts#L388)
+
+## Type Parameters
+
+### T
+
+`T`
 
 ## Type Declaration
 
@@ -19,9 +25,3 @@ Defined in: [ui/src/api-server/common.ts:388](https://github.com/Ramot-systems-i
 #### Returns
 
 `Promise`\<`T`\>
-
-## Type Parameters
-
-### T
-
-`T`

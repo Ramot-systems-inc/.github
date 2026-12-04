@@ -8,7 +8,7 @@
 
 > **IterationScopeState** = `object`
 
-Defined in: [ui/src/components/base/IterationProvider.tsx:54](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/base/IterationProvider.tsx#L54)
+Defined in: [ui/src/components/base/IterationProvider.tsx:54](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/IterationProvider.tsx#L54)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/components/base/IterationProvider.tsx:54](https://github.com
 
 > **currentIterationId**: [`IterationId`](../../../../api-shared/types/iteration/type-aliases/IterationId.md) \| `undefined`
 
-Defined in: [ui/src/components/base/IterationProvider.tsx:70](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/base/IterationProvider.tsx#L70)
+Defined in: [ui/src/components/base/IterationProvider.tsx:70](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/IterationProvider.tsx#L70)
 
 Id of the current (writable) run, once `iterations` has loaded.
 
@@ -26,7 +26,7 @@ Id of the current (writable) run, once `iterations` has loaded.
 
 > **isReadOnlyIteration**: `boolean`
 
-Defined in: [ui/src/components/base/IterationProvider.tsx:62](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/base/IterationProvider.tsx#L62)
+Defined in: [ui/src/components/base/IterationProvider.tsx:62](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/IterationProvider.tsx#L62)
 
 True while viewing a past iteration, or always for a view-only
 (Checker) user — every write route rejects both.
@@ -37,7 +37,7 @@ True while viewing a past iteration, or always for a view-only
 
 > **iterationId**: [`IterationId`](../../../../api-shared/types/iteration/type-aliases/IterationId.md) \| `undefined`
 
-Defined in: [ui/src/components/base/IterationProvider.tsx:56](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/base/IterationProvider.tsx#L56)
+Defined in: [ui/src/components/base/IterationProvider.tsx:56](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/IterationProvider.tsx#L56)
 
 Active iteration. `undefined` ⇒ the current (writable) run.
 
@@ -47,7 +47,7 @@ Active iteration. `undefined` ⇒ the current (writable) run.
 
 > **iterations**: [`Iteration`](../../../../api-shared/types/iteration/type-aliases/Iteration.md)[]
 
-Defined in: [ui/src/components/base/IterationProvider.tsx:68](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/base/IterationProvider.tsx#L68)
+Defined in: [ui/src/components/base/IterationProvider.tsx:68](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/IterationProvider.tsx#L68)
 
 All registered iterations, for pickers like `IterationSelector`.
 
@@ -57,7 +57,7 @@ All registered iterations, for pickers like `IterationSelector`.
 
 > **readOnlyHint**: `string`
 
-Defined in: [ui/src/components/base/IterationProvider.tsx:64](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/base/IterationProvider.tsx#L64)
+Defined in: [ui/src/components/base/IterationProvider.tsx:64](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/IterationProvider.tsx#L64)
 
 Tooltip for a write control disabled by `isReadOnlyIteration`.
 
@@ -67,7 +67,7 @@ Tooltip for a write control disabled by `isReadOnlyIteration`.
 
 > **readOnlyMessage**: `string`
 
-Defined in: [ui/src/components/base/IterationProvider.tsx:66](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/base/IterationProvider.tsx#L66)
+Defined in: [ui/src/components/base/IterationProvider.tsx:66](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/IterationProvider.tsx#L66)
 
 Refusal text for a write attempted under `isReadOnlyIteration`.
 
@@ -77,4 +77,4 @@ Refusal text for a write attempted under `isReadOnlyIteration`.
 
 > **setIterationId**: `Dispatch`\<`SetStateAction`\<[`IterationId`](../../../../api-shared/types/iteration/type-aliases/IterationId.md) \| `undefined`\>\>
 
-Defined in: [ui/src/components/base/IterationProvider.tsx:57](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/base/IterationProvider.tsx#L57)
+Defined in: [ui/src/components/base/IterationProvider.tsx:57](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/IterationProvider.tsx#L57)

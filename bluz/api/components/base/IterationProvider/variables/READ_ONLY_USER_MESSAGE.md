@@ -8,6 +8,6 @@
 
 > `const` **READ\_ONLY\_USER\_MESSAGE**: `"הרשאת צפייה בלבד — לא ניתן לערוך."`
 
-Defined in: [ui/src/components/base/IterationProvider.tsx:39](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/base/IterationProvider.tsx#L39)
+Defined in: [ui/src/components/base/IterationProvider.tsx:39](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/IterationProvider.tsx#L39)
 
 What every write path says to a view-only (Checker) user.

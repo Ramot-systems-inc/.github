@@ -8,7 +8,7 @@
 
 > `const` **POST**: (`request`, `context?`) => `Promise`\<`Response`\>
 
-Defined in: [ui/src/app/api/integrations/google-calendar/sync/route.ts:29](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/app/api/integrations/google-calendar/sync/route.ts#L29)
+Defined in: [ui/src/app/api/integrations/google-calendar/sync/route.ts:29](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/app/api/integrations/google-calendar/sync/route.ts#L29)
 
 POST /api/integrations/google-calendar/sync — manual "sync now": pushes the
 signed-in user's own upcoming events from the iteration their calendar is

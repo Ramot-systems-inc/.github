@@ -8,7 +8,7 @@
 
 > **isDayInRecurrenceWindow**(`dayId`, `__namedParameters`): `boolean`
 
-Defined in: [ui/src/api-shared/gantt/recurrence.ts:49](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/gantt/recurrence.ts#L49)
+Defined in: [ui/src/api-shared/gantt/recurrence.ts:49](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/gantt/recurrence.ts#L49)
 
 Whether a timeline day falls inside an event's configured recurrence window
 (#468). A missing bound is open-ended, and a day whose date cannot be

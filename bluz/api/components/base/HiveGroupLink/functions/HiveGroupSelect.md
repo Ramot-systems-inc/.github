@@ -8,7 +8,7 @@
 
 > **HiveGroupSelect**(`__namedParameters`): `Element`
 
-Defined in: [ui/src/components/base/HiveGroupLink.tsx:60](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/base/HiveGroupLink.tsx#L60)
+Defined in: [ui/src/components/base/HiveGroupLink.tsx:60](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/HiveGroupLink.tsx#L60)
 
 Picks the Hive student group a shuffle or course syncs against (#774), for
 when the names differ. Clearing it falls back to matching by name.

@@ -8,7 +8,7 @@
 
 > `const` **assertWritable**: (`id?`) => `Promise`\<`void`\> = `assertWritableIteration`
 
-Defined in: [ui/src/api-server/db-iterations.ts:460](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/db-iterations.ts#L460)
+Defined in: [ui/src/api-server/db-iterations.ts:460](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/db-iterations.ts#L460)
 
 Guard for write paths: past iterations are reference-only. Throws unless the
 resolved iteration is the current one. Omitted id ⇒ current ⇒ writable.

@@ -8,7 +8,7 @@
 
 > **useDocumentPip**(`__namedParameters`): `object`
 
-Defined in: [ui/src/components/base/DocumentPip.tsx:104](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/base/DocumentPip.tsx#L104)
+Defined in: [ui/src/components/base/DocumentPip.tsx:104](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/DocumentPip.tsx#L104)
 
 Opens and tracks one Document PiP window. `open` must run inside a user
 gesture (a click); the window closes on `close`, on unmount, or by the user.

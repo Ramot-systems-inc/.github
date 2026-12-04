@@ -8,7 +8,7 @@
 
 > **InstructorsButton**(`__namedParameters`): `Element`
 
-Defined in: [ui/src/components/schedule/calendar/calendar/InstructorsButton.tsx:324](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/calendar/calendar/InstructorsButton.tsx#L324)
+Defined in: [ui/src/components/schedule/calendar/calendar/InstructorsButton.tsx:324](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/calendar/InstructorsButton.tsx#L324)
 
 Week edit mode's instructor toggle: brings the instructor chips back onto
 the tiles and opens a Document PiP window (draggable out of the tab) with

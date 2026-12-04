@@ -8,7 +8,7 @@
 
 > **EventPersonDragData** = `object`
 
-Defined in: [ui/src/components/schedule/calendar/instructor-dnd/types.ts:22](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/calendar/instructor-dnd/types.ts#L22)
+Defined in: [ui/src/components/schedule/calendar/instructor-dnd/types.ts:22](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/instructor-dnd/types.ts#L22)
 
 Payload carried by a drag that started on a person chip rendered inside an
 event — dragging it away is the unassign gesture.
@@ -19,7 +19,7 @@ event — dragging it away is the unassign gesture.
 
 > **eventId**: [`EventId`](../../../../../../api-shared/types/event/type-aliases/EventId.md)
 
-Defined in: [ui/src/components/schedule/calendar/instructor-dnd/types.ts:25](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/calendar/instructor-dnd/types.ts#L25)
+Defined in: [ui/src/components/schedule/calendar/instructor-dnd/types.ts:25](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/instructor-dnd/types.ts#L25)
 
 ***
 
@@ -27,7 +27,7 @@ Defined in: [ui/src/components/schedule/calendar/instructor-dnd/types.ts:25](htt
 
 > **field**: [`PersonField`](PersonField.md)
 
-Defined in: [ui/src/components/schedule/calendar/instructor-dnd/types.ts:30](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/calendar/instructor-dnd/types.ts#L30)
+Defined in: [ui/src/components/schedule/calendar/instructor-dnd/types.ts:30](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/instructor-dnd/types.ts#L30)
 
 The field the chip currently sits in. A move onto another event keeps
 this role rather than defaulting to `instructors` (#628).
@@ -38,7 +38,7 @@ this role rather than defaulting to `instructors` (#628).
 
 > **kind**: `"event-person"`
 
-Defined in: [ui/src/components/schedule/calendar/instructor-dnd/types.ts:23](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/calendar/instructor-dnd/types.ts#L23)
+Defined in: [ui/src/components/schedule/calendar/instructor-dnd/types.ts:23](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/instructor-dnd/types.ts#L23)
 
 ***
 
@@ -46,4 +46,4 @@ Defined in: [ui/src/components/schedule/calendar/instructor-dnd/types.ts:23](htt
 
 > **personId**: [`PersonId`](../../../../../../api-shared/types/event/type-aliases/PersonId.md)
 
-Defined in: [ui/src/components/schedule/calendar/instructor-dnd/types.ts:24](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/calendar/instructor-dnd/types.ts#L24)
+Defined in: [ui/src/components/schedule/calendar/instructor-dnd/types.ts:24](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/instructor-dnd/types.ts#L24)

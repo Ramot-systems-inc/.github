@@ -8,7 +8,7 @@
 
 > **draftRangeOf**(`draft`, `events`, `fallback`): [`CalendarDraftRange`](../../../../../../api-shared/types/type-aliases/CalendarDraftRange.md)
 
-Defined in: [ui/src/components/schedule/calendar/calendar/draft-range.ts:8](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/calendar/calendar/draft-range.ts#L8)
+Defined in: [ui/src/components/schedule/calendar/calendar/draft-range.ts:8](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/calendar/draft-range.ts#L8)
 
 The range a draft covers (#62): its stored range, else — for drafts saved
 before ranges were stored — the span of its own events, else `fallback`.

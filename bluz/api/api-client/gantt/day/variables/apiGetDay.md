@@ -8,7 +8,7 @@
 
 > **apiGetDay**: (`id`, `options?`) => `Promise`\<`Omit`\<`object` & [`BaseGantItem`](../../../../api-shared/types/gantt/models/shared/type-aliases/BaseGantItem.md) & [`RawBaseDocument`](../../../../api-shared/types/gantt/api-layer/type-aliases/RawBaseDocument.md), `"title"`\>\>
 
-Defined in: [ui/src/api-client/gantt/day.ts:17](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-client/gantt/day.ts#L17)
+Defined in: [ui/src/api-client/gantt/day.ts:17](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-client/gantt/day.ts#L17)
 
 ## Parameters
 

@@ -8,7 +8,7 @@
 
 > **ReservationConvertDialog**(`__namedParameters`): `Element`
 
-Defined in: [ui/src/components/schedule/event-context-menu/ReservationConvertDialog.tsx:40](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/event-context-menu/ReservationConvertDialog.tsx#L40)
+Defined in: [ui/src/components/schedule/event-context-menu/ReservationConvertDialog.tsx:41](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/event-context-menu/ReservationConvertDialog.tsx#L41)
 
 "הפוך לשריון כיתה": asks who the reservation is for, then reserves each of
 the event's rooms over its times and deletes the event.

@@ -8,7 +8,7 @@
 
 > **groupParkedEvents**(`events`, `rank`, `nameOf`): [`ParkedGroup`](../type-aliases/ParkedGroup.md)[]
 
-Defined in: [ui/src/components/schedule/calendar/parked-box/group-parked.ts:20](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/calendar/parked-box/group-parked.ts#L20)
+Defined in: [ui/src/components/schedule/calendar/parked-box/group-parked.ts:20](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/parked-box/group-parked.ts#L20)
 
 Groups parked events by subject (#981). Groups follow the subjects' order
 in the gantt; subjects the gantt doesn't rank come after, by name, and

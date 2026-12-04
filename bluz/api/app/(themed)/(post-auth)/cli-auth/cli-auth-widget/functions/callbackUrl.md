@@ -8,7 +8,7 @@
 
 > **callbackUrl**(`port`, `code`, `handoffCode`): `string`
 
-Defined in: [ui/src/app/(themed)/(post-auth)/cli-auth/cli-auth-widget.tsx:33](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/app/(themed)/(post-auth)/cli-auth/cli-auth-widget.tsx#L33)
+Defined in: [ui/src/app/(themed)/(post-auth)/cli-auth/cli-auth-widget.tsx:33](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/app/(themed)/(post-auth)/cli-auth/cli-auth-widget.tsx#L33)
 
 The loopback callback URL. Carries the verification code (#521 -- proves
 the browser talking to the CLI's server is the one this login started

@@ -8,4 +8,4 @@
 
 > **ApiEventGetPayload** = `void`
 
-Defined in: [ui/src/api-shared/types/event.ts:353](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/event.ts#L353)
+Defined in: [ui/src/api-shared/types/event.ts:353](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/event.ts#L353)

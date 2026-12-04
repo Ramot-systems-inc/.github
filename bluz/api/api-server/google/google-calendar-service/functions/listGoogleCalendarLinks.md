@@ -8,7 +8,7 @@
 
 > **listGoogleCalendarLinks**(`userIds`): `Promise`\<[`GoogleCalendarLink`](../../../../api-shared/types/google-calendar/type-aliases/GoogleCalendarLink.md)[]\>
 
-Defined in: [ui/src/api-server/google/google-calendar-service.ts:357](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/google/google-calendar-service.ts#L357)
+Defined in: [ui/src/api-server/google/google-calendar-service.ts:357](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/google/google-calendar-service.ts#L357)
 
 The links of the given users, for the fan-out to group by calendar.
 

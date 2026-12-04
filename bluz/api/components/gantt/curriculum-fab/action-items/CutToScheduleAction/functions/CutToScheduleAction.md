@@ -8,7 +8,7 @@
 
 > **CutToScheduleAction**(`__namedParameters`): `Element`
 
-Defined in: [ui/src/components/gantt/curriculum-fab/action-items/CutToScheduleAction.tsx:22](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/gantt/curriculum-fab/action-items/CutToScheduleAction.tsx#L22)
+Defined in: [ui/src/components/gantt/curriculum-fab/action-items/CutToScheduleAction.tsx:22](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/curriculum-fab/action-items/CutToScheduleAction.tsx#L22)
 
 "גזירה ללו"ז" / "משיכה חזרה" — a single status-aware action. Once a
 curriculum has been cut, the cut button is replaced by a pull-back button

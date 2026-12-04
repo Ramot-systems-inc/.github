@@ -8,7 +8,7 @@
 
 > **PickerOption** = `object`
 
-Defined in: [ui/src/components/schedule/event-context-menu/Submenu.tsx:92](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/event-context-menu/Submenu.tsx#L92)
+Defined in: [ui/src/components/schedule/event-context-menu/Submenu.tsx:92](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/event-context-menu/Submenu.tsx#L92)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/components/schedule/event-context-menu/Submenu.tsx:92](https
 
 > **id**: `string`
 
-Defined in: [ui/src/components/schedule/event-context-menu/Submenu.tsx:93](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/event-context-menu/Submenu.tsx#L93)
+Defined in: [ui/src/components/schedule/event-context-menu/Submenu.tsx:93](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/event-context-menu/Submenu.tsx#L93)
 
 ***
 
@@ -24,4 +24,4 @@ Defined in: [ui/src/components/schedule/event-context-menu/Submenu.tsx:93](https
 
 > **label**: `string`
 
-Defined in: [ui/src/components/schedule/event-context-menu/Submenu.tsx:94](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/event-context-menu/Submenu.tsx#L94)
+Defined in: [ui/src/components/schedule/event-context-menu/Submenu.tsx:94](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/event-context-menu/Submenu.tsx#L94)

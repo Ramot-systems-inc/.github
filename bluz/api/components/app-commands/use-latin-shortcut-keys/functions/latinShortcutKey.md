@@ -8,7 +8,7 @@
 
 > **latinShortcutKey**(`e`): `string` \| `null`
 
-Defined in: [ui/src/components/app-commands/use-latin-shortcut-keys.ts:11](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/app-commands/use-latin-shortcut-keys.ts#L11)
+Defined in: [ui/src/components/app-commands/use-latin-shortcut-keys.ts:11](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/app-commands/use-latin-shortcut-keys.ts#L11)
 
 The Latin letter a Ctrl/Cmd keystroke stands for when the active layout
 types something else there, e.g. "z" for the "ז" the Hebrew layout reports

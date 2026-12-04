@@ -8,7 +8,7 @@
 
 > **SegmentDragPreview** = [`EventSegment`](EventSegment.md) & `object`
 
-Defined in: [ui/src/components/schedule/calendar/split/segments.ts:57](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/calendar/split/segments.ts#L57)
+Defined in: [ui/src/components/schedule/calendar/split/segments.ts:57](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/split/segments.ts#L57)
 
 react-big-calendar's drag layer clones the dragged item and stamps the
 proposed `start`/`end` onto the clone (see `EventContainerWrapper.update`).

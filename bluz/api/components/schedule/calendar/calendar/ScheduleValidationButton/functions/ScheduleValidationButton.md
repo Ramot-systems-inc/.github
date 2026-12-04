@@ -8,7 +8,7 @@
 
 > **ScheduleValidationButton**(`__namedParameters`): `Element`
 
-Defined in: [ui/src/components/schedule/calendar/calendar/ScheduleValidationButton.tsx:66](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/calendar/calendar/ScheduleValidationButton.tsx#L66)
+Defined in: [ui/src/components/schedule/calendar/calendar/ScheduleValidationButton.tsx:66](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/calendar/ScheduleValidationButton.tsx#L66)
 
 "בדיקת חוקי לו״ז": checks the shown week — the live calendar or the loaded
 draft, whichever is on screen — against every mechanically checkable rule

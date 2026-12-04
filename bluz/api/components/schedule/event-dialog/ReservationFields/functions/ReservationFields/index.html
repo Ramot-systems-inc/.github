@@ -963,7 +963,7 @@
   <a href="#onreservingchange" class="md-nav__link">
     <span class="md-ellipsis">
       
-        onReservingChange
+        onReservingChange?
       
     </span>
   </a>
@@ -1040,21 +1040,26 @@
 <blockquote>
 <p><strong>ReservationFields</strong>(<code>__namedParameters</code>): <code>Element</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/event-dialog/ReservationFields.tsx#L18">ui/src/components/schedule/event-dialog/ReservationFields.tsx:18</a></p>
-<p>The event dialog's body in its שיריון כיתה mode: the type picker (to switch
-back), the rooms and times the drag seeded, and who the reservation is for.</p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/event-dialog/ReservationFields.tsx#L32">ui/src/components/schedule/event-dialog/ReservationFields.tsx:32</a></p>
+<p>A room reservation's fields, laid out in the event dialog's own order so
+the two read alike: who (where an event has its name) beside the date and
+times, then notes, then the type and rooms (where an event classifies
+itself). Shared by the event dialog's שיריון כיתה mode and the
+reservation dialog.</p>
 <h2 id="parameters">Parameters<a class="headerlink" href="#parameters" title="Permanent link">&para;</a></h2>
 <h3 id="__namedparameters">__namedParameters<a class="headerlink" href="#__namedparameters" title="Permanent link">&para;</a></h3>
 <h4 id="event">event<a class="headerlink" href="#event" title="Permanent link">&para;</a></h4>
 <p><code>Partial</code>\&lt;<a href="../../../../../../api-shared/types/event/type-aliases/Event/"><code>Event</code></a>&gt;</p>
 <h4 id="onreserverchange">onReserverChange<a class="headerlink" href="#onreserverchange" title="Permanent link">&para;</a></h4>
 <p>(<code>update</code>) =&gt; <code>void</code></p>
-<h4 id="onreservingchange">onReservingChange<a class="headerlink" href="#onreservingchange" title="Permanent link">&para;</a></h4>
+<h4 id="onreservingchange">onReservingChange?<a class="headerlink" href="#onreservingchange" title="Permanent link">&para;</a></h4>
 <p>(<code>reserving</code>) =&gt; <code>void</code></p>
+<p>Shows the type picker, to switch back to an event. Omitted for a saved
+reservation: it never turns into an event.</p>
 <h4 id="onupdate">onUpdate<a class="headerlink" href="#onupdate" title="Permanent link">&para;</a></h4>
 <p>(<code>u</code>) =&gt; <code>void</code></p>
 <h4 id="reserver">reserver<a class="headerlink" href="#reserver" title="Permanent link">&para;</a></h4>
-<p><a href="../../../../../settings-dialog/tabs/global/room-settings/reservations/ReserverFields/type-aliases/ReserverDetails/"><code>ReserverDetails</code></a></p>
+<p><a href="../../../ReserverField/type-aliases/ReserverDetails/"><code>ReserverDetails</code></a></p>
 <h2 id="returns">Returns<a class="headerlink" href="#returns" title="Permanent link">&para;</a></h2>
 <p><code>Element</code></p>
 

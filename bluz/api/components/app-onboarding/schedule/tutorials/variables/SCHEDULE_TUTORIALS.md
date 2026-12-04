@@ -8,7 +8,7 @@
 
 > `const` **SCHEDULE\_TUTORIALS**: `object`
 
-Defined in: [ui/src/components/app-onboarding/schedule/tutorials.ts:23](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/app-onboarding/schedule/tutorials.ts#L23)
+Defined in: [ui/src/components/app-onboarding/schedule/tutorials.ts:23](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/app-onboarding/schedule/tutorials.ts#L23)
 
 ## Type Declaration
 
@@ -46,7 +46,7 @@ Defined in: [ui/src/components/app-onboarding/schedule/tutorials.ts:23](https://
 
 #### instructors.summary
 
-> `readonly` **summary**: "רשימת המבוזרים, שיבוץ והעברה בגרירה, שיוך מהקליק הימני, חלונות פ\"א ופערי איוש." = `'רשימת המבוזרים, שיבוץ והעברה בגרירה, שיוך מהקליק הימני, חלונות פ"א ופערי איוש.'`
+> `readonly` **summary**: "רשימת המבוזרים, שיבוץ והעברה בגרירה, שיוך מהקליק הימני, חלונות פ\\"א ופערי איוש." = `'רשימת המבוזרים, שיבוץ והעברה בגרירה, שיוך מהקליק הימני, חלונות פ"א ופערי איוש.'`
 
 #### instructors.title
 
@@ -70,7 +70,7 @@ Defined in: [ui/src/components/app-onboarding/schedule/tutorials.ts:23](https://
 
 #### intro.title
 
-> `readonly` **title**: "היכרות עם הלו\"ז" = `'היכרות עם הלו"ז'`
+> `readonly` **title**: "היכרות עם הלו\\"ז" = `'היכרות עם הלו"ז'`
 
 ### rooms
 

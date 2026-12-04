@@ -8,7 +8,7 @@
 
 > **usePaWindowsToggle**(): `object`
 
-Defined in: [ui/src/components/header/filters.tsx:47](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/header/filters.tsx#L47)
+Defined in: [ui/src/components/header/filters.tsx:47](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/header/filters.tsx#L47)
 
 The פ"א view toggle, in the main toolbar. A click shows one person's PA
 windows, dimming the slots they are busy in: the single filtered

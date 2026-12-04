@@ -8,7 +8,7 @@
 
 > **reservationBlockedReason**(`event`, `reserver`): `string`
 
-Defined in: [ui/src/components/schedule/event-dialog/room-reservation.ts:14](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/event-dialog/room-reservation.ts#L14)
+Defined in: [ui/src/components/schedule/event-dialog/room-reservation.ts:72](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/event-dialog/room-reservation.ts#L72)
 
 Why the reservation can't be saved yet, or "" when it can.
 
@@ -16,11 +16,11 @@ Why the reservation can't be saved yet, or "" when it can.
 
 ### event
 
-`Partial`\<`Pick`\<[`Event`](../../../../../api-shared/types/event/type-aliases/Event.md), `"endTime"` \| `"rooms"` \| `"startTime"`\>\>
+[`ReservationEventFields`](../type-aliases/ReservationEventFields.md)
 
 ### reserver
 
-[`ReserverDetails`](../../../../settings-dialog/tabs/global/room-settings/reservations/ReserverFields/type-aliases/ReserverDetails.md)
+[`ReserverDetails`](../../ReserverField/type-aliases/ReserverDetails.md)
 
 ## Returns
 

@@ -8,7 +8,7 @@
 
 > **getPrayerWindows**(`date`, `times`): [`DayPrayerWindow`](../../types/prayer-windows/type-aliases/DayPrayerWindow.md)[]
 
-Defined in: [ui/src/api-shared/prayer-windows.ts:204](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/prayer-windows.ts#L204)
+Defined in: [ui/src/api-shared/prayer-windows.ts:204](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/prayer-windows.ts#L204)
 
 The daily prayer windows of the Sunday-to-Saturday week holding `date`, at
 `times`. Each lasts its plain-weekday length (BASE\_MINUTES) plus

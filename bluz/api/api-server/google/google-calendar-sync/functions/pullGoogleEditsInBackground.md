@@ -8,7 +8,7 @@
 
 > **pullGoogleEditsInBackground**(`userId`): `void`
 
-Defined in: [ui/src/api-server/google/google-calendar-sync.ts:155](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/google/google-calendar-sync.ts#L155)
+Defined in: [ui/src/api-server/google/google-calendar-sync.ts:155](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/google/google-calendar-sync.ts#L155)
 
 Fire-and-forget, throttled (per user, 5 min): pulls Google-side edits of
 Bluz-pushed events back into Bluz. Hung off calendar reads so Google edits

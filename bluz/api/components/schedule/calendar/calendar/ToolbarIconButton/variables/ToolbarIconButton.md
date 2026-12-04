@@ -8,7 +8,7 @@
 
 > `const` **ToolbarIconButton**: `ForwardRefExoticComponent`\<`Omit`\<`ToolbarIconButtonProps`, `"ref"`\> & `RefAttributes`\<`HTMLButtonElement`\>\>
 
-Defined in: [ui/src/components/schedule/calendar/calendar/ToolbarIconButton.tsx:22](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/calendar/calendar/ToolbarIconButton.tsx#L22)
+Defined in: [ui/src/components/schedule/calendar/calendar/ToolbarIconButton.tsx:22](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/calendar/ToolbarIconButton.tsx#L22)
 
 The one icon-only control of the schedule toolbar and its floating chrome
 (docs/ux-guidelines.md §5.2–5.3). The tooltip hangs on a span so it still

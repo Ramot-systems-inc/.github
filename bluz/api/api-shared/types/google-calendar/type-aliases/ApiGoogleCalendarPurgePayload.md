@@ -8,7 +8,7 @@
 
 > **ApiGoogleCalendarPurgePayload** = `object`
 
-Defined in: [ui/src/api-shared/types/google-calendar.ts:124](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/google-calendar.ts#L124)
+Defined in: [ui/src/api-shared/types/google-calendar.ts:124](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/google-calendar.ts#L124)
 
 ## Properties
 
@@ -16,4 +16,4 @@ Defined in: [ui/src/api-shared/types/google-calendar.ts:124](https://github.com/
 
 > **scope**: [`GoogleCalendarPurgeScope`](GoogleCalendarPurgeScope.md)
 
-Defined in: [ui/src/api-shared/types/google-calendar.ts:124](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/google-calendar.ts#L124)
+Defined in: [ui/src/api-shared/types/google-calendar.ts:124](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/google-calendar.ts#L124)

@@ -8,7 +8,7 @@
 
 > **SyncHiveResult** = `object`
 
-Defined in: [ui/src/api-shared/types/iteration.ts:51](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/iteration.ts#L51)
+Defined in: [ui/src/api-shared/types/iteration.ts:51](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/iteration.ts#L51)
 
 Response of `POST /api/iterations/[id]/sync-hive`.
 
@@ -18,7 +18,7 @@ Response of `POST /api/iterations/[id]/sync-hive`.
 
 > **changes**: [`HiveCacheChanges`](HiveCacheChanges.md)
 
-Defined in: [ui/src/api-shared/types/iteration.ts:53](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/iteration.ts#L53)
+Defined in: [ui/src/api-shared/types/iteration.ts:53](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/iteration.ts#L53)
 
 ***
 
@@ -26,4 +26,4 @@ Defined in: [ui/src/api-shared/types/iteration.ts:53](https://github.com/Ramot-s
 
 > **iteration**: [`Iteration`](Iteration.md)
 
-Defined in: [ui/src/api-shared/types/iteration.ts:52](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/iteration.ts#L52)
+Defined in: [ui/src/api-shared/types/iteration.ts:52](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/iteration.ts#L52)

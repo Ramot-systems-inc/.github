@@ -1034,13 +1034,13 @@
 <blockquote>
 <p><strong>CutPlanOptions</strong> = <code>object</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/gantt/cut-planner.ts#L342">ui/src/api-shared/gantt/cut-planner.ts:342</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/gantt/cut-planner.ts#L342">ui/src/api-shared/gantt/cut-planner.ts:342</a></p>
 <h2 id="properties">Properties<a class="headerlink" href="#properties" title="Permanent link">&para;</a></h2>
 <h3 id="acceptedconstraintmoves">acceptedConstraintMoves?<a class="headerlink" href="#acceptedconstraintmoves" title="Permanent link">&para;</a></h3>
 <blockquote>
 <p><code>optional</code> <strong>acceptedConstraintMoves?</strong>: <code>string</code>[]</p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/gantt/cut-planner.ts#L366">ui/src/api-shared/gantt/cut-planner.ts:366</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/gantt/cut-planner.ts#L366">ui/src/api-shared/gantt/cut-planner.ts:366</a></p>
 <p>Constraint-solver moves the user accepted, by event id. Proposals not
 listed here are reported but not applied — the cut never silently moves
 an event the user mapped deliberately.</p>
@@ -1049,7 +1049,7 @@ an event the user mapped deliberately.</p>
 <blockquote>
 <p><code>optional</code> <strong>autoSpillover?</strong>: <code>boolean</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/gantt/cut-planner.ts#L355">ui/src/api-shared/gantt/cut-planner.ts:355</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/gantt/cut-planner.ts#L355">ui/src/api-shared/gantt/cut-planner.ts:355</a></p>
 <p>Auto-spillover: rebalance each week so no day carries more than its
 working window, cascading work forward within the week. Defaults to on —
 pass <code>false</code> for the pre-#… raw stacking behaviour.</p>
@@ -1058,7 +1058,7 @@ pass <code>false</code> for the pre-#… raw stacking behaviour.</p>
 <blockquote>
 <p><code>optional</code> <strong>force?</strong>: <code>boolean</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/gantt/cut-planner.ts#L349">ui/src/api-shared/gantt/cut-planner.ts:349</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/gantt/cut-planner.ts#L349">ui/src/api-shared/gantt/cut-planner.ts:349</a></p>
 <p>When true, an unmapped event or an unsatisfied recurrence no longer
 fails the whole plan — the offending event is dropped and planning
 continues. Lets a user explicitly cut an unfinished gantt. A missing
@@ -1068,7 +1068,7 @@ start date is still fatal (nothing is datable without it).</p>
 <blockquote>
 <p><code>optional</code> <strong>insertBreaks?</strong>: <code>boolean</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/gantt/cut-planner.ts#L360">ui/src/api-shared/gantt/cut-planner.ts:360</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/gantt/cut-planner.ts#L360">ui/src/api-shared/gantt/cut-planner.ts:360</a></p>
 <p>Break post-pass: spread a day's leftover slack through the day as real
 הפסקה events instead of leaving it as an empty tail. Defaults to on.</p>
 <hr />
@@ -1076,7 +1076,7 @@ start date is still fatal (nothing is datable without it).</p>
 <blockquote>
 <p><code>optional</code> <strong>parkNonTemplate?</strong>: <code>boolean</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/gantt/cut-planner.ts#L385">ui/src/api-shared/gantt/cut-planner.ts:385</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/gantt/cut-planner.ts#L385">ui/src/api-shared/gantt/cut-planner.ts:385</a></p>
 <p>Place only what the week template places, and park everything else in
 the schedule's unassigned box (ארגז) for the user to place by hand.
 Meal events keep their fixed times. No breaks are spread, since the
@@ -1087,7 +1087,7 @@ auto-placed around the template's events.</p>
 <blockquote>
 <p><code>optional</code> <strong>parkWeekOnly?</strong>: <code>boolean</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/gantt/cut-planner.ts#L377">ui/src/api-shared/gantt/cut-planner.ts:377</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/gantt/cut-planner.ts#L377">ui/src/api-shared/gantt/cut-planner.ts:377</a></p>
 <p>Park week-only mappings (#964) in the schedule's unassigned box instead
 of auto-scheduling them, so the user places each one by hand. They take
 no weekday time, so nothing else moves to make room for them.</p>
@@ -1096,7 +1096,7 @@ no weekday time, so nothing else moves to make room for them.</p>
 <blockquote>
 <p><code>optional</code> <strong>weekOverflowResolutions?</strong>: <code>Record</code>\&lt;<code>string</code>, <a href="../../../cut-rules/type-aliases/WeekOverflowResolution/"><code>WeekOverflowResolution</code></a>&gt;</p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/gantt/cut-planner.ts#L371">ui/src/api-shared/gantt/cut-planner.ts:371</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/gantt/cut-planner.ts#L371">ui/src/api-shared/gantt/cut-planner.ts:371</a></p>
 <p>Per-week answer to a <code>week-overflow</code> decision. Absent weeks use
 <code>OVERFLOW_RULES.defaultResolution</code> (<code>park</code>).</p>
 

@@ -8,7 +8,7 @@
 
 > **piecesAroundBreaks**(`event`, `windows`): [`Interval`](../../interval-layout/type-aliases/Interval.md)[]
 
-Defined in: [ui/src/api-shared/break-windows.ts:129](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/break-windows.ts#L129)
+Defined in: [ui/src/api-shared/break-windows.ts:129](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/break-windows.ts#L129)
 
 The blocks an event becomes when split into separate events around the
 breaks that reach it (#1017) — the same blocks the schedule draws. A

@@ -8,7 +8,7 @@
 
 > **changedFields**(`before`, `after`): `string`[]
 
-Defined in: [ui/src/components/schedule/calendar/calendar/snapshot-diff.ts:11](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/calendar/calendar/snapshot-diff.ts#L11)
+Defined in: [ui/src/components/schedule/calendar/calendar/snapshot-diff.ts:11](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/calendar/snapshot-diff.ts#L11)
 
 The content fields that differ between two versions of an event.
 

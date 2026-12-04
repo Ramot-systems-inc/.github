@@ -8,7 +8,7 @@
 
 > **StudentEvent** = `object`
 
-Defined in: [ui/src/api-shared/types/student-view.ts:25](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/student-view.ts#L25)
+Defined in: [ui/src/api-shared/types/student-view.ts:25](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/student-view.ts#L25)
 
 The *only* shape of a calendar event a student ("חניך") may ever receive
 (#656). This is a security boundary, not a display preference: a student
@@ -37,7 +37,7 @@ ids or Bluz course ids.
 
 > **color**: `string`
 
-Defined in: [ui/src/api-shared/types/student-view.ts:36](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/student-view.ts#L36)
+Defined in: [ui/src/api-shared/types/student-view.ts:36](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/student-view.ts#L36)
 
 Fully resolved hex color (e.g. `#3f51b5`), never a color/subject id.
 
@@ -47,7 +47,7 @@ Fully resolved hex color (e.g. `#3f51b5`), never a color/subject id.
 
 > **courses**: `string`[]
 
-Defined in: [ui/src/api-shared/types/student-view.ts:40](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/student-view.ts#L40)
+Defined in: [ui/src/api-shared/types/student-view.ts:40](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/student-view.ts#L40)
 
 Course / shuffle display names.
 
@@ -57,7 +57,7 @@ Course / shuffle display names.
 
 > **endTime**: `string`
 
-Defined in: [ui/src/api-shared/types/student-view.ts:34](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/student-view.ts#L34)
+Defined in: [ui/src/api-shared/types/student-view.ts:34](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/student-view.ts#L34)
 
 ***
 
@@ -65,7 +65,7 @@ Defined in: [ui/src/api-shared/types/student-view.ts:34](https://github.com/Ramo
 
 > **id**: [`EventId`](../../event/type-aliases/EventId.md)
 
-Defined in: [ui/src/api-shared/types/student-view.ts:30](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/student-view.ts#L30)
+Defined in: [ui/src/api-shared/types/student-view.ts:30](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/student-view.ts#L30)
 
 The event's own UUID. Opaque. An event split across breaks arrives as
 one entry per piece, all sharing this id.
@@ -76,7 +76,7 @@ one entry per piece, all sharing this id.
 
 > **name**: `string`
 
-Defined in: [ui/src/api-shared/types/student-view.ts:31](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/student-view.ts#L31)
+Defined in: [ui/src/api-shared/types/student-view.ts:31](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/student-view.ts#L31)
 
 ***
 
@@ -84,7 +84,7 @@ Defined in: [ui/src/api-shared/types/student-view.ts:31](https://github.com/Ramo
 
 > **relatedCourses**: `string`[]
 
-Defined in: [ui/src/api-shared/types/student-view.ts:46](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/student-view.ts#L46)
+Defined in: [ui/src/api-shared/types/student-view.ts:46](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/student-view.ts#L46)
 
 `courses` plus every ancestor and descendant shuffle, as display names.
 Filtering by a shuffle matches on this, so a child shuffle sees its
@@ -96,7 +96,7 @@ parents' events and a parent sees its children's.
 
 > **rooms**: `string`[]
 
-Defined in: [ui/src/api-shared/types/student-view.ts:38](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/student-view.ts#L38)
+Defined in: [ui/src/api-shared/types/student-view.ts:38](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/student-view.ts#L38)
 
 Room display names.
 
@@ -106,6 +106,6 @@ Room display names.
 
 > **startTime**: `string`
 
-Defined in: [ui/src/api-shared/types/student-view.ts:33](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/student-view.ts#L33)
+Defined in: [ui/src/api-shared/types/student-view.ts:33](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/student-view.ts#L33)
 
 ISO 8601 timestamps.

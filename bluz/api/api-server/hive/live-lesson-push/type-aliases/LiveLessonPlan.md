@@ -8,7 +8,7 @@
 
 > **LiveLessonPlan** = `object`
 
-Defined in: [ui/src/api-server/hive/live-lesson-push.ts:37](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/hive/live-lesson-push.ts#L37)
+Defined in: [ui/src/api-server/hive/live-lesson-push.ts:37](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/hive/live-lesson-push.ts#L37)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/api-server/hive/live-lesson-push.ts:37](https://github.com/R
 
 > **assign**: `number`[]
 
-Defined in: [ui/src/api-server/hive/live-lesson-push.ts:39](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/hive/live-lesson-push.ts#L39)
+Defined in: [ui/src/api-server/hive/live-lesson-push.ts:39](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/hive/live-lesson-push.ts#L39)
 
 Groups to (re-)assign the after lesson to.
 
@@ -26,6 +26,6 @@ Groups to (re-)assign the after lesson to.
 
 > **clear**: `number`[]
 
-Defined in: [ui/src/api-server/hive/live-lesson-push.ts:41](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/hive/live-lesson-push.ts#L41)
+Defined in: [ui/src/api-server/hive/live-lesson-push.ts:41](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/hive/live-lesson-push.ts#L41)
 
 Groups to take off the lesson.

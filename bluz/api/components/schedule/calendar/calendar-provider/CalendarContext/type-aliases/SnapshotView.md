@@ -8,7 +8,7 @@
 
 > **SnapshotView** = `object`
 
-Defined in: [ui/src/components/schedule/calendar/calendar-provider/CalendarContext.tsx:21](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/calendar/calendar-provider/CalendarContext.tsx#L21)
+Defined in: [ui/src/components/schedule/calendar/calendar-provider/CalendarContext.tsx:21](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/calendar-provider/CalendarContext.tsx#L21)
 
 A snapshot on show instead of the live schedule (`?snapshot=<id>`). The
 calendar is read-only meanwhile; the live events keep loading underneath,
@@ -20,7 +20,7 @@ so leaving the view needs no refetch.
 
 > **createdAt**: `string`
 
-Defined in: [ui/src/components/schedule/calendar/calendar-provider/CalendarContext.tsx:24](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/calendar/calendar-provider/CalendarContext.tsx#L24)
+Defined in: [ui/src/components/schedule/calendar/calendar-provider/CalendarContext.tsx:24](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/calendar-provider/CalendarContext.tsx#L24)
 
 ***
 
@@ -28,7 +28,7 @@ Defined in: [ui/src/components/schedule/calendar/calendar-provider/CalendarConte
 
 > **events**: [`Event`](../../../../../../api-shared/types/event/type-aliases/Event.md)[]
 
-Defined in: [ui/src/components/schedule/calendar/calendar-provider/CalendarContext.tsx:27](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/calendar/calendar-provider/CalendarContext.tsx#L27)
+Defined in: [ui/src/components/schedule/calendar/calendar-provider/CalendarContext.tsx:27](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/calendar-provider/CalendarContext.tsx#L27)
 
 ***
 
@@ -36,7 +36,7 @@ Defined in: [ui/src/components/schedule/calendar/calendar-provider/CalendarConte
 
 > **id**: `string`
 
-Defined in: [ui/src/components/schedule/calendar/calendar-provider/CalendarContext.tsx:22](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/calendar/calendar-provider/CalendarContext.tsx#L22)
+Defined in: [ui/src/components/schedule/calendar/calendar-provider/CalendarContext.tsx:22](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/calendar-provider/CalendarContext.tsx#L22)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [ui/src/components/schedule/calendar/calendar-provider/CalendarConte
 
 > **label**: `string`
 
-Defined in: [ui/src/components/schedule/calendar/calendar-provider/CalendarContext.tsx:23](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/calendar/calendar-provider/CalendarContext.tsx#L23)
+Defined in: [ui/src/components/schedule/calendar/calendar-provider/CalendarContext.tsx:23](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/calendar-provider/CalendarContext.tsx#L23)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [ui/src/components/schedule/calendar/calendar-provider/CalendarConte
 
 > **rangeEnd**: `Date`
 
-Defined in: [ui/src/components/schedule/calendar/calendar-provider/CalendarContext.tsx:26](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/calendar/calendar-provider/CalendarContext.tsx#L26)
+Defined in: [ui/src/components/schedule/calendar/calendar-provider/CalendarContext.tsx:26](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/calendar-provider/CalendarContext.tsx#L26)
 
 ***
 
@@ -60,4 +60,4 @@ Defined in: [ui/src/components/schedule/calendar/calendar-provider/CalendarConte
 
 > **rangeStart**: `Date`
 
-Defined in: [ui/src/components/schedule/calendar/calendar-provider/CalendarContext.tsx:25](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/calendar/calendar-provider/CalendarContext.tsx#L25)
+Defined in: [ui/src/components/schedule/calendar/calendar-provider/CalendarContext.tsx:25](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/calendar-provider/CalendarContext.tsx#L25)

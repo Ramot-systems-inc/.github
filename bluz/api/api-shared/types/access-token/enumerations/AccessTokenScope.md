@@ -6,7 +6,7 @@
 
 # Enumeration: AccessTokenScope
 
-Defined in: [ui/src/api-shared/types/access-token.ts:28](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/access-token.ts#L28)
+Defined in: [ui/src/api-shared/types/access-token.ts:28](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/access-token.ts#L28)
 
 What a token may do. `ReadOnly` is limited to safe HTTP methods (GET/HEAD),
 so it can never change data, including reads the API exposes as POST.
@@ -18,7 +18,7 @@ so it can never change data, including reads the API exposes as POST.
 
 > **ReadOnly**: `"ReadOnly"`
 
-Defined in: [ui/src/api-shared/types/access-token.ts:30](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/access-token.ts#L30)
+Defined in: [ui/src/api-shared/types/access-token.ts:30](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/access-token.ts#L30)
 
 ***
 
@@ -26,4 +26,4 @@ Defined in: [ui/src/api-shared/types/access-token.ts:30](https://github.com/Ramo
 
 > **ReadWrite**: `"ReadWrite"`
 
-Defined in: [ui/src/api-shared/types/access-token.ts:31](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/access-token.ts#L31)
+Defined in: [ui/src/api-shared/types/access-token.ts:31](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/access-token.ts#L31)

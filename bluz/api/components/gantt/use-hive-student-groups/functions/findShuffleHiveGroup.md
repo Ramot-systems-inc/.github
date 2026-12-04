@@ -8,7 +8,7 @@
 
 > **findShuffleHiveGroup**(`groups`, `name`, `linkedGroupId?`): `Class` \| `undefined`
 
-Defined in: [ui/src/components/gantt/use-hive-student-groups.ts:57](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/gantt/use-hive-student-groups.ts#L57)
+Defined in: [ui/src/components/gantt/use-hive-student-groups.ts:57](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/use-hive-student-groups.ts#L57)
 
 The Hive group a shuffle syncs against: its explicitly linked group when
 the syllabus sets one (#774), else the same-named group.

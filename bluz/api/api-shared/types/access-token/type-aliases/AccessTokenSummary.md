@@ -8,7 +8,7 @@
 
 > **AccessTokenSummary** = `object`
 
-Defined in: [ui/src/api-shared/types/access-token.ts:42](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/access-token.ts#L42)
+Defined in: [ui/src/api-shared/types/access-token.ts:42](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/access-token.ts#L42)
 
 What the API shows about a token. The secret itself is never returned after creation.
 
@@ -18,7 +18,7 @@ What the API shows about a token. The secret itself is never returned after crea
 
 > **createdAt**: `string`
 
-Defined in: [ui/src/api-shared/types/access-token.ts:49](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/access-token.ts#L49)
+Defined in: [ui/src/api-shared/types/access-token.ts:49](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/access-token.ts#L49)
 
 ISO timestamps.
 
@@ -28,7 +28,7 @@ ISO timestamps.
 
 > **expiresAt**: `string`
 
-Defined in: [ui/src/api-shared/types/access-token.ts:50](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/access-token.ts#L50)
+Defined in: [ui/src/api-shared/types/access-token.ts:50](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/access-token.ts#L50)
 
 ***
 
@@ -36,7 +36,7 @@ Defined in: [ui/src/api-shared/types/access-token.ts:50](https://github.com/Ramo
 
 > **hint**: `string`
 
-Defined in: [ui/src/api-shared/types/access-token.ts:47](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/access-token.ts#L47)
+Defined in: [ui/src/api-shared/types/access-token.ts:47](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/access-token.ts#L47)
 
 Last 4 characters of the secret, to tell tokens apart.
 
@@ -46,7 +46,7 @@ Last 4 characters of the secret, to tell tokens apart.
 
 > **id**: `string`
 
-Defined in: [ui/src/api-shared/types/access-token.ts:43](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/access-token.ts#L43)
+Defined in: [ui/src/api-shared/types/access-token.ts:43](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/access-token.ts#L43)
 
 ***
 
@@ -54,7 +54,7 @@ Defined in: [ui/src/api-shared/types/access-token.ts:43](https://github.com/Ramo
 
 > **lastUsedAt**: `null` \| `string`
 
-Defined in: [ui/src/api-shared/types/access-token.ts:51](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/access-token.ts#L51)
+Defined in: [ui/src/api-shared/types/access-token.ts:51](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/access-token.ts#L51)
 
 ***
 
@@ -62,7 +62,7 @@ Defined in: [ui/src/api-shared/types/access-token.ts:51](https://github.com/Ramo
 
 > **name**: `string`
 
-Defined in: [ui/src/api-shared/types/access-token.ts:44](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/access-token.ts#L44)
+Defined in: [ui/src/api-shared/types/access-token.ts:44](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/access-token.ts#L44)
 
 ***
 
@@ -70,4 +70,4 @@ Defined in: [ui/src/api-shared/types/access-token.ts:44](https://github.com/Ramo
 
 > **scope**: [`AccessTokenScope`](../enumerations/AccessTokenScope.md)
 
-Defined in: [ui/src/api-shared/types/access-token.ts:45](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/access-token.ts#L45)
+Defined in: [ui/src/api-shared/types/access-token.ts:45](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/access-token.ts#L45)

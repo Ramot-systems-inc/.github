@@ -8,7 +8,7 @@
 
 > **AiModelInfo** = `object`
 
-Defined in: [ui/src/api-shared/types/ai-models.ts:9](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/ai-models.ts#L9)
+Defined in: [ui/src/api-shared/types/ai-models.ts:9](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/ai-models.ts#L9)
 
 Model discovery for OpenAI-compatible backends (#779).
 
@@ -22,7 +22,7 @@ personal-settings dropdown and the self-test's "is AI_MODEL real" check.
 
 > **id**: `string`
 
-Defined in: [ui/src/api-shared/types/ai-models.ts:11](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/ai-models.ts#L11)
+Defined in: [ui/src/api-shared/types/ai-models.ts:11](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/ai-models.ts#L11)
 
 The slug sent as `model` in chat requests.
 
@@ -32,6 +32,6 @@ The slug sent as `model` in chat requests.
 
 > `optional` **name?**: `string`
 
-Defined in: [ui/src/api-shared/types/ai-models.ts:13](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/ai-models.ts#L13)
+Defined in: [ui/src/api-shared/types/ai-models.ts:13](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/ai-models.ts#L13)
 
 Display name, when the backend reports one (Open WebUI does).

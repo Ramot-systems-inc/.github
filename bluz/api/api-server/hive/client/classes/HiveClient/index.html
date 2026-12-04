@@ -1306,7 +1306,7 @@
 <hr />
 <p><a href="../../../../../">TypeDoc API</a> / <a href="../../">api-server/hive/client</a> / HiveClient</p>
 <h1 id="class-hiveclient">Class: HiveClient<a class="headerlink" href="#class-hiveclient" title="Permanent link">&para;</a></h1>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/hive/client.ts#L33">ui/src/api-server/hive/client.ts:33</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/hive/client.ts#L33">ui/src/api-server/hive/client.ts:33</a></p>
 <p>Bluz's Hive client: the request core (token refresh, 401 retry, 500
 backoff, network-error classification, users/classes, lessons and lesson
 rules, subjects, modules) lives in <code>@ramot-systems-inc/hive-core</code>; this subclass
@@ -1337,7 +1337,7 @@ adds rooms, a cached student-group list and clearing a group's lesson.</p>
 <blockquote>
 <p><strong>clearClassLesson</strong>(<code>classId</code>): <code>Promise</code>\&lt;<code>void</code>&gt;</p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/hive/client.ts#L117">ui/src/api-server/hive/client.ts:117</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/hive/client.ts#L117">ui/src/api-server/hive/client.ts:117</a></p>
 <h4 id="parameters_1">Parameters<a class="headerlink" href="#parameters_1" title="Permanent link">&para;</a></h4>
 <h5 id="classid">classId<a class="headerlink" href="#classid" title="Permanent link">&para;</a></h5>
 <p><code>number</code></p>
@@ -1348,7 +1348,7 @@ adds rooms, a cached student-group list and clearing a group's lesson.</p>
 <blockquote>
 <p><strong>currentAccessToken</strong>(): <code>string</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/hive/client.ts#L112">ui/src/api-server/hive/client.ts:112</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/hive/client.ts#L112">ui/src/api-server/hive/client.ts:112</a></p>
 <p>The access token this client currently holds, for calling another
 Ramot Systems app (Peek-a-Boo) that checks it against Hive.</p>
 <h4 id="returns_2">Returns<a class="headerlink" href="#returns_2" title="Permanent link">&para;</a></h4>
@@ -1358,7 +1358,7 @@ Ramot Systems app (Peek-a-Boo) that checks it against Hive.</p>
 <blockquote>
 <p><strong>getClasses</strong>(): <code>Promise</code>\&lt;<code>Class</code>[]&gt;</p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/hive/client.ts#L41">ui/src/api-server/hive/client.ts:41</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/hive/client.ts#L41">ui/src/api-server/hive/client.ts:41</a></p>
 <p>Student groups change rarely and Bluz never writes them, yet every cut,
 activation tick and feed fetches them: share one request per Hive instance
 for <code>CLASSES_TTL_MS</code>. The promise is cached, so concurrent callers share
@@ -1372,7 +1372,7 @@ the in-flight request; a failure is dropped so the next call retries.</p>
 <blockquote>
 <p><strong>getEventCategories</strong>(): <code>Promise</code>\&lt;<a href="../../type-aliases/HiveEventCategory/"><code>HiveEventCategory</code></a>[]&gt;</p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/hive/client.ts#L95">ui/src/api-server/hive/client.ts:95</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/hive/client.ts#L95">ui/src/api-server/hive/client.ts:95</a></p>
 <p>Hive's schedule event categories (Segel clearance reads them).</p>
 <h4 id="returns_4">Returns<a class="headerlink" href="#returns_4" title="Permanent link">&para;</a></h4>
 <p><code>Promise</code>\&lt;<a href="../../type-aliases/HiveEventCategory/"><code>HiveEventCategory</code></a>[]&gt;</p>
@@ -1381,7 +1381,7 @@ the in-flight request; a failure is dropped so the next call retries.</p>
 <blockquote>
 <p><strong>getOwnVisibleStudentGroups</strong>(): <code>Promise</code>\&lt;<code>Class</code>[]&gt;</p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/hive/client.ts#L80">ui/src/api-server/hive/client.ts:80</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/hive/client.ts#L80">ui/src/api-server/hive/client.ts:80</a></p>
 <p>The student groups <em>this caller's</em> Hive permissions let them list,
 bypassing the shared cache in both directions: a restricted view (a
 Hanich may see only their own groups) must never fill the cache other
@@ -1393,7 +1393,7 @@ callers read, nor may it be served a broader view another caller filled.</p>
 <blockquote>
 <p><strong>getRooms</strong>(): <code>Promise</code>\&lt;<a href="../../../../../api-shared/types/room/type-aliases/HiveRoom/"><code>HiveRoom</code></a>[]&gt;</p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/hive/client.ts#L85">ui/src/api-server/hive/client.ts:85</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/hive/client.ts#L85">ui/src/api-server/hive/client.ts:85</a></p>
 <h4 id="returns_6">Returns<a class="headerlink" href="#returns_6" title="Permanent link">&para;</a></h4>
 <p><code>Promise</code>\&lt;<a href="../../../../../api-shared/types/room/type-aliases/HiveRoom/"><code>HiveRoom</code></a>[]&gt;</p>
 <hr />
@@ -1401,7 +1401,7 @@ callers read, nor may it be served a broader view another caller filled.</p>
 <blockquote>
 <p><strong>refreshClasses</strong>(): <code>Promise</code>\&lt;<code>Class</code>[]&gt;</p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/hive/client.ts#L68">ui/src/api-server/hive/client.ts:68</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/hive/client.ts#L68">ui/src/api-server/hive/client.ts:68</a></p>
 <p>Drops this Hive's cached student groups and fetches them again, for a
 caller that just missed a group that may have been created since the
 cache filled (the activator and feed, when a shuffle matches no group).</p>

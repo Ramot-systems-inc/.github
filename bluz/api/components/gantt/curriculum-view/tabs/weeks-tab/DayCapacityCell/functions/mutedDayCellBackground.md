@@ -8,7 +8,7 @@
 
 > **mutedDayCellBackground**(`theme`): `string`
 
-Defined in: [ui/src/components/gantt/curriculum-view/tabs/weeks-tab/DayCapacityCell.tsx:59](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/gantt/curriculum-view/tabs/weeks-tab/DayCapacityCell.tsx#L59)
+Defined in: [ui/src/components/gantt/curriculum-view/tabs/weeks-tab/DayCapacityCell.tsx:59](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/curriculum-view/tabs/weeks-tab/DayCapacityCell.tsx#L59)
 
 The home-leave Saturday cell (#840): a light hatch on the normal paper with
 full-opacity text. It used to be 72% opacity on a grey fill, which left its

@@ -8,7 +8,7 @@
 
 > `const` **POST**: (`request`, `context?`) => `Promise`\<`Response`\>
 
-Defined in: [ui/src/app/api/calendar/validate/shuffle-alignment/route.ts:21](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/app/api/calendar/validate/shuffle-alignment/route.ts#L21)
+Defined in: [ui/src/app/api/calendar/validate/shuffle-alignment/route.ts:21](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/app/api/calendar/validate/shuffle-alignment/route.ts#L21)
 
 POST /api/calendar/validate/shuffle-alignment (#1000) — R-50/R-51 over one
 of: `{ start, end }` (live calendar), `{ draftId }` (saved draft) or

@@ -8,7 +8,7 @@
 
 > **UserAccessCard**(): `Element`
 
-Defined in: [ui/src/components/header/UserAccessCard.tsx:17](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/header/UserAccessCard.tsx#L17)
+Defined in: [ui/src/components/header/UserAccessCard.tsx:17](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/header/UserAccessCard.tsx#L17)
 
 The signed-in user, and the way out. Log out used to be an icon that slid
 in over the avatar on hover: invisible to the keyboard, and one stray click

@@ -8,7 +8,7 @@
 
 > **EditableCurriculumFieldProps** = `object`
 
-Defined in: [ui/src/components/gantt/curriculum-view/components/curriculum-about-card/EditableCurriculumField.tsx:9](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/gantt/curriculum-view/components/curriculum-about-card/EditableCurriculumField.tsx#L9)
+Defined in: [ui/src/components/gantt/curriculum-view/components/curriculum-about-card/EditableCurriculumField.tsx:9](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/curriculum-view/components/curriculum-about-card/EditableCurriculumField.tsx#L9)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/components/gantt/curriculum-view/components/curriculum-about
 
 > **allowEmpty**: `boolean`
 
-Defined in: [ui/src/components/gantt/curriculum-view/components/curriculum-about-card/EditableCurriculumField.tsx:16](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/gantt/curriculum-view/components/curriculum-about-card/EditableCurriculumField.tsx#L16)
+Defined in: [ui/src/components/gantt/curriculum-view/components/curriculum-about-card/EditableCurriculumField.tsx:16](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/curriculum-view/components/curriculum-about-card/EditableCurriculumField.tsx#L16)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [ui/src/components/gantt/curriculum-view/components/curriculum-about
 
 > **canEdit**: `boolean`
 
-Defined in: [ui/src/components/gantt/curriculum-view/components/curriculum-about-card/EditableCurriculumField.tsx:11](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/gantt/curriculum-view/components/curriculum-about-card/EditableCurriculumField.tsx#L11)
+Defined in: [ui/src/components/gantt/curriculum-view/components/curriculum-about-card/EditableCurriculumField.tsx:11](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/curriculum-view/components/curriculum-about-card/EditableCurriculumField.tsx#L11)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [ui/src/components/gantt/curriculum-view/components/curriculum-about
 
 > **editTooltip**: `string`
 
-Defined in: [ui/src/components/gantt/curriculum-view/components/curriculum-about-card/EditableCurriculumField.tsx:12](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/gantt/curriculum-view/components/curriculum-about-card/EditableCurriculumField.tsx#L12)
+Defined in: [ui/src/components/gantt/curriculum-view/components/curriculum-about-card/EditableCurriculumField.tsx:12](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/curriculum-view/components/curriculum-about-card/EditableCurriculumField.tsx#L12)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [ui/src/components/gantt/curriculum-view/components/curriculum-about
 
 > `optional` **minRows?**: `number`
 
-Defined in: [ui/src/components/gantt/curriculum-view/components/curriculum-about-card/EditableCurriculumField.tsx:15](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/gantt/curriculum-view/components/curriculum-about-card/EditableCurriculumField.tsx#L15)
+Defined in: [ui/src/components/gantt/curriculum-view/components/curriculum-about-card/EditableCurriculumField.tsx:15](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/curriculum-view/components/curriculum-about-card/EditableCurriculumField.tsx#L15)
 
 ***
 
@@ -48,7 +48,7 @@ Defined in: [ui/src/components/gantt/curriculum-view/components/curriculum-about
 
 > `optional` **multiline?**: `boolean`
 
-Defined in: [ui/src/components/gantt/curriculum-view/components/curriculum-about-card/EditableCurriculumField.tsx:14](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/gantt/curriculum-view/components/curriculum-about-card/EditableCurriculumField.tsx#L14)
+Defined in: [ui/src/components/gantt/curriculum-view/components/curriculum-about-card/EditableCurriculumField.tsx:14](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/curriculum-view/components/curriculum-about-card/EditableCurriculumField.tsx#L14)
 
 ***
 
@@ -56,7 +56,7 @@ Defined in: [ui/src/components/gantt/curriculum-view/components/curriculum-about
 
 > **onSave**: (`nextValue`) => `Promise`\<`void`\>
 
-Defined in: [ui/src/components/gantt/curriculum-view/components/curriculum-about-card/EditableCurriculumField.tsx:17](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/gantt/curriculum-view/components/curriculum-about-card/EditableCurriculumField.tsx#L17)
+Defined in: [ui/src/components/gantt/curriculum-view/components/curriculum-about-card/EditableCurriculumField.tsx:17](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/curriculum-view/components/curriculum-about-card/EditableCurriculumField.tsx#L17)
 
 #### Parameters
 
@@ -74,7 +74,7 @@ Defined in: [ui/src/components/gantt/curriculum-view/components/curriculum-about
 
 > **renderDisplay**: (`value`) => `ReactNode`
 
-Defined in: [ui/src/components/gantt/curriculum-view/components/curriculum-about-card/EditableCurriculumField.tsx:18](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/gantt/curriculum-view/components/curriculum-about-card/EditableCurriculumField.tsx#L18)
+Defined in: [ui/src/components/gantt/curriculum-view/components/curriculum-about-card/EditableCurriculumField.tsx:18](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/curriculum-view/components/curriculum-about-card/EditableCurriculumField.tsx#L18)
 
 #### Parameters
 
@@ -92,7 +92,7 @@ Defined in: [ui/src/components/gantt/curriculum-view/components/curriculum-about
 
 > **skeletonWidth**: `number` \| `string`
 
-Defined in: [ui/src/components/gantt/curriculum-view/components/curriculum-about-card/EditableCurriculumField.tsx:13](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/gantt/curriculum-view/components/curriculum-about-card/EditableCurriculumField.tsx#L13)
+Defined in: [ui/src/components/gantt/curriculum-view/components/curriculum-about-card/EditableCurriculumField.tsx:13](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/curriculum-view/components/curriculum-about-card/EditableCurriculumField.tsx#L13)
 
 ***
 
@@ -100,4 +100,4 @@ Defined in: [ui/src/components/gantt/curriculum-view/components/curriculum-about
 
 > `optional` **value?**: `string`
 
-Defined in: [ui/src/components/gantt/curriculum-view/components/curriculum-about-card/EditableCurriculumField.tsx:10](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/gantt/curriculum-view/components/curriculum-about-card/EditableCurriculumField.tsx#L10)
+Defined in: [ui/src/components/gantt/curriculum-view/components/curriculum-about-card/EditableCurriculumField.tsx:10](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/curriculum-view/components/curriculum-about-card/EditableCurriculumField.tsx#L10)

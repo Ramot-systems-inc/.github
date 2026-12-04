@@ -6,23 +6,29 @@
 
 # Function: hasUnsavedChanges()
 
-> **hasUnsavedChanges**(`initial`, `current`): `boolean`
+> **hasUnsavedChanges**\<`T`\>(`initial`, `current`): `boolean`
 
-Defined in: [ui/src/components/schedule/event-dialog/utils.ts:47](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/event-dialog/utils.ts#L47)
+Defined in: [ui/src/components/schedule/event-dialog/utils.ts:47](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/event-dialog/utils.ts#L47)
 
 Whether the form differs from what the dialog opened with. Blank values
 (undefined, null, "", []) count as equal, so a field that only normalises
 an empty value doesn't make an untouched form look edited.
 
+## Type Parameters
+
+### T
+
+`T` *extends* `object` = `Partial`\<[`Event`](../../../../../api-shared/types/event/type-aliases/Event.md)\>
+
 ## Parameters
 
 ### initial
 
-`Partial`\<[`Event`](../../../../../api-shared/types/event/type-aliases/Event.md)\>
+`T`
 
 ### current
 
-`Partial`\<[`Event`](../../../../../api-shared/types/event/type-aliases/Event.md)\>
+`T`
 
 ## Returns
 

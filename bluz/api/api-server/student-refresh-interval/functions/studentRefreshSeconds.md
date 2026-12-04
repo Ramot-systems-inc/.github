@@ -8,7 +8,7 @@
 
 > **studentRefreshSeconds**(`raw?`): `number`
 
-Defined in: [ui/src/api-server/student-refresh-interval.ts:16](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/student-refresh-interval.ts#L16)
+Defined in: [ui/src/api-server/student-refresh-interval.ts:16](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/student-refresh-interval.ts#L16)
 
 The deployment default for how often the student board refetches, in
 seconds. The board does not follow staff edits live: it refetches on this
@@ -23,7 +23,7 @@ Read at request time, so a deployment changes it in `.env` without a rebuild.
 
 ### raw?
 
-`string` \| `undefined`
+`string` \| `undefined` = `process.env.BLUZ_STUDENT_REFRESH_SECONDS`
 
 ## Returns
 

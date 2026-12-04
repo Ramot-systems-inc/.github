@@ -8,7 +8,7 @@
 
 > **apiExportSyllabus**(`id`, `curriculumId`): `Promise`\<[`SyllabusExportDocument`](../../../../api-shared/types/gantt/syllabus-export/type-aliases/SyllabusExportDocument.md)\>
 
-Defined in: [ui/src/api-client/gantt/syllabus.ts:33](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-client/gantt/syllabus.ts#L33)
+Defined in: [ui/src/api-client/gantt/syllabus.ts:33](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-client/gantt/syllabus.ts#L33)
 
 One syllabus as an importable file (#757).
 

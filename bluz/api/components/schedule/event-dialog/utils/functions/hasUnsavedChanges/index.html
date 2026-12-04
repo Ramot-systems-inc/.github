@@ -914,6 +914,34 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#type-parameters" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Type Parameters
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Type Parameters">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#t" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        T
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#parameters" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -988,17 +1016,20 @@
 <p><a href="../../../../../../">TypeDoc API</a> / <a href="../../">components/schedule/event-dialog/utils</a> / hasUnsavedChanges</p>
 <h1 id="function-hasunsavedchanges">Function: hasUnsavedChanges()<a class="headerlink" href="#function-hasunsavedchanges" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p><strong>hasUnsavedChanges</strong>(<code>initial</code>, <code>current</code>): <code>boolean</code></p>
+<p><strong>hasUnsavedChanges</strong>\&lt;<code>T</code>&gt;(<code>initial</code>, <code>current</code>): <code>boolean</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/event-dialog/utils.ts#L47">ui/src/components/schedule/event-dialog/utils.ts:47</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/event-dialog/utils.ts#L47">ui/src/components/schedule/event-dialog/utils.ts:47</a></p>
 <p>Whether the form differs from what the dialog opened with. Blank values
 (undefined, null, "", []) count as equal, so a field that only normalises
 an empty value doesn't make an untouched form look edited.</p>
+<h2 id="type-parameters">Type Parameters<a class="headerlink" href="#type-parameters" title="Permanent link">&para;</a></h2>
+<h3 id="t">T<a class="headerlink" href="#t" title="Permanent link">&para;</a></h3>
+<p><code>T</code> <em>extends</em> <code>object</code> = <code>Partial</code>\&lt;<a href="../../../../../../api-shared/types/event/type-aliases/Event/"><code>Event</code></a>&gt;</p>
 <h2 id="parameters">Parameters<a class="headerlink" href="#parameters" title="Permanent link">&para;</a></h2>
 <h3 id="initial">initial<a class="headerlink" href="#initial" title="Permanent link">&para;</a></h3>
-<p><code>Partial</code>\&lt;<a href="../../../../../../api-shared/types/event/type-aliases/Event/"><code>Event</code></a>&gt;</p>
+<p><code>T</code></p>
 <h3 id="current">current<a class="headerlink" href="#current" title="Permanent link">&para;</a></h3>
-<p><code>Partial</code>\&lt;<a href="../../../../../../api-shared/types/event/type-aliases/Event/"><code>Event</code></a>&gt;</p>
+<p><code>T</code></p>
 <h2 id="returns">Returns<a class="headerlink" href="#returns" title="Permanent link">&para;</a></h2>
 <p><code>boolean</code></p>
 

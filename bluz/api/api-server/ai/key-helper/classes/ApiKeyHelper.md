@@ -6,7 +6,7 @@
 
 # Class: ApiKeyHelper
 
-Defined in: [ui/src/api-server/ai/key-helper.ts:86](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/ai/key-helper.ts#L86)
+Defined in: [ui/src/api-server/ai/key-helper.ts:86](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/ai/key-helper.ts#L86)
 
 ## Implements
 
@@ -18,7 +18,7 @@ Defined in: [ui/src/api-server/ai/key-helper.ts:86](https://github.com/Ramot-sys
 
 > **new ApiKeyHelper**(`options`): `ApiKeyHelper`
 
-Defined in: [ui/src/api-server/ai/key-helper.ts:95](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/ai/key-helper.ts#L95)
+Defined in: [ui/src/api-server/ai/key-helper.ts:95](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/ai/key-helper.ts#L95)
 
 #### Parameters
 
@@ -52,7 +52,7 @@ File the helper writes its key to; read after each successful run.
 
 > **get**(`signal?`): `Promise`\<`string`\>
 
-Defined in: [ui/src/api-server/ai/key-helper.ts:110](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/ai/key-helper.ts#L110)
+Defined in: [ui/src/api-server/ai/key-helper.ts:110](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/ai/key-helper.ts#L110)
 
 #### Parameters
 
@@ -81,7 +81,7 @@ AiLoginRequiredError when the helper waits on an SSO login.
 
 > **invalidate**(): `void`
 
-Defined in: [ui/src/api-server/ai/key-helper.ts:139](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/ai/key-helper.ts#L139)
+Defined in: [ui/src/api-server/ai/key-helper.ts:139](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/ai/key-helper.ts#L139)
 
 #### Returns
 

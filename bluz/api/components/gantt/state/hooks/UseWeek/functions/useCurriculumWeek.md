@@ -10,7 +10,7 @@
 
 > **useCurriculumWeek**(`weekId`): `undefined`
 
-Defined in: [ui/src/components/gantt/state/hooks/UseWeek.ts:8](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/gantt/state/hooks/UseWeek.ts#L8)
+Defined in: [ui/src/components/gantt/state/hooks/UseWeek.ts:8](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/state/hooks/UseWeek.ts#L8)
 
 ### Parameters
 
@@ -26,7 +26,7 @@ Defined in: [ui/src/components/gantt/state/hooks/UseWeek.ts:8](https://github.co
 
 > **useCurriculumWeek**(`weekId`): `object` & [`BaseGantItem`](../../../../../../api-shared/types/gantt/models/shared/type-aliases/BaseGantItem.md) & `object` \| `undefined`
 
-Defined in: [ui/src/components/gantt/state/hooks/UseWeek.ts:9](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/gantt/state/hooks/UseWeek.ts#L9)
+Defined in: [ui/src/components/gantt/state/hooks/UseWeek.ts:9](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/state/hooks/UseWeek.ts#L9)
 
 ### Parameters
 

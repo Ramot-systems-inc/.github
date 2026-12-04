@@ -8,7 +8,7 @@
 
 > `const` **create**: (`sessionToken`, `userId`) => `Promise`\<`string`\> = `createHandoffCode`
 
-Defined in: [ui/src/api-server/db-cli-handoff.ts:83](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/db-cli-handoff.ts#L83)
+Defined in: [ui/src/api-server/db-cli-handoff.ts:83](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/db-cli-handoff.ts#L83)
 
 Mint a handoff code bound to `userId`, sealing `sessionToken` at rest
 (secret-box.ts) rather than storing it in the clear.

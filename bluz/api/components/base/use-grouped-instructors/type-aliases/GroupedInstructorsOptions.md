@@ -8,7 +8,7 @@
 
 > **GroupedInstructorsOptions** = `object`
 
-Defined in: [ui/src/components/base/use-grouped-instructors.ts:22](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/base/use-grouped-instructors.ts#L22)
+Defined in: [ui/src/components/base/use-grouped-instructors.ts:22](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/use-grouped-instructors.ts#L22)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/components/base/use-grouped-instructors.ts:22](https://githu
 
 > `optional` **enabled?**: `boolean`
 
-Defined in: [ui/src/components/base/use-grouped-instructors.ts:26](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/base/use-grouped-instructors.ts#L26)
+Defined in: [ui/src/components/base/use-grouped-instructors.ts:26](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/use-grouped-instructors.ts#L26)
 
 False skips the grouping and returns no groups (e.g. a closed menu).
 
@@ -26,7 +26,7 @@ False skips the grouping and returns no groups (e.g. a closed menu).
 
 > `optional` **excludeTeachers?**: `boolean`
 
-Defined in: [ui/src/components/base/use-grouped-instructors.ts:24](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/base/use-grouped-instructors.ts#L24)
+Defined in: [ui/src/components/base/use-grouped-instructors.ts:24](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/use-grouped-instructors.ts#L24)
 
 ***
 
@@ -34,4 +34,4 @@ Defined in: [ui/src/components/base/use-grouped-instructors.ts:24](https://githu
 
 > `optional` **searchQuery?**: `string`
 
-Defined in: [ui/src/components/base/use-grouped-instructors.ts:23](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/base/use-grouped-instructors.ts#L23)
+Defined in: [ui/src/components/base/use-grouped-instructors.ts:23](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/use-grouped-instructors.ts#L23)

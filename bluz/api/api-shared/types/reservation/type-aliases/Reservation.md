@@ -8,7 +8,7 @@
 
 > **Reservation** = `object`
 
-Defined in: [ui/src/api-shared/types/reservation.ts:14](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/reservation.ts#L14)
+Defined in: [ui/src/api-shared/types/reservation.ts:14](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/reservation.ts#L14)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/api-shared/types/reservation.ts:14](https://github.com/Ramot
 
 > `optional` **\_id?**: `string`
 
-Defined in: [ui/src/api-shared/types/reservation.ts:15](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/reservation.ts#L15)
+Defined in: [ui/src/api-shared/types/reservation.ts:15](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/reservation.ts#L15)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [ui/src/api-shared/types/reservation.ts:15](https://github.com/Ramot
 
 > `optional` **createdBy?**: `number`
 
-Defined in: [ui/src/api-shared/types/reservation.ts:24](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/reservation.ts#L24)
+Defined in: [ui/src/api-shared/types/reservation.ts:24](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/reservation.ts#L24)
 
 Hive id of the staff member who made it. Set by the server, never the client.
 
@@ -34,7 +34,7 @@ Hive id of the staff member who made it. Set by the server, never the client.
 
 > **end**: `Dayjs`
 
-Defined in: [ui/src/api-shared/types/reservation.ts:19](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/reservation.ts#L19)
+Defined in: [ui/src/api-shared/types/reservation.ts:19](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/reservation.ts#L19)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [ui/src/api-shared/types/reservation.ts:19](https://github.com/Ramot
 
 > `optional` **note?**: `string`
 
-Defined in: [ui/src/api-shared/types/reservation.ts:22](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/reservation.ts#L22)
+Defined in: [ui/src/api-shared/types/reservation.ts:22](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/reservation.ts#L22)
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [ui/src/api-shared/types/reservation.ts:22](https://github.com/Ramot
 
 > **reserverId**: `string`
 
-Defined in: [ui/src/api-shared/types/reservation.ts:21](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/reservation.ts#L21)
+Defined in: [ui/src/api-shared/types/reservation.ts:21](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/reservation.ts#L21)
 
 ***
 
@@ -58,7 +58,7 @@ Defined in: [ui/src/api-shared/types/reservation.ts:21](https://github.com/Ramot
 
 > **reserverType**: [`ReserverType`](ReserverType.md)
 
-Defined in: [ui/src/api-shared/types/reservation.ts:20](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/reservation.ts#L20)
+Defined in: [ui/src/api-shared/types/reservation.ts:20](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/reservation.ts#L20)
 
 ***
 
@@ -66,7 +66,7 @@ Defined in: [ui/src/api-shared/types/reservation.ts:20](https://github.com/Ramot
 
 > **roomId**: [`RoomId`](../../room/type-aliases/RoomId.md)
 
-Defined in: [ui/src/api-shared/types/reservation.ts:16](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/reservation.ts#L16)
+Defined in: [ui/src/api-shared/types/reservation.ts:16](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/reservation.ts#L16)
 
 ***
 
@@ -74,7 +74,7 @@ Defined in: [ui/src/api-shared/types/reservation.ts:16](https://github.com/Ramot
 
 > **roomSource**: [`RoomSource`](../../room/enumerations/RoomSource.md)
 
-Defined in: [ui/src/api-shared/types/reservation.ts:17](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/reservation.ts#L17)
+Defined in: [ui/src/api-shared/types/reservation.ts:17](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/reservation.ts#L17)
 
 ***
 
@@ -82,4 +82,4 @@ Defined in: [ui/src/api-shared/types/reservation.ts:17](https://github.com/Ramot
 
 > **start**: `Dayjs`
 
-Defined in: [ui/src/api-shared/types/reservation.ts:18](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/reservation.ts#L18)
+Defined in: [ui/src/api-shared/types/reservation.ts:18](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/reservation.ts#L18)

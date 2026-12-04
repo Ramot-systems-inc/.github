@@ -990,7 +990,7 @@
 <blockquote>
 <p><strong>isPinkModeAllowed</strong>(<code>clearance</code>, <code>studentPinkMode?</code>): <code>boolean</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/student-pink-mode.ts#L10">ui/src/api-server/student-pink-mode.ts:10</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/student-pink-mode.ts#L10">ui/src/api-server/student-pink-mode.ts:10</a></p>
 <p>Whether a session gets the pink-mode toggle (#765). Staff always do;
 students only when the deployment sets <code>BLUZ_STUDENT_PINK_MODE=true</code>.</p>
 <p>Not a security boundary: it only hides a button. A student can still reach
@@ -999,7 +999,7 @@ pink through a theme already stored in their browser.</p>
 <h3 id="clearance">clearance<a class="headerlink" href="#clearance" title="Permanent link">&para;</a></h3>
 <p><code>Clearance</code></p>
 <h3 id="studentpinkmode">studentPinkMode?<a class="headerlink" href="#studentpinkmode" title="Permanent link">&para;</a></h3>
-<p><code>string</code> | <code>undefined</code></p>
+<p><code>string</code> | <code>undefined</code> = <code>process.env.BLUZ_STUDENT_PINK_MODE</code></p>
 <h2 id="returns">Returns<a class="headerlink" href="#returns" title="Permanent link">&para;</a></h2>
 <p><code>boolean</code></p>
 

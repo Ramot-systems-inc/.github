@@ -6,7 +6,7 @@
 
 # Enumeration: AiBenchmarkCaseState
 
-Defined in: [ui/src/api-shared/types/ai-benchmark.ts:66](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/ai-benchmark.ts#L66)
+Defined in: [ui/src/api-shared/types/ai-benchmark.ts:66](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/ai-benchmark.ts#L66)
 
 ## Enumeration Members
 
@@ -14,7 +14,7 @@ Defined in: [ui/src/api-shared/types/ai-benchmark.ts:66](https://github.com/Ramo
 
 > **Done**: `"done"`
 
-Defined in: [ui/src/api-shared/types/ai-benchmark.ts:69](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/ai-benchmark.ts#L69)
+Defined in: [ui/src/api-shared/types/ai-benchmark.ts:69](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/ai-benchmark.ts#L69)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [ui/src/api-shared/types/ai-benchmark.ts:69](https://github.com/Ramo
 
 > **Pending**: `"pending"`
 
-Defined in: [ui/src/api-shared/types/ai-benchmark.ts:67](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/ai-benchmark.ts#L67)
+Defined in: [ui/src/api-shared/types/ai-benchmark.ts:67](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/ai-benchmark.ts#L67)
 
 ***
 
@@ -30,4 +30,4 @@ Defined in: [ui/src/api-shared/types/ai-benchmark.ts:67](https://github.com/Ramo
 
 > **Running**: `"running"`
 
-Defined in: [ui/src/api-shared/types/ai-benchmark.ts:68](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/ai-benchmark.ts#L68)
+Defined in: [ui/src/api-shared/types/ai-benchmark.ts:68](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/ai-benchmark.ts#L68)

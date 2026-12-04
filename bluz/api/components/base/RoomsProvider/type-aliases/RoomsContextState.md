@@ -8,7 +8,7 @@
 
 > **RoomsContextState** = `object`
 
-Defined in: [ui/src/components/base/RoomsProvider.tsx:23](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/base/RoomsProvider.tsx#L23)
+Defined in: [ui/src/components/base/RoomsProvider.tsx:23](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/RoomsProvider.tsx#L23)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/components/base/RoomsProvider.tsx:23](https://github.com/Ram
 
 > **addRoom**: (`roomData`) => `Promise`\<`boolean`\>
 
-Defined in: [ui/src/components/base/RoomsProvider.tsx:28](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/base/RoomsProvider.tsx#L28)
+Defined in: [ui/src/components/base/RoomsProvider.tsx:28](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/RoomsProvider.tsx#L28)
 
 #### Parameters
 
@@ -34,7 +34,7 @@ Defined in: [ui/src/components/base/RoomsProvider.tsx:28](https://github.com/Ram
 
 > **default**: `boolean`
 
-Defined in: [ui/src/components/base/RoomsProvider.tsx:24](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/base/RoomsProvider.tsx#L24)
+Defined in: [ui/src/components/base/RoomsProvider.tsx:24](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/RoomsProvider.tsx#L24)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [ui/src/components/base/RoomsProvider.tsx:24](https://github.com/Ram
 
 > **deleteRoom**: (`roomId`) => `Promise`\<`boolean`\>
 
-Defined in: [ui/src/components/base/RoomsProvider.tsx:30](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/base/RoomsProvider.tsx#L30)
+Defined in: [ui/src/components/base/RoomsProvider.tsx:30](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/RoomsProvider.tsx#L30)
 
 #### Parameters
 
@@ -60,7 +60,7 @@ Defined in: [ui/src/components/base/RoomsProvider.tsx:30](https://github.com/Ram
 
 > **getRoom**: (`id`) => `null` \| [`Room`](../../../../api-shared/types/room/type-aliases/Room.md)
 
-Defined in: [ui/src/components/base/RoomsProvider.tsx:27](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/base/RoomsProvider.tsx#L27)
+Defined in: [ui/src/components/base/RoomsProvider.tsx:27](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/RoomsProvider.tsx#L27)
 
 #### Parameters
 
@@ -78,7 +78,7 @@ Defined in: [ui/src/components/base/RoomsProvider.tsx:27](https://github.com/Ram
 
 > **isLoading**: `boolean`
 
-Defined in: [ui/src/components/base/RoomsProvider.tsx:26](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/base/RoomsProvider.tsx#L26)
+Defined in: [ui/src/components/base/RoomsProvider.tsx:26](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/RoomsProvider.tsx#L26)
 
 ***
 
@@ -86,7 +86,7 @@ Defined in: [ui/src/components/base/RoomsProvider.tsx:26](https://github.com/Ram
 
 > **rooms**: [`Room`](../../../../api-shared/types/room/type-aliases/Room.md)[]
 
-Defined in: [ui/src/components/base/RoomsProvider.tsx:25](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/base/RoomsProvider.tsx#L25)
+Defined in: [ui/src/components/base/RoomsProvider.tsx:25](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/RoomsProvider.tsx#L25)
 
 ***
 
@@ -94,7 +94,7 @@ Defined in: [ui/src/components/base/RoomsProvider.tsx:25](https://github.com/Ram
 
 > **updateRoom**: (`room`) => `Promise`\<`boolean`\>
 
-Defined in: [ui/src/components/base/RoomsProvider.tsx:29](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/base/RoomsProvider.tsx#L29)
+Defined in: [ui/src/components/base/RoomsProvider.tsx:29](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/RoomsProvider.tsx#L29)
 
 #### Parameters
 
@@ -112,7 +112,7 @@ Defined in: [ui/src/components/base/RoomsProvider.tsx:29](https://github.com/Ram
 
 > **updateRoomExtendedInfo**: (`roomId`, `roomSource`, `extendedInfo`) => `Promise`\<`boolean`\>
 
-Defined in: [ui/src/components/base/RoomsProvider.tsx:31](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/base/RoomsProvider.tsx#L31)
+Defined in: [ui/src/components/base/RoomsProvider.tsx:31](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/RoomsProvider.tsx#L31)
 
 #### Parameters
 

@@ -8,7 +8,7 @@
 
 > **eventMenteesResolver**(`courses`, `groups`, `users`): (`instructorId`, `event`) => `number`[]
 
-Defined in: [ui/src/api-shared/pa-students.ts:71](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/pa-students.ts#L71)
+Defined in: [ui/src/api-shared/pa-students.ts:71](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/pa-students.ts#L71)
 
 Resolver for which of an instructor's students attend an event, by the
 same rule as `paCandidateStudents`. Each event's Hive groups resolve once

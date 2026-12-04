@@ -8,7 +8,7 @@
 
 > **toTemplateWeek**\<`T`\>(`event`): `T`
 
-Defined in: [ui/src/api-shared/types/week-template.ts:182](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/week-template.ts#L182)
+Defined in: [ui/src/api-shared/types/week-template.ts:182](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/week-template.ts#L182)
 
 Normalize an edited event into the stored reference week.
 

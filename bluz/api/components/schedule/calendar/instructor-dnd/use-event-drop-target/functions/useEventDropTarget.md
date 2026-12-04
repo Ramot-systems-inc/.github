@@ -8,7 +8,7 @@
 
 > **useEventDropTarget**(`event`, `enabled`, `dropKey?`): `object`
 
-Defined in: [ui/src/components/schedule/calendar/instructor-dnd/use-event-drop-target.ts:33](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/calendar/instructor-dnd/use-event-drop-target.ts#L33)
+Defined in: [ui/src/components/schedule/calendar/instructor-dnd/use-event-drop-target.ts:33](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/instructor-dnd/use-event-drop-target.ts#L33)
 
 Makes a calendar event a drop target for instructor drags. Locked events
 take drops too: the lock pins timing, not people (#1016).

@@ -8,7 +8,7 @@
 
 > **ActiveTemplate** = `object`
 
-Defined in: [ui/src/components/base/OfflineProvider.tsx:30](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/base/OfflineProvider.tsx#L30)
+Defined in: [ui/src/components/base/OfflineProvider.tsx:30](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/OfflineProvider.tsx#L30)
 
 The week template an offline session is editing (#997). Template editing is
 offline by nature: nothing reaches the live schedule, and leaving offline
@@ -20,7 +20,7 @@ mode saves the week back into the template instead of publishing it.
 
 > **id**: `string`
 
-Defined in: [ui/src/components/base/OfflineProvider.tsx:31](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/base/OfflineProvider.tsx#L31)
+Defined in: [ui/src/components/base/OfflineProvider.tsx:31](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/OfflineProvider.tsx#L31)
 
 ***
 
@@ -28,7 +28,7 @@ Defined in: [ui/src/components/base/OfflineProvider.tsx:31](https://github.com/R
 
 > **name**: `string`
 
-Defined in: [ui/src/components/base/OfflineProvider.tsx:32](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/base/OfflineProvider.tsx#L32)
+Defined in: [ui/src/components/base/OfflineProvider.tsx:32](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/OfflineProvider.tsx#L32)
 
 ***
 
@@ -36,6 +36,6 @@ Defined in: [ui/src/components/base/OfflineProvider.tsx:32](https://github.com/R
 
 > **weekStart**: `string`
 
-Defined in: [ui/src/components/base/OfflineProvider.tsx:34](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/base/OfflineProvider.tsx#L34)
+Defined in: [ui/src/components/base/OfflineProvider.tsx:34](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/OfflineProvider.tsx#L34)
 
 Sunday (YYYY-MM-DD) of the week the template is shown in.

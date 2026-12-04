@@ -8,7 +8,7 @@
 
 > **isOutsideDayView**(`event`, `dayStart`, `dayEnd`): `boolean`
 
-Defined in: [ui/src/components/schedule/calendar/parked-box/out-of-view.ts:46](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/calendar/parked-box/out-of-view.ts#L46)
+Defined in: [ui/src/components/schedule/calendar/parked-box/out-of-view.ts:46](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/parked-box/out-of-view.ts#L46)
 
 Whether the event misses the schedule's day view on every day it spans: it
 begins and ends outside the window the grid draws (the time settings' day

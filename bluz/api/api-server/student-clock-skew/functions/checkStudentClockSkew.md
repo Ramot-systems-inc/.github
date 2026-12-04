@@ -8,7 +8,7 @@
 
 > **checkStudentClockSkew**(`userId`, `headers`, `serverNow?`): `number` \| `null`
 
-Defined in: [ui/src/api-server/student-clock-skew.ts:44](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/student-clock-skew.ts#L44)
+Defined in: [ui/src/api-server/student-clock-skew.ts:44](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/student-clock-skew.ts#L44)
 
 Compares a student board's device clock (the [STUDENT\_CLIENT\_TIME\_HEADER](../../../api-shared/types/student-view/variables/STUDENT_CLIENT_TIME_HEADER.md)
 it sends) with the server's, and records a `clock-tampering` attempt when

@@ -8,7 +8,7 @@
 
 > `const` **FRAME\_TITLES**: `object`
 
-Defined in: [ui/src/api-shared/schedule-validation/common.ts:32](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/schedule-validation/common.ts#L32)
+Defined in: [ui/src/api-shared/schedule-validation/common.ts:32](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/schedule-validation/common.ts#L32)
 
 Fixed-frame event titles the rules name. Matched after [normalizeName](../functions/normalizeName.md).
 
@@ -16,15 +16,15 @@ Fixed-frame event titles the rules name. Matched after [normalizeName](../functi
 
 ### ag
 
-> `readonly` **ag**: "א\"ג" = "א\"ג"
+> `readonly` **ag**: "א\\"ג" = "א\\"ג"
 
 ### agPrepAfter
 
-> `readonly` **agPrepAfter**: "התארגנות אחרי א\"ג" = "התארגנות אחרי א\"ג"
+> `readonly` **agPrepAfter**: "התארגנות אחרי א\\"ג" = "התארגנות אחרי א\\"ג"
 
 ### agPrepBefore
 
-> `readonly` **agPrepBefore**: "התארגנות לפני א\"ג" = "התארגנות לפני א\"ג"
+> `readonly` **agPrepBefore**: "התארגנות לפני א\\"ג" = "התארגנות לפני א\\"ג"
 
 ### arrival
 

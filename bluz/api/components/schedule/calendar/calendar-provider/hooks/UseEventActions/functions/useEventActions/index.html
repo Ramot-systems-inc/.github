@@ -1458,7 +1458,7 @@
 <blockquote>
 <p><strong>useEventActions</strong>(<code>events</code>, <code>offlineMode</code>, <code>captureEventBeforeEdit</code>, <code>dispatch</code>, <code>remoteDispatch</code>, <code>markEventCreatedLocally</code>, <code>isEventCreatedLocally</code>, <code>iterationScope?</code>, <code>undoDeletion?</code>, <code>personName?</code>): <code>object</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/calendar/calendar-provider/hooks/UseEventActions.ts#L59">ui/src/components/schedule/calendar/calendar-provider/hooks/UseEventActions.ts:59</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/calendar-provider/hooks/UseEventActions.ts#L59">ui/src/components/schedule/calendar/calendar-provider/hooks/UseEventActions.ts:59</a></p>
 <h2 id="parameters">Parameters<a class="headerlink" href="#parameters" title="Permanent link">&para;</a></h2>
 <h3 id="events">events<a class="headerlink" href="#events" title="Permanent link">&para;</a></h3>
 <p><a href="../../../../../../../../api-shared/types/event/type-aliases/Event/"><code>Event</code></a>[]</p>
@@ -1503,7 +1503,7 @@
 <blockquote>
 <p><strong>deleteEvents</strong>: (<code>eventIds</code>, <code>initiator</code>) =&gt; <code>void</code></p>
 </blockquote>
-<p>Bulk <a href="#useeventactions">deleteEvent</a> (#932): one dispatch, one request, one snackbar.</p>
+<p>Bulk deleteEvent (#932): one dispatch, one request, one snackbar.</p>
 <h4 id="parameters_2">Parameters<a class="headerlink" href="#parameters_2" title="Permanent link">&para;</a></h4>
 <h5 id="eventids">eventIds<a class="headerlink" href="#eventids" title="Permanent link">&para;</a></h5>
 <p><code>string</code>[]</p>
@@ -1526,7 +1526,7 @@
 <blockquote>
 <p><strong>saveEvents</strong>: (<code>eventPartials</code>, <code>initiator</code>) =&gt; <a href="../../../../../../../../api-shared/types/event/type-aliases/Event/"><code>Event</code></a>[]</p>
 </blockquote>
-<p>Bulk <a href="#useeventactions">saveEvent</a> (#932): one state dispatch (so one undo step), at
+<p>Bulk saveEvent (#932): one state dispatch (so one undo step), at
 most one create and one update request, and one summary snackbar. The
 id→event lookup is built once rather than a <code>find</code> per event.</p>
 <h4 id="parameters_4">Parameters<a class="headerlink" href="#parameters_4" title="Permanent link">&para;</a></h4>

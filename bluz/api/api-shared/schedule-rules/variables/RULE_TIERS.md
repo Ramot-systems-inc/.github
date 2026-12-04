@@ -8,7 +8,7 @@
 
 > `const` **RULE\_TIERS**: `object`
 
-Defined in: [ui/src/api-shared/schedule-rules.ts:14](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/schedule-rules.ts#L14)
+Defined in: [ui/src/api-shared/schedule-rules.ts:14](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/schedule-rules.ts#L14)
 
 Priority tiers (RULES.md §0). On conflict the higher tier wins; inside one, the lower id.
 

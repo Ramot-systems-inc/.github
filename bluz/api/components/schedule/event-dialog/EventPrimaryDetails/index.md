@@ -9,3 +9,4 @@
 ## Functions
 
 - [EventPrimaryDetails](functions/EventPrimaryDetails.md)
+- [NotesField](functions/NotesField.md)

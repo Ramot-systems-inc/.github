@@ -8,7 +8,7 @@
 
 > `const` **SPILLOVER\_RULES**: `object`
 
-Defined in: [ui/src/api-shared/gantt/cut-rules.ts:70](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/gantt/cut-rules.ts#L70)
+Defined in: [ui/src/api-shared/gantt/cut-rules.ts:70](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/gantt/cut-rules.ts#L70)
 
 Spillover moves events off an over-full day onto a later day that has room.
 

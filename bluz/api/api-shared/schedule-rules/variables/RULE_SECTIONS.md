@@ -8,4 +8,4 @@
 
 > `const` **RULE\_SECTIONS**: readonly \[\{ `id`: `"priorities"`; `title`: `"עדיפויות"`; \}, \{ `id`: `"sunday"`; `title`: `"יום ראשון: הגעה מהבית"`; \}, \{ `id`: `"friday"`; `title`: `"יום שישי: יציאה הביתה"`; \}, \{ `id`: `"thursday"`; `title`: `"יום חמישי בבוקר"`; \}, \{ `id`: `"shabbat"`; `title`: `"סגירת שבת ושבת"`; \}, \{ `id`: `"placement"`; `title`: `"שיבוץ לפי סוג מופע"`; \}, \{ `id`: `"feedback"`; `title`: `"משוב יומי"`; \}, \{ `id`: `"ag"`; `title`: `"א״ג והתארגנות"`; \}, \{ `id`: `"alignment"`; `title`: `"יישור שאפלים"`; \}, \{ `id`: `"splitting"`; `title`: `"פיצול מופעים"`; \}, \{ `id`: `"rooms"`; `title`: `"כיתות"`; \}, \{ `id`: `"instructors"`; `title`: `"מבוזרים ומרצים"`; \}, \{ `id`: `"constraints"`; `title`: `"מעבר אילוצים"`; \}\]
 
-Defined in: [ui/src/api-shared/schedule-rules.ts:23](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/schedule-rules.ts#L23)
+Defined in: [ui/src/api-shared/schedule-rules.ts:23](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/schedule-rules.ts#L23)

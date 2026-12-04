@@ -6,7 +6,7 @@
 
 # Class: HiveSessionRequiredError
 
-Defined in: [ui/src/api-shared/errors.ts:93](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/errors.ts#L93)
+Defined in: [ui/src/api-shared/errors.ts:93](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/errors.ts#L93)
 
 Hive was asked for on behalf of a personal access token. Tokens carry no
 Hive credentials of their own, and borrowing the service account would hand
@@ -23,7 +23,7 @@ Served as 403 with this message, unlike a generic ForbiddenError.
 
 > **new HiveSessionRequiredError**(`message?`): `HiveSessionRequiredError`
 
-Defined in: [ui/src/api-shared/errors.ts:95](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/errors.ts#L95)
+Defined in: [ui/src/api-shared/errors.ts:95](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/errors.ts#L95)
 
 #### Parameters
 

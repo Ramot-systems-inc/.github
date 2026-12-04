@@ -1001,7 +1001,7 @@
 <blockquote>
 <p><strong>buildStudentSchedule</strong>(<code>date</code>, <code>controller</code>, <code>ownGroups?</code>): <code>Promise</code>\&lt;<a href="../../../../api-shared/types/student-view/type-aliases/ApiStudentScheduleGetResponse/"><code>ApiStudentScheduleGetResponse</code></a>&gt;</p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/student-view.ts#L231">ui/src/api-server/student-view.ts:231</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/student-view.ts#L231">ui/src/api-server/student-view.ts:231</a></p>
 <p>Builds the student projection of a single day's schedule.</p>
 <p>Two exclusions are enforced in the Mongo query itself rather than in the
 mapper below, so no future refactor of the mapping can leak them: hidden
@@ -1013,7 +1013,7 @@ events are excluded by <code>DbEvent.getInRange</code> itself.</p>
 <h3 id="controller">controller<a class="headerlink" href="#controller" title="Permanent link">&para;</a></h3>
 <p><a href="../../../mongo-db-controller/classes/DatabaseController/"><code>DatabaseController</code></a></p>
 <h3 id="owngroups">ownGroups?<a class="headerlink" href="#owngroups" title="Permanent link">&para;</a></h3>
-<p><a href="../../../student-own-groups/type-aliases/OwnHiveGroups/"><code>OwnHiveGroups</code></a> | <code>Promise</code>\&lt;<a href="../../../student-own-groups/type-aliases/OwnHiveGroups/"><code>OwnHiveGroups</code></a> | <code>null</code>&gt; | <code>null</code></p>
+<p><a href="../../../student-own-groups/type-aliases/OwnHiveGroups/"><code>OwnHiveGroups</code></a> | <code>Promise</code>\&lt;<a href="../../../student-own-groups/type-aliases/OwnHiveGroups/"><code>OwnHiveGroups</code></a> | <code>null</code>&gt; | <code>null</code> = <code>null</code></p>
 <p>The viewer's own Hive groups (<code>getOwnHiveGroups</code>), or null
 for staff and when Hive could not say. They only pick the board's default
 selection (<code>ownCourses</code>); they never widen or narrow the events served.</p>

@@ -8,7 +8,7 @@
 
 > **DockPanelStore** = [`ExternalStore`](../../../../../base/external-store/type-aliases/ExternalStore.md)\<[`DockPanel`](DockPanel.md) \| `null`\>
 
-Defined in: [ui/src/components/schedule/calendar/side-dock/dock-panel.ts:14](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/calendar/side-dock/dock-panel.ts#L14)
+Defined in: [ui/src/components/schedule/calendar/side-dock/dock-panel.ts:14](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/side-dock/dock-panel.ts#L14)
 
 Which panel the side dock has open, or `null` for the bare rail.
 

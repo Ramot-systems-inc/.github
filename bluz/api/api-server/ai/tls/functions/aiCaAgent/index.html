@@ -990,12 +990,12 @@
 <blockquote>
 <p><strong>aiCaAgent</strong>(<code>path?</code>): <code>Agent</code> | <code>null</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/ai/tls.ts#L76">ui/src/api-server/ai/tls.ts:76</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/ai/tls.ts#L76">ui/src/api-server/ai/tls.ts:76</a></p>
 <p>An undici agent trusting the system roots plus <code>AI_CA_CERT_PATH</code>, or null
 when the variable is unset. Built once per path.</p>
 <h2 id="parameters">Parameters<a class="headerlink" href="#parameters" title="Permanent link">&para;</a></h2>
 <h3 id="path">path?<a class="headerlink" href="#path" title="Permanent link">&para;</a></h3>
-<p><code>string</code> | <code>undefined</code></p>
+<p><code>string</code> | <code>undefined</code> = <code>process.env.AI_CA_CERT_PATH</code></p>
 <h2 id="returns">Returns<a class="headerlink" href="#returns" title="Permanent link">&para;</a></h2>
 <p><code>Agent</code> | <code>null</code></p>
 <h2 id="throws">Throws<a class="headerlink" href="#throws" title="Permanent link">&para;</a></h2>

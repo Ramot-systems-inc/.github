@@ -8,7 +8,7 @@
 
 > `const` **DbSyllabus**: `object`
 
-Defined in: [ui/src/api-server/gantt/db-syllabus.ts:549](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/gantt/db-syllabus.ts#L549)
+Defined in: [ui/src/api-server/gantt/db-syllabus.ts:549](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/gantt/db-syllabus.ts#L549)
 
 ## Type Declaration
 
@@ -20,7 +20,7 @@ Defined in: [ui/src/api-server/gantt/db-syllabus.ts:549](https://github.com/Ramo
 
 ##### args
 
-...\[`string`, `string`[], [`ShuffleDescriptions`](../../../../api-shared/gantt/shuffle-names/type-aliases/ShuffleDescriptions.md), [`ShuffleRenames`](../../../../api-shared/gantt/shuffle-names/type-aliases/ShuffleRenames.md)\]
+...\[`id`: `string`, `requested`: `string`[], `requestedDescriptions?`: [`ShuffleDescriptions`](../../../../api-shared/gantt/shuffle-names/type-aliases/ShuffleDescriptions.md), `requestedRenames?`: [`ShuffleRenames`](../../../../api-shared/gantt/shuffle-names/type-aliases/ShuffleRenames.md)\]
 
 #### Returns
 

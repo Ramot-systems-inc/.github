@@ -8,7 +8,7 @@
 
 > **useEventActions**(`events`, `offlineMode`, `captureEventBeforeEdit`, `dispatch`, `remoteDispatch`, `markEventCreatedLocally`, `isEventCreatedLocally`, `iterationScope?`, `undoDeletion?`, `personName?`): `object`
 
-Defined in: [ui/src/components/schedule/calendar/calendar-provider/hooks/UseEventActions.ts:59](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/calendar/calendar-provider/hooks/UseEventActions.ts#L59)
+Defined in: [ui/src/components/schedule/calendar/calendar-provider/hooks/UseEventActions.ts:59](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/calendar-provider/hooks/UseEventActions.ts#L59)
 
 ## Parameters
 
@@ -90,7 +90,7 @@ Staff display names, for the unavailability clash warning.
 
 > **deleteEvents**: (`eventIds`, `initiator`) => `void`
 
-Bulk [deleteEvent](#useeventactions) (#932): one dispatch, one request, one snackbar.
+Bulk deleteEvent (#932): one dispatch, one request, one snackbar.
 
 #### Parameters
 
@@ -128,7 +128,7 @@ Bulk [deleteEvent](#useeventactions) (#932): one dispatch, one request, one snac
 
 > **saveEvents**: (`eventPartials`, `initiator`) => [`Event`](../../../../../../../api-shared/types/event/type-aliases/Event.md)[]
 
-Bulk [saveEvent](#useeventactions) (#932): one state dispatch (so one undo step), at
+Bulk saveEvent (#932): one state dispatch (so one undo step), at
 most one create and one update request, and one summary snackbar. The
 id→event lookup is built once rather than a `find` per event.
 

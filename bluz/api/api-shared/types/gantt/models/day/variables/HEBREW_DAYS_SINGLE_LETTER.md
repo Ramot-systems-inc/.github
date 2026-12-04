@@ -8,4 +8,4 @@
 
 > `const` **HEBREW\_DAYS\_SINGLE\_LETTER**: readonly \[`"א"`, `"ב"`, `"ג"`, `"ד"`, `"ה"`, `"ו"`, `"ש"`\]
 
-Defined in: [ui/src/api-shared/types/gantt/models/day.ts:30](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/gantt/models/day.ts#L30)
+Defined in: [ui/src/api-shared/types/gantt/models/day.ts:30](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/gantt/models/day.ts#L30)

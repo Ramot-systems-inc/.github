@@ -8,7 +8,7 @@
 
 > `const` **CUT\_PRIORITY\_LADDER**: `ReadonlyArray`\<\{ `description`: `string`; `rule`: `string`; \}\>
 
-Defined in: [ui/src/api-shared/gantt/cut-rules.ts:424](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/gantt/cut-rules.ts#L424)
+Defined in: [ui/src/api-shared/gantt/cut-rules.ts:424](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/gantt/cut-rules.ts#L424)
 
 When two rules disagree, the earlier entry wins. This is the tie-breaker of
 record for the whole cut — the balancer, the break pass and the constraint

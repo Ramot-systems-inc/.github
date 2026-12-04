@@ -8,7 +8,7 @@
 
 > `const` **create**: (`user`, `name`, `scope`, `expiresInDays`) => `Promise`\<[`ApiAccessTokenCreateResponse`](../../../../../api-shared/types/access-token/type-aliases/ApiAccessTokenCreateResponse.md)\> = `createToken`
 
-Defined in: [ui/src/api-server/db-access-tokens.ts:178](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-server/db-access-tokens.ts#L178)
+Defined in: [ui/src/api-server/db-access-tokens.ts:178](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/db-access-tokens.ts#L178)
 
 Mint a token for `user`.
 

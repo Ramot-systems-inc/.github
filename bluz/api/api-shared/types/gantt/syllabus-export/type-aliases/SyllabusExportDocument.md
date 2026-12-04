@@ -8,7 +8,7 @@
 
 > **SyllabusExportDocument** = `object`
 
-Defined in: [ui/src/api-shared/types/gantt/syllabus-export.ts:7](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/gantt/syllabus-export.ts#L7)
+Defined in: [ui/src/api-shared/types/gantt/syllabus-export.ts:7](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/gantt/syllabus-export.ts#L7)
 
 What `GET /api/gantt/syllabuses/{id}/export` returns and the import accepts.
 
@@ -18,7 +18,7 @@ What `GET /api/gantt/syllabuses/{id}/export` returns and the import accepts.
 
 > **constraints**: `unknown`[]
 
-Defined in: [ui/src/api-shared/types/gantt/syllabus-export.ts:13](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/gantt/syllabus-export.ts#L13)
+Defined in: [ui/src/api-shared/types/gantt/syllabus-export.ts:13](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/gantt/syllabus-export.ts#L13)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [ui/src/api-shared/types/gantt/syllabus-export.ts:13](https://github
 
 > **kind**: *typeof* [`SYLLABUS_EXPORT_KIND`](../variables/SYLLABUS_EXPORT_KIND.md)
 
-Defined in: [ui/src/api-shared/types/gantt/syllabus-export.ts:9](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/gantt/syllabus-export.ts#L9)
+Defined in: [ui/src/api-shared/types/gantt/syllabus-export.ts:9](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/gantt/syllabus-export.ts#L9)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [ui/src/api-shared/types/gantt/syllabus-export.ts:9](https://github.
 
 > `optional` **sourceCurriculumId?**: `string`
 
-Defined in: [ui/src/api-shared/types/gantt/syllabus-export.ts:11](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/gantt/syllabus-export.ts#L11)
+Defined in: [ui/src/api-shared/types/gantt/syllabus-export.ts:11](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/gantt/syllabus-export.ts#L11)
 
 Curriculum whose allocated durations travel with the file.
 
@@ -44,7 +44,7 @@ Curriculum whose allocated durations travel with the file.
 
 > **syllabus**: [`ApiSyllabus`](../../api-layer/type-aliases/ApiSyllabus.md)
 
-Defined in: [ui/src/api-shared/types/gantt/syllabus-export.ts:12](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/gantt/syllabus-export.ts#L12)
+Defined in: [ui/src/api-shared/types/gantt/syllabus-export.ts:12](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/gantt/syllabus-export.ts#L12)
 
 ***
 
@@ -52,4 +52,4 @@ Defined in: [ui/src/api-shared/types/gantt/syllabus-export.ts:12](https://github
 
 > **version**: `"1.0"`
 
-Defined in: [ui/src/api-shared/types/gantt/syllabus-export.ts:8](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/gantt/syllabus-export.ts#L8)
+Defined in: [ui/src/api-shared/types/gantt/syllabus-export.ts:8](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/gantt/syllabus-export.ts#L8)

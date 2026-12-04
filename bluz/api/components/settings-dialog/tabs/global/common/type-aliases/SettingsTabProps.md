@@ -8,7 +8,7 @@
 
 > **SettingsTabProps**\<`TEntity`, `FormCardProps`, `ListCardProps`\> = `object`
 
-Defined in: [ui/src/components/settings-dialog/tabs/global/common/index.tsx:35](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/settings-dialog/tabs/global/common/index.tsx#L35)
+Defined in: [ui/src/components/settings-dialog/tabs/global/common/index.tsx:35](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/settings-dialog/tabs/global/common/index.tsx#L35)
 
 ## Type Parameters
 
@@ -30,7 +30,7 @@ Defined in: [ui/src/components/settings-dialog/tabs/global/common/index.tsx:35](
 
 > **FormCard**: [`FormCard`](FormCard.md)\<`TEntity`, `FormCardProps`\>
 
-Defined in: [ui/src/components/settings-dialog/tabs/global/common/index.tsx:41](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/settings-dialog/tabs/global/common/index.tsx#L41)
+Defined in: [ui/src/components/settings-dialog/tabs/global/common/index.tsx:41](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/settings-dialog/tabs/global/common/index.tsx#L41)
 
 ***
 
@@ -38,7 +38,7 @@ Defined in: [ui/src/components/settings-dialog/tabs/global/common/index.tsx:41](
 
 > **formCardProps**: `FormCardProps`
 
-Defined in: [ui/src/components/settings-dialog/tabs/global/common/index.tsx:44](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/settings-dialog/tabs/global/common/index.tsx#L44)
+Defined in: [ui/src/components/settings-dialog/tabs/global/common/index.tsx:44](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/settings-dialog/tabs/global/common/index.tsx#L44)
 
 ***
 
@@ -46,7 +46,7 @@ Defined in: [ui/src/components/settings-dialog/tabs/global/common/index.tsx:44](
 
 > **ListCard**: [`ListCard`](ListCard.md)\<`TEntity`, `ListCardProps`\>
 
-Defined in: [ui/src/components/settings-dialog/tabs/global/common/index.tsx:40](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/settings-dialog/tabs/global/common/index.tsx#L40)
+Defined in: [ui/src/components/settings-dialog/tabs/global/common/index.tsx:40](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/settings-dialog/tabs/global/common/index.tsx#L40)
 
 ***
 
@@ -54,7 +54,7 @@ Defined in: [ui/src/components/settings-dialog/tabs/global/common/index.tsx:40](
 
 > **listCardProps**: `ListCardProps`
 
-Defined in: [ui/src/components/settings-dialog/tabs/global/common/index.tsx:43](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/settings-dialog/tabs/global/common/index.tsx#L43)
+Defined in: [ui/src/components/settings-dialog/tabs/global/common/index.tsx:43](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/settings-dialog/tabs/global/common/index.tsx#L43)
 
 ***
 
@@ -62,4 +62,4 @@ Defined in: [ui/src/components/settings-dialog/tabs/global/common/index.tsx:43](
 
 > **selectedEntity**: `null` \| `TEntity`
 
-Defined in: [ui/src/components/settings-dialog/tabs/global/common/index.tsx:42](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/settings-dialog/tabs/global/common/index.tsx#L42)
+Defined in: [ui/src/components/settings-dialog/tabs/global/common/index.tsx:42](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/settings-dialog/tabs/global/common/index.tsx#L42)

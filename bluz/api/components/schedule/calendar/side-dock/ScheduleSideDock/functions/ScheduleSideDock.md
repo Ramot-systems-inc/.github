@@ -8,7 +8,7 @@
 
 > **ScheduleSideDock**(`__namedParameters`): `Element`
 
-Defined in: [ui/src/components/schedule/calendar/side-dock/ScheduleSideDock.tsx:57](https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/components/schedule/calendar/side-dock/ScheduleSideDock.tsx#L57)
+Defined in: [ui/src/components/schedule/calendar/side-dock/ScheduleSideDock.tsx:57](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/side-dock/ScheduleSideDock.tsx#L57)
 
 The schedule's side dock: one narrow icon rail on the screen edge for the
 unassigned-events box (ארגז) and the instructor list (מבוזרים), with a single

@@ -1067,7 +1067,7 @@
 <blockquote>
 <p><strong>ApiCurriculumCutPayload</strong> = <code>object</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/gantt/cut.ts#L17">ui/src/api-shared/types/gantt/cut.ts:17</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/gantt/cut.ts#L17">ui/src/api-shared/types/gantt/cut.ts:17</a></p>
 <p>API contract for the curriculum → schedule cut ("גזירה ללו"ז", #118).
 The endpoint materializes a published curriculum's gantt data into schedule
 events in the linked iteration's MongoDB. All inputs are derived server-side
@@ -1077,7 +1077,7 @@ from the curriculum id, so the request carries no payload.</p>
 <blockquote>
 <p><code>optional</code> <strong>acceptedConstraintMoves?</strong>: <code>string</code>[]</p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/gantt/cut.ts#L47">ui/src/api-shared/types/gantt/cut.ts:47</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/gantt/cut.ts#L47">ui/src/api-shared/types/gantt/cut.ts:47</a></p>
 <p>Event ids whose constraint-solver moves the user accepted in the dialog.
 Anything not listed is reported but never moved.</p>
 <hr />
@@ -1085,14 +1085,14 @@ Anything not listed is reported but never moved.</p>
 <blockquote>
 <p><code>optional</code> <strong>assignInstructors?</strong>: <code>boolean</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/gantt/cut.ts#L37">ui/src/api-shared/types/gantt/cut.ts:37</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/gantt/cut.ts#L37">ui/src/api-shared/types/gantt/cut.ts:37</a></p>
 <p>Place each event's orchestrator as its instructor. Defaults to on.</p>
 <hr />
 <h3 id="autospillover">autoSpillover?<a class="headerlink" href="#autospillover" title="Permanent link">&para;</a></h3>
 <blockquote>
 <p><code>optional</code> <strong>autoSpillover?</strong>: <code>boolean</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/gantt/cut.ts#L28">ui/src/api-shared/types/gantt/cut.ts:28</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/gantt/cut.ts#L28">ui/src/api-shared/types/gantt/cut.ts:28</a></p>
 <p>Rebalance each week so no day exceeds its working window, cascading work
 forward within the week. Defaults to on.</p>
 <hr />
@@ -1100,7 +1100,7 @@ forward within the week. Defaults to on.</p>
 <blockquote>
 <p><code>optional</code> <strong>force?</strong>: <code>boolean</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/gantt/cut.ts#L23">ui/src/api-shared/types/gantt/cut.ts:23</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/gantt/cut.ts#L23">ui/src/api-shared/types/gantt/cut.ts:23</a></p>
 <p>Cut anyway despite unmapped events / unsatisfied recurrences (an
 unfinished gantt). The user explicitly acknowledges the gap; those
 events are dropped from the cut instead of blocking it.</p>
@@ -1109,7 +1109,7 @@ events are dropped from the cut instead of blocking it.</p>
 <blockquote>
 <p><code>optional</code> <strong>insertBreaks?</strong>: <code>boolean</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/gantt/cut.ts#L33">ui/src/api-shared/types/gantt/cut.ts:33</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/gantt/cut.ts#L33">ui/src/api-shared/types/gantt/cut.ts:33</a></p>
 <p>Spread each day's leftover slack through the day as real הפסקה events
 instead of leaving it as an empty tail. Defaults to on.</p>
 <hr />
@@ -1117,7 +1117,7 @@ instead of leaving it as an empty tail. Defaults to on.</p>
 <blockquote>
 <p><code>optional</code> <strong>parkNonTemplate?</strong>: <code>boolean</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/gantt/cut.ts#L68">ui/src/api-shared/types/gantt/cut.ts:68</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/gantt/cut.ts#L68">ui/src/api-shared/types/gantt/cut.ts:68</a></p>
 <p>Place only what the week template places and park the rest in the
 unassigned box, instead of auto-placing it around the template's
 events. Defaults to off.</p>
@@ -1126,7 +1126,7 @@ events. Defaults to off.</p>
 <blockquote>
 <p><code>optional</code> <strong>parkWeekOnly?</strong>: <code>boolean</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/gantt/cut.ts#L42">ui/src/api-shared/types/gantt/cut.ts:42</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/gantt/cut.ts#L42">ui/src/api-shared/types/gantt/cut.ts:42</a></p>
 <p>Put week-only mappings in the schedule's unassigned box (ארגז) instead
 of auto-scheduling them. Defaults to off.</p>
 <hr />
@@ -1134,7 +1134,7 @@ of auto-scheduling them. Defaults to off.</p>
 <blockquote>
 <p><code>optional</code> <strong>templateId?</strong>: <code>string</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/gantt/cut.ts#L62">ui/src/api-shared/types/gantt/cut.ts:62</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/gantt/cut.ts#L62">ui/src/api-shared/types/gantt/cut.ts:62</a></p>
 <p>Week template to cut with (#997): its events' placements and its day
 start, meal and prayer times. Omitted ⇒ the default template.</p>
 <hr />
@@ -1142,7 +1142,7 @@ start, meal and prayer times. Omitted ⇒ the default template.</p>
 <blockquote>
 <p><code>optional</code> <strong>weekId?</strong>: <code>string</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/gantt/cut.ts#L57">ui/src/api-shared/types/gantt/cut.ts:57</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/gantt/cut.ts#L57">ui/src/api-shared/types/gantt/cut.ts:57</a></p>
 <p>Cut only this timeline week (#970). Its earlier cut events are replaced;
 every other week is left as it is. Omitted ⇒ the whole curriculum.</p>
 <hr />
@@ -1150,7 +1150,7 @@ every other week is left as it is. Omitted ⇒ the whole curriculum.</p>
 <blockquote>
 <p><code>optional</code> <strong>weekOverflowResolutions?</strong>: <code>Record</code>\&lt;<code>string</code>, <a href="../../../../../gantt/cut-rules/type-aliases/WeekOverflowResolution/"><code>WeekOverflowResolution</code></a>&gt;</p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/03e15bdc9ef452c0710356f24d393463e6327b99/ui/src/api-shared/types/gantt/cut.ts#L52">ui/src/api-shared/types/gantt/cut.ts:52</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/gantt/cut.ts#L52">ui/src/api-shared/types/gantt/cut.ts:52</a></p>
 <p>The user's answer to each <code>week-overflow</code> decision, keyed by week id.
 Weeks left out fall back to <code>OVERFLOW_RULES.defaultResolution</code>.</p>
 
