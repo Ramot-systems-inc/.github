@@ -791,7 +791,7 @@ and the command has no <code>--program</code>. Use <code>client.create_student(.
   Passing two filters that contradict each other raises <code>AssertionError</code>.</li>
 <li>Errors: HTTP 400 → <code>ValueError("HTTP 400 Error: {...}")</code> with Hive's message;
   other HTTP errors → <code>httpx.HTTPStatusError</code>; a failed delete →
-  <code>RuntimeError</code>; an unlisted Hive version → <code>UnverifiedHiveVersionError</code>
+  <code>RuntimeError</code>; an unsupported Hive version (unlisted, and not a revision of a listed 8+ minor) → <code>UnverifiedHiveVersionError</code>
   (pass <code>skip_version_check=True</code> to try anyway).</li>
 </ul>
 <p>Full method reference and recipes: <a href="../sdk/">sdk.md</a>.</p>

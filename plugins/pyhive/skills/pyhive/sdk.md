@@ -387,9 +387,12 @@ except httpx.HTTPStatusError as exc:
 ## Versions
 
 When it connects, the client asks the server for its Hive version and checks
-it against the exact releases this PyHive is verified against (`pyhive
-versions` lists them). An unlisted release raises `UnverifiedHiveVersionError`:
-upgrade PyHive, or pass `skip_version_check=True` to try anyway.
+it against the releases this PyHive is verified against (`pyhive versions`
+lists them). From Hive 8 on, another revision of a listed minor version (an
+unlisted `8.0.Z` when an `8.0` release is listed) is accepted with a warning.
+Hive 5, 6 and 7 releases must be listed exactly. Anything else raises
+`UnverifiedHiveVersionError`: upgrade PyHive, or pass `skip_version_check=True`
+to try anyway.
 
 The client then adapts to that release's API: `HiveClient(...)` returns an
 instance of the client class built for the server's version (still a

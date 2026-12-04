@@ -277,7 +277,8 @@ pyhive versions      # every Hive release this PyHive is verified against
 ```
 
 PyHive checks the server's version when it connects and refuses a Hive
-release it has not been verified against. Upgrade PyHive when the server is
+release it has not been verified against (from Hive 8 on, other revisions of a
+listed minor version are accepted). Upgrade PyHive when the server is
 newer; from the SDK, `skip_version_check=True` tries anyway.
 
 ### Which Hive versions are installed

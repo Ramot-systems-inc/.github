@@ -71,6 +71,7 @@ and the skill always match the installed version.
 
 ## Supported Hive versions
 
-PyHive works with the exact Hive releases it has been verified against.
-`pyhive versions` lists them. Connecting to any other release raises
+PyHive works with the Hive releases it has been verified against.
+`pyhive versions` lists them. From Hive 8 on, other revisions of a listed minor
+version work too. Connecting to any other release raises
 `UnverifiedHiveVersionError`; upgrade PyHive, or see [Versions](sdk.md#versions).

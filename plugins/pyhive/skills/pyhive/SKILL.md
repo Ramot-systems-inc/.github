@@ -166,7 +166,7 @@ with HiveClient("admin", "password", "https://hive.org", verify=False) as client
   Passing two filters that contradict each other raises `AssertionError`.
 - Errors: HTTP 400 → `ValueError("HTTP 400 Error: {...}")` with Hive's message;
   other HTTP errors → `httpx.HTTPStatusError`; a failed delete →
-  `RuntimeError`; an unlisted Hive version → `UnverifiedHiveVersionError`
+  `RuntimeError`; an unsupported Hive version (unlisted, and not a revision of a listed 8+ minor) → `UnverifiedHiveVersionError`
   (pass `skip_version_check=True` to try anyway).
 
 Full method reference and recipes: [sdk.md](sdk.md).

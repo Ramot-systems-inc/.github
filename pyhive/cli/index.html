@@ -1107,7 +1107,8 @@ with Hive. It needs an account allowed to manage SSO applications.</p>
 <a id="__codelineno-12-2" name="__codelineno-12-2" href="#__codelineno-12-2"></a>pyhive<span class="w"> </span>versions<span class="w">      </span><span class="c1"># every Hive release this PyHive is verified against</span>
 </code></pre></div>
 <p>PyHive checks the server's version when it connects and refuses a Hive
-release it has not been verified against. Upgrade PyHive when the server is
+release it has not been verified against (from Hive 8 on, other revisions of a
+listed minor version are accepted). Upgrade PyHive when the server is
 newer; from the SDK, <code>skip_version_check=True</code> tries anyway.</p>
 <h3 id="which-hive-versions-are-installed">Which Hive versions are installed<a class="headerlink" href="#which-hive-versions-are-installed" title="Permanent link">&para;</a></h3>
 <p>Each family of Hive releases that share an API is served by its own small
