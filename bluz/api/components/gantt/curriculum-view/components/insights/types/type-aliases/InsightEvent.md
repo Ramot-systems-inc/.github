@@ -8,7 +8,7 @@
 
 > **InsightEvent** = `object`
 
-Defined in: [ui/src/components/gantt/curriculum-view/components/insights/types.ts:88](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/curriculum-view/components/insights/types.ts#L88)
+Defined in: [ui/src/components/gantt/curriculum-view/components/insights/types.ts:88](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/curriculum-view/components/insights/types.ts#L88)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/components/gantt/curriculum-view/components/insights/types.t
 
 > **allottedMinutes**: `number`
 
-Defined in: [ui/src/components/gantt/curriculum-view/components/insights/types.ts:100](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/curriculum-view/components/insights/types.ts#L100)
+Defined in: [ui/src/components/gantt/curriculum-view/components/insights/types.ts:100](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/curriculum-view/components/insights/types.ts#L100)
 
 Minutes its mappings allot, recurrence echoes included.
 
@@ -26,7 +26,7 @@ Minutes its mappings allot, recurrence echoes included.
 
 > **event**: [`NormalizedStore`](../../../../../../../api-client/gantt/drizzle-normalize/type-aliases/NormalizedStore.md)\[`"events"`\]\[`string`\]
 
-Defined in: [ui/src/components/gantt/curriculum-view/components/insights/types.ts:90](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/curriculum-view/components/insights/types.ts#L90)
+Defined in: [ui/src/components/gantt/curriculum-view/components/insights/types.ts:90](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/curriculum-view/components/insights/types.ts#L90)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [ui/src/components/gantt/curriculum-view/components/insights/types.t
 
 > **id**: `string`
 
-Defined in: [ui/src/components/gantt/curriculum-view/components/insights/types.ts:89](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/curriculum-view/components/insights/types.ts#L89)
+Defined in: [ui/src/components/gantt/curriculum-view/components/insights/types.ts:89](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/curriculum-view/components/insights/types.ts#L89)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [ui/src/components/gantt/curriculum-view/components/insights/types.t
 
 > **isBreak**: `boolean`
 
-Defined in: [ui/src/components/gantt/curriculum-view/components/insights/types.ts:93](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/curriculum-view/components/insights/types.ts#L93)
+Defined in: [ui/src/components/gantt/curriculum-view/components/insights/types.ts:93](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/curriculum-view/components/insights/types.ts#L93)
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [ui/src/components/gantt/curriculum-view/components/insights/types.t
 
 > **isPlaced**: `boolean`
 
-Defined in: [ui/src/components/gantt/curriculum-view/components/insights/types.ts:95](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/curriculum-view/components/insights/types.ts#L95)
+Defined in: [ui/src/components/gantt/curriculum-view/components/insights/types.ts:95](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/curriculum-view/components/insights/types.ts#L95)
 
 Placed on the timeline, either itself or through a whole-module mapping.
 
@@ -60,7 +60,7 @@ Placed on the timeline, either itself or through a whole-module mapping.
 
 > **moduleTitle**: `string`
 
-Defined in: [ui/src/components/gantt/curriculum-view/components/insights/types.ts:91](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/curriculum-view/components/insights/types.ts#L91)
+Defined in: [ui/src/components/gantt/curriculum-view/components/insights/types.ts:91](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/curriculum-view/components/insights/types.ts#L91)
 
 ***
 
@@ -68,7 +68,7 @@ Defined in: [ui/src/components/gantt/curriculum-view/components/insights/types.t
 
 > **occurrences**: `number`
 
-Defined in: [ui/src/components/gantt/curriculum-view/components/insights/types.ts:96](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/curriculum-view/components/insights/types.ts#L96)
+Defined in: [ui/src/components/gantt/curriculum-view/components/insights/types.ts:96](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/curriculum-view/components/insights/types.ts#L96)
 
 ***
 
@@ -76,7 +76,7 @@ Defined in: [ui/src/components/gantt/curriculum-view/components/insights/types.t
 
 > **syllabusTitle**: `string`
 
-Defined in: [ui/src/components/gantt/curriculum-view/components/insights/types.ts:92](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/curriculum-view/components/insights/types.ts#L92)
+Defined in: [ui/src/components/gantt/curriculum-view/components/insights/types.ts:92](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/curriculum-view/components/insights/types.ts#L92)
 
 ***
 
@@ -84,6 +84,6 @@ Defined in: [ui/src/components/gantt/curriculum-view/components/insights/types.t
 
 > **totalMinutes**: `number`
 
-Defined in: [ui/src/components/gantt/curriculum-view/components/insights/types.ts:98](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/curriculum-view/components/insights/types.ts#L98)
+Defined in: [ui/src/components/gantt/curriculum-view/components/insights/types.ts:98](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/curriculum-view/components/insights/types.ts#L98)
 
 minimumDuration × occurrences.

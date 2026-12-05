@@ -8,7 +8,7 @@
 
 > **CurriculumDescriptionProps** = `object`
 
-Defined in: [ui/src/components/gantt/curriculum-view/components/curriculum-about-card/CurriculumDescription.tsx:10](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/curriculum-view/components/curriculum-about-card/CurriculumDescription.tsx#L10)
+Defined in: [ui/src/components/gantt/curriculum-view/components/curriculum-about-card/CurriculumDescription.tsx:10](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/curriculum-view/components/curriculum-about-card/CurriculumDescription.tsx#L10)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/components/gantt/curriculum-view/components/curriculum-about
 
 > **curriculumId**: [`GanttCurriculumId`](../../../../../../../api-shared/types/gantt/models/curriculum/type-aliases/GanttCurriculumId.md) \| `null`
 
-Defined in: [ui/src/components/gantt/curriculum-view/components/curriculum-about-card/CurriculumDescription.tsx:11](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/curriculum-view/components/curriculum-about-card/CurriculumDescription.tsx#L11)
+Defined in: [ui/src/components/gantt/curriculum-view/components/curriculum-about-card/CurriculumDescription.tsx:11](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/curriculum-view/components/curriculum-about-card/CurriculumDescription.tsx#L11)
 
 ***
 
@@ -24,4 +24,4 @@ Defined in: [ui/src/components/gantt/curriculum-view/components/curriculum-about
 
 > `optional` **description?**: `string`
 
-Defined in: [ui/src/components/gantt/curriculum-view/components/curriculum-about-card/CurriculumDescription.tsx:12](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/curriculum-view/components/curriculum-about-card/CurriculumDescription.tsx#L12)
+Defined in: [ui/src/components/gantt/curriculum-view/components/curriculum-about-card/CurriculumDescription.tsx:12](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/curriculum-view/components/curriculum-about-card/CurriculumDescription.tsx#L12)

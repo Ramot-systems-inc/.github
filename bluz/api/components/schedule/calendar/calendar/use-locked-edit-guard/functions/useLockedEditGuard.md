@@ -8,7 +8,7 @@
 
 > **useLockedEditGuard**(`eventLocks`, `confirm`): `object`
 
-Defined in: [ui/src/components/schedule/calendar/calendar/use-locked-edit-guard.ts:25](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/calendar/use-locked-edit-guard.ts#L25)
+Defined in: [ui/src/components/schedule/calendar/calendar/use-locked-edit-guard.ts:25](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/calendar/calendar/use-locked-edit-guard.ts#L25)
 
 Quick edits (drag, split, right-click menu) skip the event dialog and its
 "being edited by" banner, so they ask loudly before touching an event

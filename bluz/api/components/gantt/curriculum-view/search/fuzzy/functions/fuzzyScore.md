@@ -8,7 +8,7 @@
 
 > **fuzzyScore**(`query`, `target`): `number`
 
-Defined in: [ui/src/components/gantt/curriculum-view/search/fuzzy.ts:26](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/curriculum-view/search/fuzzy.ts#L26)
+Defined in: [ui/src/components/gantt/curriculum-view/search/fuzzy.ts:26](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/curriculum-view/search/fuzzy.ts#L26)
 
 Score how well `query` matches `target`.
 

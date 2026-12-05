@@ -8,6 +8,6 @@
 
 > `const` **READ\_ONLY\_ITERATION\_MESSAGE**: `"מחזור קודם מוצג לקריאה בלבד — לא ניתן לערוך."`
 
-Defined in: [ui/src/components/base/IterationProvider.tsx:43](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/IterationProvider.tsx#L43)
+Defined in: [ui/src/components/base/IterationProvider.tsx:43](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/IterationProvider.tsx#L43)
 
 What every write path says when the viewed iteration cannot be written.

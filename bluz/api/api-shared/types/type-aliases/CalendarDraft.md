@@ -8,7 +8,7 @@
 
 > **CalendarDraft** = `object`
 
-Defined in: [ui/src/api-shared/types.ts:103](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types.ts#L103)
+Defined in: [ui/src/api-shared/types.ts:103](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types.ts#L103)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/api-shared/types.ts:103](https://github.com/Ramot-systems-in
 
 > **createdAt**: `string`
 
-Defined in: [ui/src/api-shared/types.ts:106](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types.ts#L106)
+Defined in: [ui/src/api-shared/types.ts:106](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types.ts#L106)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [ui/src/api-shared/types.ts:106](https://github.com/Ramot-systems-in
 
 > **events**: [`DbEventDocument`](../event/type-aliases/DbEventDocument.md)[]
 
-Defined in: [ui/src/api-shared/types.ts:120](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types.ts#L120)
+Defined in: [ui/src/api-shared/types.ts:120](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types.ts#L120)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [ui/src/api-shared/types.ts:120](https://github.com/Ramot-systems-in
 
 > **id**: `string`
 
-Defined in: [ui/src/api-shared/types.ts:104](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types.ts#L104)
+Defined in: [ui/src/api-shared/types.ts:104](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types.ts#L104)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [ui/src/api-shared/types.ts:104](https://github.com/Ramot-systems-in
 
 > `optional` **iterationId?**: `string`
 
-Defined in: [ui/src/api-shared/types.ts:111](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types.ts#L111)
+Defined in: [ui/src/api-shared/types.ts:111](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types.ts#L111)
 
 ***
 
@@ -48,7 +48,7 @@ Defined in: [ui/src/api-shared/types.ts:111](https://github.com/Ramot-systems-in
 
 > **label**: `string`
 
-Defined in: [ui/src/api-shared/types.ts:105](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types.ts#L105)
+Defined in: [ui/src/api-shared/types.ts:105](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types.ts#L105)
 
 ***
 
@@ -56,7 +56,7 @@ Defined in: [ui/src/api-shared/types.ts:105](https://github.com/Ramot-systems-in
 
 > `optional` **rangeEnd?**: `string`
 
-Defined in: [ui/src/api-shared/types.ts:119](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types.ts#L119)
+Defined in: [ui/src/api-shared/types.ts:119](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types.ts#L119)
 
 ***
 
@@ -64,7 +64,7 @@ Defined in: [ui/src/api-shared/types.ts:119](https://github.com/Ramot-systems-in
 
 > `optional` **rangeStart?**: `string`
 
-Defined in: [ui/src/api-shared/types.ts:118](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types.ts#L118)
+Defined in: [ui/src/api-shared/types.ts:118](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types.ts#L118)
 
 Calendar range the draft covers (ISO instants). Publishing a draft
 replaces the live schedule inside this range only: a live event in it
@@ -77,7 +77,7 @@ before it existed — the events' own span stands in.
 
 > **updatedAt**: `string`
 
-Defined in: [ui/src/api-shared/types.ts:107](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types.ts#L107)
+Defined in: [ui/src/api-shared/types.ts:107](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types.ts#L107)
 
 ***
 
@@ -85,7 +85,7 @@ Defined in: [ui/src/api-shared/types.ts:107](https://github.com/Ramot-systems-in
 
 > **updatedBy**: `string`
 
-Defined in: [ui/src/api-shared/types.ts:108](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types.ts#L108)
+Defined in: [ui/src/api-shared/types.ts:108](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types.ts#L108)
 
 ***
 
@@ -93,4 +93,4 @@ Defined in: [ui/src/api-shared/types.ts:108](https://github.com/Ramot-systems-in
 
 > `optional` **updatedById?**: `string`
 
-Defined in: [ui/src/api-shared/types.ts:109](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types.ts#L109)
+Defined in: [ui/src/api-shared/types.ts:109](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types.ts#L109)

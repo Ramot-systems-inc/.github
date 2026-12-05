@@ -8,7 +8,7 @@
 
 > **HiveLessonRow**(`__namedParameters`): `Element` \| `null`
 
-Defined in: [ui/src/components/schedule/event-dialog/HiveLessonRow.tsx:72](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/event-dialog/HiveLessonRow.tsx#L72)
+Defined in: [ui/src/components/schedule/event-dialog/HiveLessonRow.tsx:72](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/event-dialog/HiveLessonRow.tsx#L72)
 
 The event's Hive lesson problems, stated rather than inferred (#1025).
 Which queue each group gets is set on the lesson in Hive, so there is

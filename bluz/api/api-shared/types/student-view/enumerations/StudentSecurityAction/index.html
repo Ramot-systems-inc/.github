@@ -937,6 +937,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#devtools_opened" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        DEVTOOLS_OPENED
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#engagement_tampering" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -992,6 +1003,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#non_browser_client" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        NON_BROWSER_CLIENT
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#param_tampering" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1007,6 +1029,28 @@
     <span class="md-ellipsis">
       
         STAFF_API_PROBE
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#unauthorized_probe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        UNAUTHORIZED_PROBE
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#unknown_page" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        UNKNOWN_PAGE
       
     </span>
   </a>
@@ -1053,7 +1097,7 @@
 <hr />
 <p><a href="../../../../../">TypeDoc API</a> / <a href="../../">api-shared/types/student-view</a> / StudentSecurityAction</p>
 <h1 id="enumeration-studentsecurityaction">Enumeration: StudentSecurityAction<a class="headerlink" href="#enumeration-studentsecurityaction" title="Permanent link">&para;</a></h1>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/student-view.ts#L148">ui/src/api-shared/types/student-view.ts:148</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/student-view.ts#L155">ui/src/api-shared/types/student-view.ts:155</a></p>
 <p>Suspected malicious attempts recorded against a student's daily time record.
 Each value names <em>what</em> was tried; the specifics ride in <code>detail</code>.</p>
 <h2 id="enumeration-members">Enumeration Members<a class="headerlink" href="#enumeration-members" title="Permanent link">&para;</a></h2>
@@ -1061,30 +1105,37 @@ Each value names <em>what</em> was tried; the specifics ride in <code>detail</co
 <blockquote>
 <p><strong>CLOCK_TAMPERING</strong>: <code>"clock-tampering"</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/student-view.ts#L172">ui/src/api-shared/types/student-view.ts:172</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/student-view.ts#L179">ui/src/api-shared/types/student-view.ts:179</a></p>
 <p>The board's device clock is more than <a href="../../variables/MAX_STUDENT_CLOCK_SKEW_MS/">MAX_STUDENT_CLOCK_SKEW_MS</a>
 off the server's (or the clock header is not a timestamp): a student
 winding the clock to reach another day.</p>
+<hr />
+<h3 id="devtools_opened">DEVTOOLS_OPENED<a class="headerlink" href="#devtools_opened" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>DEVTOOLS_OPENED</strong>: <code>"devtools-opened"</code></p>
+</blockquote>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/student-view.ts#L194">ui/src/api-shared/types/student-view.ts:194</a></p>
+<p>Browser DevTools opened on the student board (best-effort, client-side).</p>
 <hr />
 <h3 id="engagement_tampering">ENGAGEMENT_TAMPERING<a class="headerlink" href="#engagement_tampering" title="Permanent link">&para;</a></h3>
 <blockquote>
 <p><strong>ENGAGEMENT_TAMPERING</strong>: <code>"engagement-tampering"</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/student-view.ts#L156">ui/src/api-shared/types/student-view.ts:156</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/student-view.ts#L163">ui/src/api-shared/types/student-view.ts:163</a></p>
 <p>A malformed engagement report — a body the board cannot produce.</p>
 <hr />
 <h3 id="forged_session_token">FORGED_SESSION_TOKEN<a class="headerlink" href="#forged_session_token" title="Permanent link">&para;</a></h3>
 <blockquote>
 <p><strong>FORGED_SESSION_TOKEN</strong>: <code>"forged-session-token"</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/student-view.ts#L158">ui/src/api-shared/types/student-view.ts:158</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/student-view.ts#L165">ui/src/api-shared/types/student-view.ts:165</a></p>
 <p>A session cookie that fails decryption: forged or altered, not merely expired.</p>
 <hr />
 <h3 id="future_date_probe">FUTURE_DATE_PROBE<a class="headerlink" href="#future_date_probe" title="Permanent link">&para;</a></h3>
 <blockquote>
 <p><strong>FUTURE_DATE_PROBE</strong>: <code>"future-date-probe"</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/student-view.ts#L178">ui/src/api-shared/types/student-view.ts:178</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/student-view.ts#L185">ui/src/api-shared/types/student-view.ts:185</a></p>
 <p>A page or API request whose <code>?date=</code> lies more than
 <a href="../../variables/FUTURE_DATE_PROBE_MS/">FUTURE_DATE_PROBE_MS</a> ahead: reaching for a schedule that is
 not out yet. Seen in <code>proxy.ts</code>, so pages count, not only APIs.</p>
@@ -1093,7 +1144,7 @@ not out yet. Seen in <code>proxy.ts</code>, so pages count, not only APIs.</p>
 <blockquote>
 <p><strong>HEADER_TAMPERING</strong>: <code>"header-tampering"</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/student-view.ts#L166">ui/src/api-shared/types/student-view.ts:166</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/student-view.ts#L173">ui/src/api-shared/types/student-view.ts:173</a></p>
 <p>Headers a browser never sends — Next.js internals, verb/path overrides,
 spoofed client addresses. nginx strips them and names them in
 <a href="../../variables/HEADER_TAMPERING_HEADER/">HEADER_TAMPERING_HEADER</a>.</p>
@@ -1102,28 +1153,51 @@ spoofed client addresses. nginx strips them and names them in
 <blockquote>
 <p><strong>INVALID_ACCESS_TOKEN</strong>: <code>"invalid-access-token"</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/student-view.ts#L160">ui/src/api-shared/types/student-view.ts:160</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/student-view.ts#L167">ui/src/api-shared/types/student-view.ts:167</a></p>
 <p>A bearer token that is not a live Bluz access token.</p>
+<hr />
+<h3 id="non_browser_client">NON_BROWSER_CLIENT<a class="headerlink" href="#non_browser_client" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>NON_BROWSER_CLIENT</strong>: <code>"non-browser-client"</code></p>
+</blockquote>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/student-view.ts#L199">ui/src/api-shared/types/student-view.ts:199</a></p>
+<p>A request whose User-Agent is empty or not a normal browser (<code>curl</code>,
+<code>python-requests</code>, <code>httpx</code>, …). Spoofable, so a signal, not proof.</p>
 <hr />
 <h3 id="param_tampering">PARAM_TAMPERING<a class="headerlink" href="#param_tampering" title="Permanent link">&para;</a></h3>
 <blockquote>
 <p><strong>PARAM_TAMPERING</strong>: <code>"param-tampering"</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/student-view.ts#L154">ui/src/api-shared/types/student-view.ts:154</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/student-view.ts#L161">ui/src/api-shared/types/student-view.ts:161</a></p>
 <p>A Hanich session sent query parameters the board never sends (<code>?date=</code>, <code>?it=</code>, …).</p>
 <hr />
 <h3 id="staff_api_probe">STAFF_API_PROBE<a class="headerlink" href="#staff_api_probe" title="Permanent link">&para;</a></h3>
 <blockquote>
 <p><strong>STAFF_API_PROBE</strong>: <code>"staff-api-probe"</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/student-view.ts#L150">ui/src/api-shared/types/student-view.ts:150</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/student-view.ts#L157">ui/src/api-shared/types/student-view.ts:157</a></p>
 <p>A Hanich session called a staff-only API.</p>
+<hr />
+<h3 id="unauthorized_probe">UNAUTHORIZED_PROBE<a class="headerlink" href="#unauthorized_probe" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>UNAUTHORIZED_PROBE</strong>: <code>"unauthorized-probe"</code></p>
+</blockquote>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/student-view.ts#L192">ui/src/api-shared/types/student-view.ts:192</a></p>
+<p>A protected API called with no session at all, or a tier refused at the proxy.</p>
+<hr />
+<h3 id="unknown_page">UNKNOWN_PAGE<a class="headerlink" href="#unknown_page" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>UNKNOWN_PAGE</strong>: <code>"unknown-page"</code></p>
+</blockquote>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/student-view.ts#L190">ui/src/api-shared/types/student-view.ts:190</a></p>
+<p>A non-API page that does not exist (<code>/teacher-view</code>): guessing at staff
+pages. Logged from <code>not-found.tsx</code>; the student still sees the plain 404.</p>
 <hr />
 <h3 id="unknown_route">UNKNOWN_ROUTE<a class="headerlink" href="#unknown_route" title="Permanent link">&para;</a></h3>
 <blockquote>
 <p><strong>UNKNOWN_ROUTE</strong>: <code>"unknown-route"</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/student-view.ts#L152">ui/src/api-shared/types/student-view.ts:152</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/student-view.ts#L159">ui/src/api-shared/types/student-view.ts:159</a></p>
 <p>A Hanich session requested an API path that does not exist (dir-busting).</p>
 
 

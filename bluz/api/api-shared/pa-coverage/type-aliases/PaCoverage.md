@@ -8,7 +8,7 @@
 
 > **PaCoverage** = `object`
 
-Defined in: [ui/src/api-shared/pa-coverage.ts:19](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/pa-coverage.ts#L19)
+Defined in: [ui/src/api-shared/pa-coverage.ts:19](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/pa-coverage.ts#L19)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/api-shared/pa-coverage.ts:19](https://github.com/Ramot-syste
 
 > **covered**: `number`
 
-Defined in: [ui/src/api-shared/pa-coverage.ts:23](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/pa-coverage.ts#L23)
+Defined in: [ui/src/api-shared/pa-coverage.ts:23](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/pa-coverage.ts#L23)
 
 How many of them can get a talk at once, at best.
 
@@ -26,7 +26,7 @@ How many of them can get a talk at once, at best.
 
 > **students**: `number`
 
-Defined in: [ui/src/api-shared/pa-coverage.ts:21](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/pa-coverage.ts#L21)
+Defined in: [ui/src/api-shared/pa-coverage.ts:21](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/pa-coverage.ts#L21)
 
 Students (mentees) the instructor has.
 
@@ -36,7 +36,7 @@ Students (mentees) the instructor has.
 
 > **uncoveredIds**: `number`[]
 
-Defined in: [ui/src/api-shared/pa-coverage.ts:25](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/pa-coverage.ts#L25)
+Defined in: [ui/src/api-shared/pa-coverage.ts:25](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/pa-coverage.ts#L25)
 
 Students left without a slot in one best assignment.
 
@@ -46,6 +46,6 @@ Students left without a slot in one best assignment.
 
 > **windowMinutes**: `number`
 
-Defined in: [ui/src/api-shared/pa-coverage.ts:27](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/pa-coverage.ts#L27)
+Defined in: [ui/src/api-shared/pa-coverage.ts:27](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/pa-coverage.ts#L27)
 
 Free פ"א time with at least one of the students there, overlaps once.

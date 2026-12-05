@@ -8,17 +8,17 @@
 
 > **SlotContextMenuTarget** = `object`
 
-Defined in: [ui/src/components/schedule/event-context-menu/SlotContextMenu.tsx:17](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/event-context-menu/SlotContextMenu.tsx#L17)
+Defined in: [ui/src/components/schedule/event-context-menu/SlotContextMenu.tsx:17](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/event-context-menu/SlotContextMenu.tsx#L17)
 
 ## Properties
 
-### gap
+### gaps
 
-> **gap**: [`Interval`](../../../../../api-shared/interval-layout/type-aliases/Interval.md) \| `null`
+> **gaps**: [`SlotGap`](../../../calendar/calendar/bucket-fill/type-aliases/SlotGap.md)[]
 
-Defined in: [ui/src/components/schedule/event-context-menu/SlotContextMenu.tsx:21](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/event-context-menu/SlotContextMenu.tsx#L21)
+Defined in: [ui/src/components/schedule/event-context-menu/SlotContextMenu.tsx:21](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/event-context-menu/SlotContextMenu.tsx#L21)
 
-The empty run around the slot; null when the slot is covered.
+The runs to fill with ע"ע; empty when the slot is covered.
 
 ***
 
@@ -26,7 +26,7 @@ The empty run around the slot; null when the slot is covered.
 
 > **position**: `object`
 
-Defined in: [ui/src/components/schedule/event-context-menu/SlotContextMenu.tsx:18](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/event-context-menu/SlotContextMenu.tsx#L18)
+Defined in: [ui/src/components/schedule/event-context-menu/SlotContextMenu.tsx:18](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/event-context-menu/SlotContextMenu.tsx#L18)
 
 #### left
 
@@ -42,4 +42,4 @@ Defined in: [ui/src/components/schedule/event-context-menu/SlotContextMenu.tsx:1
 
 > **slot**: [`PasteSlot`](../../../calendar/calendar/paste/type-aliases/PasteSlot.md)
 
-Defined in: [ui/src/components/schedule/event-context-menu/SlotContextMenu.tsx:19](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/event-context-menu/SlotContextMenu.tsx#L19)
+Defined in: [ui/src/components/schedule/event-context-menu/SlotContextMenu.tsx:19](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/event-context-menu/SlotContextMenu.tsx#L19)

@@ -8,7 +8,7 @@
 
 > **LoginPageContent**(`__namedParameters`): `Element`
 
-Defined in: [ui/src/app/(themed)/(pre-auth)/login/login-page-content.tsx:115](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/app/(themed)/(pre-auth)/login/login-page-content.tsx#L115)
+Defined in: [ui/src/app/(themed)/(pre-auth)/login/login-page-content.tsx:115](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/app/(themed)/(pre-auth)/login/login-page-content.tsx#L115)
 
 ## Parameters
 

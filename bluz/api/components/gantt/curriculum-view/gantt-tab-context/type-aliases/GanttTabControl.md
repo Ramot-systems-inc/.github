@@ -8,7 +8,7 @@
 
 > **GanttTabControl** = `object`
 
-Defined in: [ui/src/components/gantt/curriculum-view/gantt-tab-context.ts:4](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/curriculum-view/gantt-tab-context.ts#L4)
+Defined in: [ui/src/components/gantt/curriculum-view/gantt-tab-context.ts:4](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/curriculum-view/gantt-tab-context.ts#L4)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/components/gantt/curriculum-view/gantt-tab-context.ts:4](htt
 
 > **selectedTabIndex**: `number`
 
-Defined in: [ui/src/components/gantt/curriculum-view/gantt-tab-context.ts:5](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/curriculum-view/gantt-tab-context.ts#L5)
+Defined in: [ui/src/components/gantt/curriculum-view/gantt-tab-context.ts:5](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/curriculum-view/gantt-tab-context.ts#L5)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [ui/src/components/gantt/curriculum-view/gantt-tab-context.ts:5](htt
 
 > **setSelectedTabIndex**: (`index`) => `void`
 
-Defined in: [ui/src/components/gantt/curriculum-view/gantt-tab-context.ts:6](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/curriculum-view/gantt-tab-context.ts#L6)
+Defined in: [ui/src/components/gantt/curriculum-view/gantt-tab-context.ts:6](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/curriculum-view/gantt-tab-context.ts#L6)
 
 #### Parameters
 

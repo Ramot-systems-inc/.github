@@ -6,7 +6,7 @@
 
 # Class: AiProviderError
 
-Defined in: [ui/src/api-server/ai/provider.ts:83](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/ai/provider.ts#L83)
+Defined in: [ui/src/api-server/ai/provider.ts:83](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/ai/provider.ts#L83)
 
 An upstream model backend failed or refused. Distinct from
 `ClientApiError`: the caller's request was well-formed, the dependency was
@@ -27,7 +27,7 @@ not, so this maps to 502 rather than 400.
 
 > **new AiProviderError**(`message`, `status?`): `AiProviderError`
 
-Defined in: [ui/src/api-server/ai/provider.ts:87](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/ai/provider.ts#L87)
+Defined in: [ui/src/api-server/ai/provider.ts:87](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/ai/provider.ts#L87)
 
 #### Parameters
 
@@ -53,4 +53,4 @@ Defined in: [ui/src/api-server/ai/provider.ts:87](https://github.com/Ramot-syste
 
 > `readonly` `optional` **status?**: `number`
 
-Defined in: [ui/src/api-server/ai/provider.ts:85](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/ai/provider.ts#L85)
+Defined in: [ui/src/api-server/ai/provider.ts:85](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/ai/provider.ts#L85)

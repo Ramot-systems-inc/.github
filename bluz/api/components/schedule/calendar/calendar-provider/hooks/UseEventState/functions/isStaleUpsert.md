@@ -8,7 +8,7 @@
 
 > **isStaleUpsert**(`existing`, `incoming`): `boolean`
 
-Defined in: [ui/src/components/schedule/calendar/calendar-provider/hooks/UseEventState.ts:43](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/calendar-provider/hooks/UseEventState.ts#L43)
+Defined in: [ui/src/components/schedule/calendar/calendar-provider/hooks/UseEventState.ts:43](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/calendar/calendar-provider/hooks/UseEventState.ts#L43)
 
 Optimistic-concurrency guard (#156). Returns true when `incoming` must NOT
 replace `existing` because it is not strictly newer. When both carry a

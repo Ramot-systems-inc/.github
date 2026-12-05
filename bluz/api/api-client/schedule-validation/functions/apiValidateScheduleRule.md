@@ -8,7 +8,7 @@
 
 > **apiValidateScheduleRule**(`ruleId`, `request`, `iterationId?`, `signal?`): `Promise`\<[`RuleValidationResponse`](../../../api-shared/schedule-validation/types/type-aliases/RuleValidationResponse.md)\>
 
-Defined in: [ui/src/api-client/schedule-validation.ts:11](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-client/schedule-validation.ts#L11)
+Defined in: [ui/src/api-client/schedule-validation.ts:11](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-client/schedule-validation.ts#L11)
 
 One schedule rule's check over a range, a saved draft or inline events.
 

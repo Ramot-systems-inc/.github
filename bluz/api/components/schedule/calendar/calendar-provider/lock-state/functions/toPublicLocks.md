@@ -8,7 +8,7 @@
 
 > **toPublicLocks**(`state`): `Record`\<[`EventId`](../../../../../../api-shared/types/event/type-aliases/EventId.md), [`EventLockMessage`](../../../../../../api-shared/types/type-aliases/EventLockMessage.md)\>
 
-Defined in: [ui/src/components/schedule/calendar/calendar-provider/lock-state.ts:140](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/calendar-provider/lock-state.ts#L140)
+Defined in: [ui/src/components/schedule/calendar/calendar-provider/lock-state.ts:140](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/calendar/calendar-provider/lock-state.ts#L140)
 
 Project the internal lock state down to the public map consumers read,
 dropping the bookkeeping expiry timestamps.

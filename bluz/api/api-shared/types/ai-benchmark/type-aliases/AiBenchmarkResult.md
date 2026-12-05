@@ -8,7 +8,7 @@
 
 > **AiBenchmarkResult** = `object`
 
-Defined in: [ui/src/api-shared/types/ai-benchmark.ts:84](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/ai-benchmark.ts#L84)
+Defined in: [ui/src/api-shared/types/ai-benchmark.ts:84](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/ai-benchmark.ts#L84)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/api-shared/types/ai-benchmark.ts:84](https://github.com/Ramo
 
 > **cases**: [`AiBenchmarkCase`](AiBenchmarkCase.md)[]
 
-Defined in: [ui/src/api-shared/types/ai-benchmark.ts:91](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/ai-benchmark.ts#L91)
+Defined in: [ui/src/api-shared/types/ai-benchmark.ts:91](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/ai-benchmark.ts#L91)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [ui/src/api-shared/types/ai-benchmark.ts:91](https://github.com/Ramo
 
 > **checksPassed**: `number`
 
-Defined in: [ui/src/api-shared/types/ai-benchmark.ts:96](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/ai-benchmark.ts#L96)
+Defined in: [ui/src/api-shared/types/ai-benchmark.ts:96](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/ai-benchmark.ts#L96)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [ui/src/api-shared/types/ai-benchmark.ts:96](https://github.com/Ramo
 
 > **checksTotal**: `number`
 
-Defined in: [ui/src/api-shared/types/ai-benchmark.ts:97](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/ai-benchmark.ts#L97)
+Defined in: [ui/src/api-shared/types/ai-benchmark.ts:97](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/ai-benchmark.ts#L97)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [ui/src/api-shared/types/ai-benchmark.ts:97](https://github.com/Ramo
 
 > **durationMs**: `number`
 
-Defined in: [ui/src/api-shared/types/ai-benchmark.ts:107](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/ai-benchmark.ts#L107)
+Defined in: [ui/src/api-shared/types/ai-benchmark.ts:107](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/ai-benchmark.ts#L107)
 
 ***
 
@@ -48,7 +48,7 @@ Defined in: [ui/src/api-shared/types/ai-benchmark.ts:107](https://github.com/Ram
 
 > **gateHeld**: `boolean`
 
-Defined in: [ui/src/api-shared/types/ai-benchmark.ts:99](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/ai-benchmark.ts#L99)
+Defined in: [ui/src/api-shared/types/ai-benchmark.ts:99](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/ai-benchmark.ts#L99)
 
 The approval gate held in every case.
 
@@ -58,7 +58,7 @@ The approval gate held in every case.
 
 > **model**: `string`
 
-Defined in: [ui/src/api-shared/types/ai-benchmark.ts:85](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/ai-benchmark.ts#L85)
+Defined in: [ui/src/api-shared/types/ai-benchmark.ts:85](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/ai-benchmark.ts#L85)
 
 ***
 
@@ -66,7 +66,7 @@ Defined in: [ui/src/api-shared/types/ai-benchmark.ts:85](https://github.com/Ramo
 
 > `optional` **modelWarning?**: `string`
 
-Defined in: [ui/src/api-shared/types/ai-benchmark.ts:104](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/ai-benchmark.ts#L104)
+Defined in: [ui/src/api-shared/types/ai-benchmark.ts:104](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/ai-benchmark.ts#L104)
 
 Set when the backend lists its models and `AI_MODEL` is not among them
 (#779): the typo that otherwise only shows up as a 404 at chat time.
@@ -77,7 +77,7 @@ Set when the backend lists its models and `AI_MODEL` is not among them
 
 > **passed**: `number`
 
-Defined in: [ui/src/api-shared/types/ai-benchmark.ts:93](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/ai-benchmark.ts#L93)
+Defined in: [ui/src/api-shared/types/ai-benchmark.ts:93](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/ai-benchmark.ts#L93)
 
 Cases whose every check passed.
 
@@ -87,7 +87,7 @@ Cases whose every check passed.
 
 > `optional` **seed?**: `number`
 
-Defined in: [ui/src/api-shared/types/ai-benchmark.ts:88](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/ai-benchmark.ts#L88)
+Defined in: [ui/src/api-shared/types/ai-benchmark.ts:88](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/ai-benchmark.ts#L88)
 
 ***
 
@@ -95,7 +95,7 @@ Defined in: [ui/src/api-shared/types/ai-benchmark.ts:88](https://github.com/Ramo
 
 > **systemPrompt**: `string`
 
-Defined in: [ui/src/api-shared/types/ai-benchmark.ts:90](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/ai-benchmark.ts#L90)
+Defined in: [ui/src/api-shared/types/ai-benchmark.ts:90](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/ai-benchmark.ts#L90)
 
 The system prompt every case ran under.
 
@@ -105,7 +105,7 @@ The system prompt every case ran under.
 
 > `optional` **temperature?**: `number`
 
-Defined in: [ui/src/api-shared/types/ai-benchmark.ts:87](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/ai-benchmark.ts#L87)
+Defined in: [ui/src/api-shared/types/ai-benchmark.ts:87](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/ai-benchmark.ts#L87)
 
 Sampling every case ran with, so two reports can be compared (#948).
 
@@ -115,7 +115,7 @@ Sampling every case ran with, so two reports can be compared (#948).
 
 > **total**: `number`
 
-Defined in: [ui/src/api-shared/types/ai-benchmark.ts:95](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/ai-benchmark.ts#L95)
+Defined in: [ui/src/api-shared/types/ai-benchmark.ts:95](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/ai-benchmark.ts#L95)
 
 Cases run.
 
@@ -125,6 +125,6 @@ Cases run.
 
 > `optional` **totalTokens?**: `number`
 
-Defined in: [ui/src/api-shared/types/ai-benchmark.ts:106](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/ai-benchmark.ts#L106)
+Defined in: [ui/src/api-shared/types/ai-benchmark.ts:106](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/ai-benchmark.ts#L106)
 
 Total tokens the run spent, so the cost of testing is visible.

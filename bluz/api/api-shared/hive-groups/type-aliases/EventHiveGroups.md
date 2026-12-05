@@ -8,7 +8,7 @@
 
 > **EventHiveGroups**\<`T`\> = `object`
 
-Defined in: [ui/src/api-shared/hive-groups.ts:56](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/hive-groups.ts#L56)
+Defined in: [ui/src/api-shared/hive-groups.ts:56](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/hive-groups.ts#L56)
 
 What an event's courses resolve to in Hive.
 
@@ -24,7 +24,7 @@ What an event's courses resolve to in Hive.
 
 > **groups**: `T`[]
 
-Defined in: [ui/src/api-shared/hive-groups.ts:58](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/hive-groups.ts#L58)
+Defined in: [ui/src/api-shared/hive-groups.ts:58](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/hive-groups.ts#L58)
 
 The groups the event reaches, deduplicated, in course order.
 
@@ -34,6 +34,6 @@ The groups the event reaches, deduplicated, in course order.
 
 > **unmatchedCourseIds**: `string`[]
 
-Defined in: [ui/src/api-shared/hive-groups.ts:60](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/hive-groups.ts#L60)
+Defined in: [ui/src/api-shared/hive-groups.ts:60](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/hive-groups.ts#L60)
 
 The event's own courses whose whole subtree matches no Hive group.

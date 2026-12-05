@@ -8,7 +8,7 @@
 
 > **isBusyDuring**(`event`, `busy`): `boolean`
 
-Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:166](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/CalendarFilterProvider.tsx#L166)
+Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:221](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/CalendarFilterProvider.tsx#L221)
 
 True when one of `busy` (other than `event` itself) overlaps `event`: the
 instructor is busy then, so `event` is no PA slot for them.

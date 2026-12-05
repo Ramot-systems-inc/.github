@@ -8,7 +8,7 @@
 
 > **RegisterIterationPayload** = `object`
 
-Defined in: [ui/src/api-shared/types/iteration.ts:96](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/iteration.ts#L96)
+Defined in: [ui/src/api-shared/types/iteration.ts:96](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/iteration.ts#L96)
 
 Payload to register a new iteration. `dbName` is derived from `id` when omitted.
 
@@ -18,7 +18,7 @@ Payload to register a new iteration. `dbName` is derived from `id` when omitted.
 
 > `optional` **dbName?**: `string`
 
-Defined in: [ui/src/api-shared/types/iteration.ts:99](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/iteration.ts#L99)
+Defined in: [ui/src/api-shared/types/iteration.ts:99](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/iteration.ts#L99)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [ui/src/api-shared/types/iteration.ts:99](https://github.com/Ramot-s
 
 > `optional` **endDate?**: `Date` \| `null` \| `string`
 
-Defined in: [ui/src/api-shared/types/iteration.ts:104](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/iteration.ts#L104)
+Defined in: [ui/src/api-shared/types/iteration.ts:104](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/iteration.ts#L104)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [ui/src/api-shared/types/iteration.ts:104](https://github.com/Ramot-
 
 > `optional` **ganttCurriculumId?**: `string`
 
-Defined in: [ui/src/api-shared/types/iteration.ts:105](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/iteration.ts#L105)
+Defined in: [ui/src/api-shared/types/iteration.ts:105](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/iteration.ts#L105)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [ui/src/api-shared/types/iteration.ts:105](https://github.com/Ramot-
 
 > `optional` **hiveCache?**: [`HiveIterationCache`](HiveIterationCache.md)
 
-Defined in: [ui/src/api-shared/types/iteration.ts:102](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/iteration.ts#L102)
+Defined in: [ui/src/api-shared/types/iteration.ts:102](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/iteration.ts#L102)
 
 Optional pre-computed Hive name cache (the route fills this in).
 
@@ -52,7 +52,7 @@ Optional pre-computed Hive name cache (the route fills this in).
 
 > `optional` **hiveUrl?**: `string`
 
-Defined in: [ui/src/api-shared/types/iteration.ts:100](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/iteration.ts#L100)
+Defined in: [ui/src/api-shared/types/iteration.ts:100](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/iteration.ts#L100)
 
 ***
 
@@ -60,7 +60,7 @@ Defined in: [ui/src/api-shared/types/iteration.ts:100](https://github.com/Ramot-
 
 > **id**: [`IterationId`](IterationId.md)
 
-Defined in: [ui/src/api-shared/types/iteration.ts:97](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/iteration.ts#L97)
+Defined in: [ui/src/api-shared/types/iteration.ts:97](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/iteration.ts#L97)
 
 ***
 
@@ -68,7 +68,7 @@ Defined in: [ui/src/api-shared/types/iteration.ts:97](https://github.com/Ramot-s
 
 > **label**: `string`
 
-Defined in: [ui/src/api-shared/types/iteration.ts:98](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/iteration.ts#L98)
+Defined in: [ui/src/api-shared/types/iteration.ts:98](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/iteration.ts#L98)
 
 ***
 
@@ -76,4 +76,4 @@ Defined in: [ui/src/api-shared/types/iteration.ts:98](https://github.com/Ramot-s
 
 > `optional` **startDate?**: `Date` \| `string`
 
-Defined in: [ui/src/api-shared/types/iteration.ts:103](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/iteration.ts#L103)
+Defined in: [ui/src/api-shared/types/iteration.ts:103](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/iteration.ts#L103)

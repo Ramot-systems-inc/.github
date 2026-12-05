@@ -8,7 +8,7 @@
 
 > **descendantCoursesResolver**(`courses`): (`courseIds`) => `Set`\<`string`\>
 
-Defined in: [ui/src/api-shared/course-tree.ts:126](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/course-tree.ts#L126)
+Defined in: [ui/src/api-shared/course-tree.ts:126](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/course-tree.ts#L126)
 
 Resolver for `courseIds` plus all their descendants. A break for Bis90 also
 reaches Apollo, whose students are part of Bis90 (#974). Unknown ids pass

@@ -8,7 +8,7 @@
 
 > **WeekTemplateEventDocument** = [`DbEventDocument`](../../event/type-aliases/DbEventDocument.md) & `object`
 
-Defined in: [ui/src/api-shared/types/week-template.ts:75](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/week-template.ts#L75)
+Defined in: [ui/src/api-shared/types/week-template.ts:75](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/week-template.ts#L75)
 
 A stored template event: a schedule event placed in the reference week.
 Course ids belong to whichever iteration the template was saved from, so the

@@ -8,7 +8,7 @@
 
 > **buildChatExport**(`messages`, `format`, `meta`): `object`
 
-Defined in: [ui/src/components/ai/chat-export.ts:122](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/ai/chat-export.ts#L122)
+Defined in: [ui/src/components/ai/chat-export.ts:122](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/ai/chat-export.ts#L122)
 
 File name and body for one export.
 

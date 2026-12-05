@@ -8,7 +8,7 @@
 
 > **GanttFilterDefinition**\<`K`\> = `object`
 
-Defined in: [ui/src/components/gantt/state/filters/definitions.ts:25](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/state/filters/definitions.ts#L25)
+Defined in: [ui/src/components/gantt/state/filters/definitions.ts:25](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/state/filters/definitions.ts#L25)
 
 One gantt filter: how to tell it is set, whether a syllabus passes it, and
 how to phrase it. Adding a filter is a new entry here plus a control in the
@@ -26,7 +26,7 @@ popover; the provider ANDs every active definition (#702).
 
 > **describe**: (`value`, `lookups`) => `string`
 
-Defined in: [ui/src/components/gantt/state/filters/definitions.ts:29](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/state/filters/definitions.ts#L29)
+Defined in: [ui/src/components/gantt/state/filters/definitions.ts:29](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/state/filters/definitions.ts#L29)
 
 #### Parameters
 
@@ -48,7 +48,7 @@ Defined in: [ui/src/components/gantt/state/filters/definitions.ts:29](https://gi
 
 > **isActive**: (`value`) => `boolean`
 
-Defined in: [ui/src/components/gantt/state/filters/definitions.ts:27](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/state/filters/definitions.ts#L27)
+Defined in: [ui/src/components/gantt/state/filters/definitions.ts:27](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/state/filters/definitions.ts#L27)
 
 #### Parameters
 
@@ -66,7 +66,7 @@ Defined in: [ui/src/components/gantt/state/filters/definitions.ts:27](https://gi
 
 > **key**: `K`
 
-Defined in: [ui/src/components/gantt/state/filters/definitions.ts:26](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/state/filters/definitions.ts#L26)
+Defined in: [ui/src/components/gantt/state/filters/definitions.ts:26](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/state/filters/definitions.ts#L26)
 
 ***
 
@@ -74,7 +74,7 @@ Defined in: [ui/src/components/gantt/state/filters/definitions.ts:26](https://gi
 
 > **matches**: (`syllabus`, `value`) => `boolean`
 
-Defined in: [ui/src/components/gantt/state/filters/definitions.ts:28](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/state/filters/definitions.ts#L28)
+Defined in: [ui/src/components/gantt/state/filters/definitions.ts:28](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/state/filters/definitions.ts#L28)
 
 #### Parameters
 

@@ -969,6 +969,17 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#useragent" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        userAgent?
+      
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -1010,9 +1021,9 @@
 <p><a href="../../../../">TypeDoc API</a> / <a href="../../">api-server/student-security-log</a> / recordStudentSecurityEvent</p>
 <h1 id="function-recordstudentsecurityevent">Function: recordStudentSecurityEvent()<a class="headerlink" href="#function-recordstudentsecurityevent" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p><strong>recordStudentSecurityEvent</strong>(<code>userId</code>, <code>action</code>, <code>detail</code>, <code>ip?</code>): <code>void</code></p>
+<p><strong>recordStudentSecurityEvent</strong>(<code>userId</code>, <code>action</code>, <code>detail</code>, <code>ip?</code>, <code>userAgent?</code>): <code>void</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/student-security-log.ts#L119">ui/src/api-server/student-security-log.ts:119</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/student-security-log.ts#L145">ui/src/api-server/student-security-log.ts:145</a></p>
 <p>Records a suspected malicious attempt by a student (or an unattributable
 caller) on that day's student time record.</p>
 <p>Fire-and-forget: never throws and never delays the refusal it accompanies —
@@ -1031,6 +1042,9 @@ a logging failure must not change what the attacker sees.</p>
 <p><code>string</code></p>
 <p>The caller's address, for callers outside a request scope (the
           proxy); route code leaves it out and the request's is used.</p>
+<h3 id="useragent">userAgent?<a class="headerlink" href="#useragent" title="Permanent link">&para;</a></h3>
+<p><code>string</code></p>
+<p>The caller's User-Agent, same rule as <code>ip</code>.</p>
 <h2 id="returns">Returns<a class="headerlink" href="#returns" title="Permanent link">&para;</a></h2>
 <p><code>void</code></p>
 

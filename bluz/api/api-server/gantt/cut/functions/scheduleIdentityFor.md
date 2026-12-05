@@ -8,7 +8,7 @@
 
 > **scheduleIdentityFor**(`ganttEvent`, `moduleHiveIds`, `hiveModuleSubjectById`, `naming?`): `object`
 
-Defined in: [ui/src/api-server/gantt/cut.ts:610](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/gantt/cut.ts#L610)
+Defined in: [ui/src/api-server/gantt/cut.ts:610](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/gantt/cut.ts#L610)
 
 The Hive linkage and schedule name a gantt event is cut with. Shared by the
 cut itself and week-template matching (#997), which must see exactly the

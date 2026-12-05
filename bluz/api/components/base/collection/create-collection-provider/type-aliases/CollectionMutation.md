@@ -8,7 +8,7 @@
 
 > **CollectionMutation**\<`T`\> = `object`
 
-Defined in: [ui/src/components/base/collection/create-collection-provider.tsx:84](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/collection/create-collection-provider.tsx#L84)
+Defined in: [ui/src/components/base/collection/create-collection-provider.tsx:84](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/collection/create-collection-provider.tsx#L84)
 
 ## Type Parameters
 
@@ -22,7 +22,7 @@ Defined in: [ui/src/components/base/collection/create-collection-provider.tsx:84
 
 > **failureMessage**: `string`
 
-Defined in: [ui/src/components/base/collection/create-collection-provider.tsx:88](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/collection/create-collection-provider.tsx#L88)
+Defined in: [ui/src/components/base/collection/create-collection-provider.tsx:88](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/collection/create-collection-provider.tsx#L88)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [ui/src/components/base/collection/create-collection-provider.tsx:88
 
 > **optimistic**: (`ops`) => `void`
 
-Defined in: [ui/src/components/base/collection/create-collection-provider.tsx:85](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/collection/create-collection-provider.tsx#L85)
+Defined in: [ui/src/components/base/collection/create-collection-provider.tsx:85](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/collection/create-collection-provider.tsx#L85)
 
 #### Parameters
 
@@ -48,7 +48,7 @@ Defined in: [ui/src/components/base/collection/create-collection-provider.tsx:85
 
 > **request**: () => `Promise`\<`void`\>
 
-Defined in: [ui/src/components/base/collection/create-collection-provider.tsx:86](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/collection/create-collection-provider.tsx#L86)
+Defined in: [ui/src/components/base/collection/create-collection-provider.tsx:86](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/collection/create-collection-provider.tsx#L86)
 
 #### Returns
 
@@ -60,4 +60,4 @@ Defined in: [ui/src/components/base/collection/create-collection-provider.tsx:86
 
 > **successMessage**: `string`
 
-Defined in: [ui/src/components/base/collection/create-collection-provider.tsx:87](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/collection/create-collection-provider.tsx#L87)
+Defined in: [ui/src/components/base/collection/create-collection-provider.tsx:87](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/collection/create-collection-provider.tsx#L87)

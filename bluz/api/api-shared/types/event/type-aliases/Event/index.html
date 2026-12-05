@@ -1276,32 +1276,32 @@
 <blockquote>
 <p><strong>Event</strong> = <code>object</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/event.ts#L43">ui/src/api-shared/types/event.ts:43</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/event.ts#L43">ui/src/api-shared/types/event.ts:43</a></p>
 <p>Represents a standard calendar event in the Bluz schedule.</p>
 <h2 id="properties">Properties<a class="headerlink" href="#properties" title="Permanent link">&para;</a></h2>
 <h3 id="color">color?<a class="headerlink" href="#color" title="Permanent link">&para;</a></h3>
 <blockquote>
 <p><code>optional</code> <strong>color?</strong>: <code>string</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/event.ts#L97">ui/src/api-shared/types/event.ts:97</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/event.ts#L97">ui/src/api-shared/types/event.ts:97</a></p>
 <hr />
 <h3 id="courses">courses<a class="headerlink" href="#courses" title="Permanent link">&para;</a></h3>
 <blockquote>
 <p><strong>courses</strong>: <a href="../../../course/type-aliases/CourseId/"><code>CourseId</code></a>[]</p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/event.ts#L58">ui/src/api-shared/types/event.ts:58</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/event.ts#L58">ui/src/api-shared/types/event.ts:58</a></p>
 <hr />
 <h3 id="endtime">endTime<a class="headerlink" href="#endtime" title="Permanent link">&para;</a></h3>
 <blockquote>
 <p><strong>endTime</strong>: <code>Dayjs</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/event.ts#L56">ui/src/api-shared/types/event.ts:56</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/event.ts#L56">ui/src/api-shared/types/event.ts:56</a></p>
 <hr />
 <h3 id="fake">fake?<a class="headerlink" href="#fake" title="Permanent link">&para;</a></h3>
 <blockquote>
 <p><code>optional</code> <strong>fake?</strong>: <code>boolean</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/event.ts#L104">ui/src/api-shared/types/event.ts:104</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/event.ts#L104">ui/src/api-shared/types/event.ts:104</a></p>
 <p>"פיקטיבי" marker (issue #102): shown to students as a normal event but
 acts as a placeholder for Checkers/Segel. Fake events are not wired to
 a Hive subject/module/lesson — they carry only a manual color override
@@ -1311,7 +1311,7 @@ and a comment.</p>
 <blockquote>
 <p><code>optional</code> <strong>ganttCurriculumId?</strong>: <code>string</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/event.ts#L123">ui/src/api-shared/types/event.ts:123</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/event.ts#L123">ui/src/api-shared/types/event.ts:123</a></p>
 <p>Curriculum the event was cut from (עקרון "גזירה ללו"ז"). Lets the
 schedule event dialog's "go to gantt" link resolve <code>?gc=</code> — without it
 the gantt page has no curriculum to load and the link is a no-op.
@@ -1321,7 +1321,7 @@ Absent for normal events and for events cut before this field existed.</p>
 <blockquote>
 <p><code>optional</code> <strong>ganttEventId?</strong>: <code>string</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/event.ts#L111">ui/src/api-shared/types/event.ts:111</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/event.ts#L111">ui/src/api-shared/types/event.ts:111</a></p>
 <p>Gantt event this schedule event was cut from (גזירה ללו"ז); absent for
 normal events. Set by the curriculum cut endpoint (#118), or by hand in
 the event dialog. A write sending "" for it (or its two siblings below)
@@ -1331,7 +1331,7 @@ clears it — see <code>GANTT_LINK_FIELDS</code> in <code>api-server/db-event.ts
 <blockquote>
 <p><code>optional</code> <strong>ganttOccurrenceDate?</strong>: <code>string</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/event.ts#L116">ui/src/api-shared/types/event.ts:116</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/event.ts#L116">ui/src/api-shared/types/event.ts:116</a></p>
 <p>ISO date (yyyy-MM-dd) of the planned occurrence — disambiguates
 recurrence occurrences of the same gantt event. Absent for normal events.</p>
 <hr />
@@ -1339,13 +1339,13 @@ recurrence occurrences of the same gantt event. Absent for normal events.</p>
 <blockquote>
 <p><strong>hidden</strong>: <code>boolean</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/event.ts#L65">ui/src/api-shared/types/event.ts:65</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/event.ts#L65">ui/src/api-shared/types/event.ts:65</a></p>
 <hr />
 <h3 id="hivelesson">hiveLesson?<a class="headerlink" href="#hivelesson" title="Permanent link">&para;</a></h3>
 <blockquote>
 <p><code>optional</code> <strong>hiveLesson?</strong>: <a href="../../../hive/type-aliases/HiveLessonId/"><code>HiveLessonId</code></a> | <code>null</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/event.ts#L54">ui/src/api-shared/types/event.ts:54</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/event.ts#L54">ui/src/api-shared/types/event.ts:54</a></p>
 <p>The Hive lesson a Segel picked. Hive's own rules on it decide which
 queue each group gets; Bluz only assigns it to the event's groups when
 the event goes live (#1025).</p>
@@ -1354,50 +1354,50 @@ the event goes live (#1025).</p>
 <blockquote>
 <p><strong>hiveModule</strong>: <code>null</code> | <code>number</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/event.ts#L48">ui/src/api-shared/types/event.ts:48</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/event.ts#L48">ui/src/api-shared/types/event.ts:48</a></p>
 <p>Module ID; null once cleared (JSON drops undefined, so a clear must be null).</p>
 <hr />
 <h3 id="id">id<a class="headerlink" href="#id" title="Permanent link">&para;</a></h3>
 <blockquote>
 <p><strong>id</strong>: <a href="../EventId/"><code>EventId</code></a></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/event.ts#L44">ui/src/api-shared/types/event.ts:44</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/event.ts#L44">ui/src/api-shared/types/event.ts:44</a></p>
 <hr />
 <h3 id="instructors">instructors<a class="headerlink" href="#instructors" title="Permanent link">&para;</a></h3>
 <blockquote>
 <p><strong>instructors</strong>: <code>number</code>[]</p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/event.ts#L60">ui/src/api-shared/types/event.ts:60</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/event.ts#L60">ui/src/api-shared/types/event.ts:60</a></p>
 <hr />
 <h3 id="lecturers">lecturers?<a class="headerlink" href="#lecturers" title="Permanent link">&para;</a></h3>
 <blockquote>
 <p><code>optional</code> <strong>lecturers?</strong>: <a href="../PersonId/"><code>PersonId</code></a>[]</p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/event.ts#L61">ui/src/api-shared/types/event.ts:61</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/event.ts#L61">ui/src/api-shared/types/event.ts:61</a></p>
 <hr />
 <h3 id="locked">locked<a class="headerlink" href="#locked" title="Permanent link">&para;</a></h3>
 <blockquote>
 <p><strong>locked</strong>: <code>boolean</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/event.ts#L64">ui/src/api-shared/types/event.ts:64</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/event.ts#L64">ui/src/api-shared/types/event.ts:64</a></p>
 <hr />
 <h3 id="name">name<a class="headerlink" href="#name" title="Permanent link">&para;</a></h3>
 <blockquote>
 <p><strong>name</strong>: <code>string</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/event.ts#L45">ui/src/api-shared/types/event.ts:45</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/event.ts#L45">ui/src/api-shared/types/event.ts:45</a></p>
 <hr />
 <h3 id="notes">notes<a class="headerlink" href="#notes" title="Permanent link">&para;</a></h3>
 <blockquote>
 <p><strong>notes</strong>: <code>string</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/event.ts#L63">ui/src/api-shared/types/event.ts:63</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/event.ts#L63">ui/src/api-shared/types/event.ts:63</a></p>
 <hr />
 <h3 id="parked">parked?<a class="headerlink" href="#parked" title="Permanent link">&para;</a></h3>
 <blockquote>
 <p><code>optional</code> <strong>parked?</strong>: <code>boolean</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/event.ts#L79">ui/src/api-shared/types/event.ts:79</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/event.ts#L79">ui/src/api-shared/types/event.ts:79</a></p>
 <p>Taken off the grid into the unassigned-events box (#981): kept with its
 times and duration, but not drawn, not shown to students and never sent
 live to Hive until it is dropped back onto the schedule.</p>
@@ -1406,19 +1406,19 @@ live to Hive until it is dropped back onto the schedule.</p>
 <blockquote>
 <p><strong>personalTalk</strong>: <code>boolean</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/event.ts#L67">ui/src/api-shared/types/event.ts:67</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/event.ts#L67">ui/src/api-shared/types/event.ts:67</a></p>
 <hr />
 <h3 id="required">required<a class="headerlink" href="#required" title="Permanent link">&para;</a></h3>
 <blockquote>
 <p><strong>required</strong>: <code>boolean</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/event.ts#L66">ui/src/api-shared/types/event.ts:66</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/event.ts#L66">ui/src/api-shared/types/event.ts:66</a></p>
 <hr />
 <h3 id="restoredafterdelete">restoredAfterDelete?<a class="headerlink" href="#restoredafterdelete" title="Permanent link">&para;</a></h3>
 <blockquote>
 <p><code>optional</code> <strong>restoredAfterDelete?</strong>: <code>boolean</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/event.ts#L85">ui/src/api-shared/types/event.ts:85</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/event.ts#L85">ui/src/api-shared/types/event.ts:85</a></p>
 <p>Set by a gantt reload when it re-creates an occurrence the user had
 deleted from the schedule: the event comes back parked, and the box
 marks it so the user knows why it reappeared.</p>
@@ -1427,13 +1427,13 @@ marks it so the user knows why it reappeared.</p>
 <blockquote>
 <p><strong>rooms</strong>: <a href="../../../room/type-aliases/ResolvableRoom/"><code>ResolvableRoom</code></a>[]</p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/event.ts#L59">ui/src/api-shared/types/event.ts:59</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/event.ts#L59">ui/src/api-shared/types/event.ts:59</a></p>
 <hr />
 <h3 id="splitacrossbreaks">splitAcrossBreaks<a class="headerlink" href="#splitacrossbreaks" title="Permanent link">&para;</a></h3>
 <blockquote>
 <p><strong>splitAcrossBreaks</strong>: <code>boolean</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/event.ts#L96">ui/src/api-shared/types/event.ts:96</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/event.ts#L96">ui/src/api-shared/types/event.ts:96</a></p>
 <p>When true, a break (הפסקה) the event runs into interrupts it instead of
 overlapping it: the event pauses at the break's start and resumes when
 it ends, as many times as needed.</p>
@@ -1446,13 +1446,13 @@ calendar simply re-lays it out. See <code>api-shared/break-windows.ts</code>.</p
 <blockquote>
 <p><strong>startTime</strong>: <code>Dayjs</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/event.ts#L55">ui/src/api-shared/types/event.ts:55</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/event.ts#L55">ui/src/api-shared/types/event.ts:55</a></p>
 <hr />
 <h3 id="studentname">studentName?<a class="headerlink" href="#studentname" title="Permanent link">&para;</a></h3>
 <blockquote>
 <p><code>optional</code> <strong>studentName?</strong>: <code>string</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/event.ts#L73">ui/src/api-shared/types/event.ts:73</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/event.ts#L73">ui/src/api-shared/types/event.ts:73</a></p>
 <p>Name shown to students in /student-view instead of the auto-set one
 (#966). Blank or absent means "use the auto-set name". Schedule-side
 data: a gantt reload never touches it.</p>
@@ -1461,25 +1461,25 @@ data: a gantt reload never touches it.</p>
 <blockquote>
 <p><strong>subject</strong>: <code>number</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/event.ts#L46">ui/src/api-shared/types/event.ts:46</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/event.ts#L46">ui/src/api-shared/types/event.ts:46</a></p>
 <hr />
 <h3 id="tags">tags<a class="headerlink" href="#tags" title="Permanent link">&para;</a></h3>
 <blockquote>
 <p><strong>tags</strong>: <code>number</code>[]</p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/event.ts#L62">ui/src/api-shared/types/event.ts:62</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/event.ts#L62">ui/src/api-shared/types/event.ts:62</a></p>
 <hr />
 <h3 id="type">type<a class="headerlink" href="#type" title="Permanent link">&para;</a></h3>
 <blockquote>
 <p><strong>type</strong>: <a href="../../enumerations/EventType/"><code>EventType</code></a></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/event.ts#L57">ui/src/api-shared/types/event.ts:57</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/event.ts#L57">ui/src/api-shared/types/event.ts:57</a></p>
 <hr />
 <h3 id="updatedat">updatedAt?<a class="headerlink" href="#updatedat" title="Permanent link">&para;</a></h3>
 <blockquote>
 <p><code>optional</code> <strong>updatedAt?</strong>: <code>number</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/event.ts#L137">ui/src/api-shared/types/event.ts:137</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/event.ts#L137">ui/src/api-shared/types/event.ts:137</a></p>
 <p>Client-stamped revision (epoch ms) set at save time (#156). Used as an
 optimistic-concurrency guard: an incoming upsert (server resolve echo or
 WS broadcast) is applied only when strictly newer than the copy already
@@ -1490,7 +1490,7 @@ local edit. Absent on legacy events (treated as always-overwritable).</p>
 <blockquote>
 <p><code>optional</code> <strong>weekTemplateId?</strong>: <code>string</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/event.ts#L129">ui/src/api-shared/types/event.ts:129</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/event.ts#L129">ui/src/api-shared/types/event.ts:129</a></p>
 <p>Week template the event's week was cut with (#997). A reload, or saving
 that template with "apply to cut weeks", re-plans the week with it.
 Absent for normal events and for weeks cut before templates existed.</p>

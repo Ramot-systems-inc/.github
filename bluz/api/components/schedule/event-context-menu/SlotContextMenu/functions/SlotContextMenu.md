@@ -8,7 +8,7 @@
 
 > **SlotContextMenu**(`__namedParameters`): `Element` \| `null`
 
-Defined in: [ui/src/components/schedule/event-context-menu/SlotContextMenu.tsx:42](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/event-context-menu/SlotContextMenu.tsx#L42)
+Defined in: [ui/src/components/schedule/event-context-menu/SlotContextMenu.tsx:42](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/event-context-menu/SlotContextMenu.tsx#L42)
 
 Right-click menu for empty grid (#859): pastes the clipboard event at the
 slot under the pointer, like a desktop paste at the cursor, drops a break
@@ -38,7 +38,7 @@ False while the "כללי" Hive subject is unknown.
 
 #### onFillGap
 
-(`slot`, `gap`) => `void`
+(`slot`, `gaps`) => `void`
 
 #### onPaste
 

@@ -8,7 +8,7 @@
 
 > **ModulesTableProps** = `object`
 
-Defined in: [ui/src/components/gantt/syllabus-card/ModulesTable.tsx:41](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/syllabus-card/ModulesTable.tsx#L41)
+Defined in: [ui/src/components/gantt/syllabus-card/ModulesTable.tsx:41](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/syllabus-card/ModulesTable.tsx#L41)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/components/gantt/syllabus-card/ModulesTable.tsx:41](https://
 
 > **curriculumId**: [`GanttCurriculumId`](../../../../../api-shared/types/gantt/models/curriculum/type-aliases/GanttCurriculumId.md)
 
-Defined in: [ui/src/components/gantt/syllabus-card/ModulesTable.tsx:43](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/syllabus-card/ModulesTable.tsx#L43)
+Defined in: [ui/src/components/gantt/syllabus-card/ModulesTable.tsx:43](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/syllabus-card/ModulesTable.tsx#L43)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [ui/src/components/gantt/syllabus-card/ModulesTable.tsx:43](https://
 
 > `optional` **maxHeight?**: `number` \| `string`
 
-Defined in: [ui/src/components/gantt/syllabus-card/ModulesTable.tsx:46](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/syllabus-card/ModulesTable.tsx#L46)
+Defined in: [ui/src/components/gantt/syllabus-card/ModulesTable.tsx:46](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/syllabus-card/ModulesTable.tsx#L46)
 
 Overridden by the syllabus dialog, which has far more room than the card.
 
@@ -34,7 +34,7 @@ Overridden by the syllabus dialog, which has far more room than the card.
 
 > **syllabusId**: [`GanttSyllabusId`](../../../../../api-shared/types/gantt/models/syllabus/type-aliases/GanttSyllabusId.md)
 
-Defined in: [ui/src/components/gantt/syllabus-card/ModulesTable.tsx:42](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/syllabus-card/ModulesTable.tsx#L42)
+Defined in: [ui/src/components/gantt/syllabus-card/ModulesTable.tsx:42](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/syllabus-card/ModulesTable.tsx#L42)
 
 ***
 
@@ -42,4 +42,4 @@ Defined in: [ui/src/components/gantt/syllabus-card/ModulesTable.tsx:42](https://
 
 > **syllabusModules**: [`GanttSyllabus`](../../../../../api-shared/types/gantt/models/syllabus/type-aliases/GanttSyllabus.md)\[`"modules"`\]
 
-Defined in: [ui/src/components/gantt/syllabus-card/ModulesTable.tsx:44](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/syllabus-card/ModulesTable.tsx#L44)
+Defined in: [ui/src/components/gantt/syllabus-card/ModulesTable.tsx:44](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/syllabus-card/ModulesTable.tsx#L44)

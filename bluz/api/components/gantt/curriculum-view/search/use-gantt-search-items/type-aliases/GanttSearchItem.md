@@ -8,7 +8,7 @@
 
 > **GanttSearchItem** = `object`
 
-Defined in: [ui/src/components/gantt/curriculum-view/search/use-gantt-search-items.ts:14](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/curriculum-view/search/use-gantt-search-items.ts#L14)
+Defined in: [ui/src/components/gantt/curriculum-view/search/use-gantt-search-items.ts:14](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/curriculum-view/search/use-gantt-search-items.ts#L14)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/components/gantt/curriculum-view/search/use-gantt-search-ite
 
 > `optional` **eventId?**: [`GanttEventId`](../../../../../../api-shared/types/gantt/models/shared/type-aliases/GanttEventId.md)
 
-Defined in: [ui/src/components/gantt/curriculum-view/search/use-gantt-search-items.ts:24](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/curriculum-view/search/use-gantt-search-items.ts#L24)
+Defined in: [ui/src/components/gantt/curriculum-view/search/use-gantt-search-items.ts:24](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/curriculum-view/search/use-gantt-search-items.ts#L24)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [ui/src/components/gantt/curriculum-view/search/use-gantt-search-ite
 
 > **id**: `string`
 
-Defined in: [ui/src/components/gantt/curriculum-view/search/use-gantt-search-items.ts:16](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/curriculum-view/search/use-gantt-search-items.ts#L16)
+Defined in: [ui/src/components/gantt/curriculum-view/search/use-gantt-search-items.ts:16](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/curriculum-view/search/use-gantt-search-items.ts#L16)
 
 Unique key for the item (the underlying entity id).
 
@@ -34,7 +34,7 @@ Unique key for the item (the underlying entity id).
 
 > `optional` **moduleId?**: [`GanttModuleId`](../../../../../../api-shared/types/gantt/models/shared/type-aliases/GanttModuleId.md)
 
-Defined in: [ui/src/components/gantt/curriculum-view/search/use-gantt-search-items.ts:23](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/curriculum-view/search/use-gantt-search-items.ts#L23)
+Defined in: [ui/src/components/gantt/curriculum-view/search/use-gantt-search-items.ts:23](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/curriculum-view/search/use-gantt-search-items.ts#L23)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [ui/src/components/gantt/curriculum-view/search/use-gantt-search-ite
 
 > `optional` **orchestratorName?**: `string`
 
-Defined in: [ui/src/components/gantt/curriculum-view/search/use-gantt-search-items.ts:26](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/curriculum-view/search/use-gantt-search-items.ts#L26)
+Defined in: [ui/src/components/gantt/curriculum-view/search/use-gantt-search-items.ts:26](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/curriculum-view/search/use-gantt-search-items.ts#L26)
 
 Responsible instructor's display name, for events — also matched against.
 
@@ -52,7 +52,7 @@ Responsible instructor's display name, for events — also matched against.
 
 > **path**: `string`
 
-Defined in: [ui/src/components/gantt/curriculum-view/search/use-gantt-search-items.ts:21](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/curriculum-view/search/use-gantt-search-items.ts#L21)
+Defined in: [ui/src/components/gantt/curriculum-view/search/use-gantt-search-items.ts:21](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/curriculum-view/search/use-gantt-search-items.ts#L21)
 
 Full hierarchical path, e.g. `סילבוס / מערך / מופע`.
 
@@ -62,7 +62,7 @@ Full hierarchical path, e.g. `סילבוס / מערך / מופע`.
 
 > **syllabusId**: [`GanttSyllabusId`](../../../../../../api-shared/types/gantt/models/syllabus/type-aliases/GanttSyllabusId.md)
 
-Defined in: [ui/src/components/gantt/curriculum-view/search/use-gantt-search-items.ts:22](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/curriculum-view/search/use-gantt-search-items.ts#L22)
+Defined in: [ui/src/components/gantt/curriculum-view/search/use-gantt-search-items.ts:22](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/curriculum-view/search/use-gantt-search-items.ts#L22)
 
 ***
 
@@ -70,7 +70,7 @@ Defined in: [ui/src/components/gantt/curriculum-view/search/use-gantt-search-ite
 
 > **title**: `string`
 
-Defined in: [ui/src/components/gantt/curriculum-view/search/use-gantt-search-items.ts:19](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/curriculum-view/search/use-gantt-search-items.ts#L19)
+Defined in: [ui/src/components/gantt/curriculum-view/search/use-gantt-search-items.ts:19](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/curriculum-view/search/use-gantt-search-items.ts#L19)
 
 The item's own name — what the fuzzy search matches against.
 
@@ -80,4 +80,4 @@ The item's own name — what the fuzzy search matches against.
 
 > **type**: [`GanttSearchItemType`](GanttSearchItemType.md)
 
-Defined in: [ui/src/components/gantt/curriculum-view/search/use-gantt-search-items.ts:17](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/curriculum-view/search/use-gantt-search-items.ts#L17)
+Defined in: [ui/src/components/gantt/curriculum-view/search/use-gantt-search-items.ts:17](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/curriculum-view/search/use-gantt-search-items.ts#L17)

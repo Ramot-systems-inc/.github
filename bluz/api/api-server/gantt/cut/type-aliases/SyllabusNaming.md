@@ -8,7 +8,7 @@
 
 > **SyllabusNaming** = `object`
 
-Defined in: [ui/src/api-server/gantt/cut.ts:340](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/gantt/cut.ts#L340)
+Defined in: [ui/src/api-server/gantt/cut.ts:340](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/gantt/cut.ts#L340)
 
 What a cut event's syllabus prefix is chosen from (#965).
 
@@ -18,7 +18,7 @@ What a cut event's syllabus prefix is chosen from (#965).
 
 > `optional` **color?**: `null` \| `string`
 
-Defined in: [ui/src/api-server/gantt/cut.ts:345](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/gantt/cut.ts#L345)
+Defined in: [ui/src/api-server/gantt/cut.ts:345](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/gantt/cut.ts#L345)
 
 The syllabus's default color id, stamped on its cut events (#960).
 
@@ -28,7 +28,7 @@ The syllabus's default color id, stamped on its cut events (#960).
 
 > **hiveSubjectId**: `null` \| `number`
 
-Defined in: [ui/src/api-server/gantt/cut.ts:343](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/gantt/cut.ts#L343)
+Defined in: [ui/src/api-server/gantt/cut.ts:343](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/gantt/cut.ts#L343)
 
 ***
 
@@ -36,7 +36,7 @@ Defined in: [ui/src/api-server/gantt/cut.ts:343](https://github.com/Ramot-system
 
 > **shortName**: `null` \| `string`
 
-Defined in: [ui/src/api-server/gantt/cut.ts:342](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/gantt/cut.ts#L342)
+Defined in: [ui/src/api-server/gantt/cut.ts:342](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/gantt/cut.ts#L342)
 
 ***
 
@@ -44,4 +44,4 @@ Defined in: [ui/src/api-server/gantt/cut.ts:342](https://github.com/Ramot-system
 
 > **title**: `string`
 
-Defined in: [ui/src/api-server/gantt/cut.ts:341](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/gantt/cut.ts#L341)
+Defined in: [ui/src/api-server/gantt/cut.ts:341](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/gantt/cut.ts#L341)

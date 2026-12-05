@@ -8,7 +8,7 @@
 
 > **FormatHoursOptions** = `object`
 
-Defined in: [ui/src/components/gantt/curriculum-view/gantt-time-utils.ts:105](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/curriculum-view/gantt-time-utils.ts#L105)
+Defined in: [ui/src/components/gantt/curriculum-view/gantt-time-utils.ts:105](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/curriculum-view/gantt-time-utils.ts#L105)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/components/gantt/curriculum-view/gantt-time-utils.ts:105](ht
 
 > `optional` **maximumFractionDigits?**: `number`
 
-Defined in: [ui/src/components/gantt/curriculum-view/gantt-time-utils.ts:107](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/curriculum-view/gantt-time-utils.ts#L107)
+Defined in: [ui/src/components/gantt/curriculum-view/gantt-time-utils.ts:107](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/curriculum-view/gantt-time-utils.ts#L107)
 
 Decimal places in decimal mode (clock mode is always `h:mm`).
 
@@ -26,7 +26,7 @@ Decimal places in decimal mode (clock mode is always `h:mm`).
 
 > `optional` **unit?**: `boolean`
 
-Defined in: [ui/src/components/gantt/curriculum-view/gantt-time-utils.ts:112](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/curriculum-view/gantt-time-utils.ts#L112)
+Defined in: [ui/src/components/gantt/curriculum-view/gantt-time-utils.ts:112](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/curriculum-view/gantt-time-utils.ts#L112)
 
 Append the unit (`ש׳`, or `דק׳` in minutes mode), so a duration never
 reads as a clock time (#813).

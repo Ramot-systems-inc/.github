@@ -8,7 +8,7 @@
 
 > **AiChatRequest** = `object`
 
-Defined in: [ui/src/api-server/ai/provider.ts:23](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/ai/provider.ts#L23)
+Defined in: [ui/src/api-server/ai/provider.ts:23](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/ai/provider.ts#L23)
 
 Normalised request handed to a provider.
 
@@ -18,7 +18,7 @@ Normalised request handed to a provider.
 
 > `optional` **maxTokens?**: `number`
 
-Defined in: [ui/src/api-server/ai/provider.ts:30](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/ai/provider.ts#L30)
+Defined in: [ui/src/api-server/ai/provider.ts:30](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/ai/provider.ts#L30)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [ui/src/api-server/ai/provider.ts:30](https://github.com/Ramot-syste
 
 > **messages**: [`AiMessage`](../../../../api-shared/types/ai/type-aliases/AiMessage.md)[]
 
-Defined in: [ui/src/api-server/ai/provider.ts:24](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/ai/provider.ts#L24)
+Defined in: [ui/src/api-server/ai/provider.ts:24](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/ai/provider.ts#L24)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [ui/src/api-server/ai/provider.ts:24](https://github.com/Ramot-syste
 
 > `optional` **model?**: `string`
 
-Defined in: [ui/src/api-server/ai/provider.ts:26](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/ai/provider.ts#L26)
+Defined in: [ui/src/api-server/ai/provider.ts:26](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/ai/provider.ts#L26)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [ui/src/api-server/ai/provider.ts:26](https://github.com/Ramot-syste
 
 > `optional` **seed?**: `number`
 
-Defined in: [ui/src/api-server/ai/provider.ts:29](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/ai/provider.ts#L29)
+Defined in: [ui/src/api-server/ai/provider.ts:29](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/ai/provider.ts#L29)
 
 Best-effort determinism; providers that don't support it ignore it.
 
@@ -52,7 +52,7 @@ Best-effort determinism; providers that don't support it ignore it.
 
 > `optional` **signal?**: `AbortSignal`
 
-Defined in: [ui/src/api-server/ai/provider.ts:32](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/ai/provider.ts#L32)
+Defined in: [ui/src/api-server/ai/provider.ts:32](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/ai/provider.ts#L32)
 
 Aborts the upstream call when the browser disconnects.
 
@@ -62,7 +62,7 @@ Aborts the upstream call when the browser disconnects.
 
 > `optional` **temperature?**: `number`
 
-Defined in: [ui/src/api-server/ai/provider.ts:27](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/ai/provider.ts#L27)
+Defined in: [ui/src/api-server/ai/provider.ts:27](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/ai/provider.ts#L27)
 
 ***
 
@@ -70,4 +70,4 @@ Defined in: [ui/src/api-server/ai/provider.ts:27](https://github.com/Ramot-syste
 
 > `optional` **tools?**: [`AiToolSpec`](AiToolSpec.md)[]
 
-Defined in: [ui/src/api-server/ai/provider.ts:25](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/ai/provider.ts#L25)
+Defined in: [ui/src/api-server/ai/provider.ts:25](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/ai/provider.ts#L25)

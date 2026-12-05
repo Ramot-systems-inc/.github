@@ -8,7 +8,7 @@
 
 > **normalizeShuffleNames**(`names`): `string`[]
 
-Defined in: [ui/src/api-shared/gantt/shuffle-names.ts:23](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/gantt/shuffle-names.ts#L23)
+Defined in: [ui/src/api-shared/gantt/shuffle-names.ts:23](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/gantt/shuffle-names.ts#L23)
 
 Normalizes a whole shuffle list, dropping blanks and repeats while keeping
 the first-seen order the user arranged them in.

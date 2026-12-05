@@ -13,3 +13,4 @@
 ## Functions
 
 - [CutWeekSelect](functions/CutWeekSelect.md)
+- [reloadWeekScope](functions/reloadWeekScope.md)

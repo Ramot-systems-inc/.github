@@ -8,7 +8,7 @@
 
 > **EventFlagDef** = `object`
 
-Defined in: [ui/src/components/schedule/event-flags.ts:21](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/event-flags.ts#L21)
+Defined in: [ui/src/components/schedule/event-flags.ts:21](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/event-flags.ts#L21)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/components/schedule/event-flags.ts:21](https://github.com/Ra
 
 > **hue**: `string`
 
-Defined in: [ui/src/components/schedule/event-flags.ts:25](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/event-flags.ts#L25)
+Defined in: [ui/src/components/schedule/event-flags.ts:25](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/event-flags.ts#L25)
 
 Accent color of the flag's icon in the event context menu.
 
@@ -26,7 +26,7 @@ Accent color of the flag's icon in the event context menu.
 
 > **Icon**: `ComponentType`\<`SvgIconProps`\>
 
-Defined in: [ui/src/components/schedule/event-flags.ts:26](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/event-flags.ts#L26)
+Defined in: [ui/src/components/schedule/event-flags.ts:26](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/event-flags.ts#L26)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [ui/src/components/schedule/event-flags.ts:26](https://github.com/Ra
 
 > **key**: [`EventFlagKey`](EventFlagKey.md)
 
-Defined in: [ui/src/components/schedule/event-flags.ts:22](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/event-flags.ts#L22)
+Defined in: [ui/src/components/schedule/event-flags.ts:22](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/event-flags.ts#L22)
 
 ***
 
@@ -42,4 +42,4 @@ Defined in: [ui/src/components/schedule/event-flags.ts:22](https://github.com/Ra
 
 > **label**: `string`
 
-Defined in: [ui/src/components/schedule/event-flags.ts:23](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/event-flags.ts#L23)
+Defined in: [ui/src/components/schedule/event-flags.ts:23](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/event-flags.ts#L23)

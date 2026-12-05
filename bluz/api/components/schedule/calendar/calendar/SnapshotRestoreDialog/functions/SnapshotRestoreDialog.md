@@ -8,7 +8,7 @@
 
 > **SnapshotRestoreDialog**(`__namedParameters`): `Element`
 
-Defined in: [ui/src/components/schedule/calendar/calendar/SnapshotRestoreDialog.tsx:61](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/calendar/SnapshotRestoreDialog.tsx#L61)
+Defined in: [ui/src/components/schedule/calendar/calendar/SnapshotRestoreDialog.tsx:61](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/calendar/calendar/SnapshotRestoreDialog.tsx#L61)
 
 Picks which of a snapshot's differences to restore: every event the
 snapshot and the live schedule disagree on, each with what a restore does

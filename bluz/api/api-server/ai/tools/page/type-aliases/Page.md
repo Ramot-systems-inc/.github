@@ -8,7 +8,7 @@
 
 > **Page**\<`T`\> = `object`
 
-Defined in: [ui/src/api-server/ai/tools/page.ts:32](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/ai/tools/page.ts#L32)
+Defined in: [ui/src/api-server/ai/tools/page.ts:32](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/ai/tools/page.ts#L32)
 
 ## Type Parameters
 
@@ -22,7 +22,7 @@ Defined in: [ui/src/api-server/ai/tools/page.ts:32](https://github.com/Ramot-sys
 
 > **items**: `T`[]
 
-Defined in: [ui/src/api-server/ai/tools/page.ts:33](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/ai/tools/page.ts#L33)
+Defined in: [ui/src/api-server/ai/tools/page.ts:33](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/ai/tools/page.ts#L33)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [ui/src/api-server/ai/tools/page.ts:33](https://github.com/Ramot-sys
 
 > `optional` **nextOffset?**: `number`
 
-Defined in: [ui/src/api-server/ai/tools/page.ts:37](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/ai/tools/page.ts#L37)
+Defined in: [ui/src/api-server/ai/tools/page.ts:37](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/ai/tools/page.ts#L37)
 
 Present only when more items remain.
 
@@ -40,7 +40,7 @@ Present only when more items remain.
 
 > **offset**: `number`
 
-Defined in: [ui/src/api-server/ai/tools/page.ts:35](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/ai/tools/page.ts#L35)
+Defined in: [ui/src/api-server/ai/tools/page.ts:35](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/ai/tools/page.ts#L35)
 
 ***
 
@@ -48,4 +48,4 @@ Defined in: [ui/src/api-server/ai/tools/page.ts:35](https://github.com/Ramot-sys
 
 > **total**: `number`
 
-Defined in: [ui/src/api-server/ai/tools/page.ts:34](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/ai/tools/page.ts#L34)
+Defined in: [ui/src/api-server/ai/tools/page.ts:34](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/ai/tools/page.ts#L34)

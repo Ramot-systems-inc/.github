@@ -8,7 +8,7 @@
 
 > `const` **get**: (`options?`, `controller`) => `Promise`\<[`Course`](../../../../../api-shared/types/course/type-aliases/Course.md)[]\> = `getDbCourses`
 
-Defined in: [ui/src/api-server/db-courses.ts:86](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/db-courses.ts#L86)
+Defined in: [ui/src/api-server/db-courses.ts:86](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/db-courses.ts#L86)
 
 ## Parameters
 

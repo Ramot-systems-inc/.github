@@ -8,7 +8,7 @@
 
 > **GeneratedBreak** = `object`
 
-Defined in: [ui/src/api-shared/gantt/cut-breaks.ts:62](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/gantt/cut-breaks.ts#L62)
+Defined in: [ui/src/api-shared/gantt/cut-breaks.ts:62](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/gantt/cut-breaks.ts#L62)
 
 A break the pass decided to create.
 
@@ -18,7 +18,7 @@ A break the pass decided to create.
 
 > **afterItemKey**: `string`
 
-Defined in: [ui/src/api-shared/gantt/cut-breaks.ts:70](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/gantt/cut-breaks.ts#L70)
+Defined in: [ui/src/api-shared/gantt/cut-breaks.ts:70](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/gantt/cut-breaks.ts#L70)
 
 Key of the item this break follows.
 
@@ -28,7 +28,7 @@ Key of the item this break follows.
 
 > **coversPrayer**: `null` \| `string`
 
-Defined in: [ui/src/api-shared/gantt/cut-breaks.ts:68](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/gantt/cut-breaks.ts#L68)
+Defined in: [ui/src/api-shared/gantt/cut-breaks.ts:68](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/gantt/cut-breaks.ts#L68)
 
 Prayer this break was positioned to cover, when any.
 
@@ -38,7 +38,7 @@ Prayer this break was positioned to cover, when any.
 
 > **endMinutes**: `number`
 
-Defined in: [ui/src/api-shared/gantt/cut-breaks.ts:66](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/gantt/cut-breaks.ts#L66)
+Defined in: [ui/src/api-shared/gantt/cut-breaks.ts:66](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/gantt/cut-breaks.ts#L66)
 
 ***
 
@@ -46,7 +46,7 @@ Defined in: [ui/src/api-shared/gantt/cut-breaks.ts:66](https://github.com/Ramot-
 
 > **kind**: [`BreakKind`](../../cut-rules/type-aliases/BreakKind.md)
 
-Defined in: [ui/src/api-shared/gantt/cut-breaks.ts:63](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/gantt/cut-breaks.ts#L63)
+Defined in: [ui/src/api-shared/gantt/cut-breaks.ts:63](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/gantt/cut-breaks.ts#L63)
 
 ***
 
@@ -54,7 +54,7 @@ Defined in: [ui/src/api-shared/gantt/cut-breaks.ts:63](https://github.com/Ramot-
 
 > **startMinutes**: `number`
 
-Defined in: [ui/src/api-shared/gantt/cut-breaks.ts:65](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/gantt/cut-breaks.ts#L65)
+Defined in: [ui/src/api-shared/gantt/cut-breaks.ts:65](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/gantt/cut-breaks.ts#L65)
 
 ***
 
@@ -62,4 +62,4 @@ Defined in: [ui/src/api-shared/gantt/cut-breaks.ts:65](https://github.com/Ramot-
 
 > **title**: `string`
 
-Defined in: [ui/src/api-shared/gantt/cut-breaks.ts:64](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/gantt/cut-breaks.ts#L64)
+Defined in: [ui/src/api-shared/gantt/cut-breaks.ts:64](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/gantt/cut-breaks.ts#L64)

@@ -8,7 +8,7 @@
 
 > **buildCourseOptions**(`courses`, `__namedParameters?`): [`CourseOption`](../type-aliases/CourseOption.md)[]
 
-Defined in: [ui/src/components/base/course-options.ts:29](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/course-options.ts#L29)
+Defined in: [ui/src/components/base/course-options.ts:29](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/course-options.ts#L29)
 
 Flattens the course tree into select rows in depth-first order, siblings
 sorted by Hebrew name.

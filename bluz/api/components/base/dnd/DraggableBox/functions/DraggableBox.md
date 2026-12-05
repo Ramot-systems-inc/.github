@@ -8,7 +8,7 @@
 
 > **DraggableBox**(`__namedParameters`): `Element`
 
-Defined in: [ui/src/components/base/dnd/DraggableBox.tsx:63](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/dnd/DraggableBox.tsx#L63)
+Defined in: [ui/src/components/base/dnd/DraggableBox.tsx:63](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/dnd/DraggableBox.tsx#L63)
 
 A `Box` that is a dnd-kit draggable, with `useDraggable` confined to it.
 

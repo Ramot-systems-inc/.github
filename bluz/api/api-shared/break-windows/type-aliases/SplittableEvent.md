@@ -8,7 +8,7 @@
 
 > **SplittableEvent** = `object`
 
-Defined in: [ui/src/api-shared/break-windows.ts:26](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/break-windows.ts#L26)
+Defined in: [ui/src/api-shared/break-windows.ts:26](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/break-windows.ts#L26)
 
 The subset of an event this module needs, in either representation.
 
@@ -18,7 +18,7 @@ The subset of an event this module needs, in either representation.
 
 > **courses**: `ReadonlyArray`\<[`CourseId`](../../types/course/type-aliases/CourseId.md)\>
 
-Defined in: [ui/src/api-shared/break-windows.ts:31](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/break-windows.ts#L31)
+Defined in: [ui/src/api-shared/break-windows.ts:31](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/break-windows.ts#L31)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [ui/src/api-shared/break-windows.ts:31](https://github.com/Ramot-sys
 
 > **endTime**: `Instant`
 
-Defined in: [ui/src/api-shared/break-windows.ts:29](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/break-windows.ts#L29)
+Defined in: [ui/src/api-shared/break-windows.ts:29](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/break-windows.ts#L29)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [ui/src/api-shared/break-windows.ts:29](https://github.com/Ramot-sys
 
 > **rooms**: `ReadonlyArray`\<[`ResolvableRoom`](../../types/room/type-aliases/ResolvableRoom.md)\>
 
-Defined in: [ui/src/api-shared/break-windows.ts:30](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/break-windows.ts#L30)
+Defined in: [ui/src/api-shared/break-windows.ts:30](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/break-windows.ts#L30)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [ui/src/api-shared/break-windows.ts:30](https://github.com/Ramot-sys
 
 > **splitAcrossBreaks**: `boolean`
 
-Defined in: [ui/src/api-shared/break-windows.ts:32](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/break-windows.ts#L32)
+Defined in: [ui/src/api-shared/break-windows.ts:32](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/break-windows.ts#L32)
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [ui/src/api-shared/break-windows.ts:32](https://github.com/Ramot-sys
 
 > **startTime**: `Instant`
 
-Defined in: [ui/src/api-shared/break-windows.ts:28](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/break-windows.ts#L28)
+Defined in: [ui/src/api-shared/break-windows.ts:28](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/break-windows.ts#L28)
 
 ***
 
@@ -58,4 +58,4 @@ Defined in: [ui/src/api-shared/break-windows.ts:28](https://github.com/Ramot-sys
 
 > **type**: [`EventType`](../../types/event/enumerations/EventType.md)
 
-Defined in: [ui/src/api-shared/break-windows.ts:27](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/break-windows.ts#L27)
+Defined in: [ui/src/api-shared/break-windows.ts:27](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/break-windows.ts#L27)

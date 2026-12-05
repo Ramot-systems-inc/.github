@@ -8,7 +8,7 @@
 
 > **EventDetailsForm**(`__namedParameters`): `Element`
 
-Defined in: [ui/src/components/gantt/event-dialog/DetailsForm.tsx:27](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/event-dialog/DetailsForm.tsx#L27)
+Defined in: [ui/src/components/gantt/event-dialog/DetailsForm.tsx:27](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/event-dialog/DetailsForm.tsx#L27)
 
 The always-visible core of the event dialog: identity (name / type /
 duration) on the first row, assignment (orchestrator / shuffles / flags)

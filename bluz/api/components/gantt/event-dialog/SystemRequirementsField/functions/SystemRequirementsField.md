@@ -8,7 +8,7 @@
 
 > **SystemRequirementsField**(`__namedParameters`): `Element`
 
-Defined in: [ui/src/components/gantt/event-dialog/SystemRequirementsField.tsx:18](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/gantt/event-dialog/SystemRequirementsField.tsx#L18)
+Defined in: [ui/src/components/gantt/event-dialog/SystemRequirementsField.tsx:18](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/event-dialog/SystemRequirementsField.tsx#L18)
 
 Editable list of free-text system requirements. Edits are buffered locally
 and committed on blur / add / remove, mirroring the diff-on-blur pattern of

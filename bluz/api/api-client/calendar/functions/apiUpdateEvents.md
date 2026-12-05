@@ -8,7 +8,7 @@
 
 > **apiUpdateEvents**(`events`, `initiator?`, `props?`, `iterationId?`): `Promise`\<[`Event`](../../../api-shared/types/event/type-aliases/Event.md)[]\>
 
-Defined in: [ui/src/api-client/calendar.ts:235](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-client/calendar.ts#L235)
+Defined in: [ui/src/api-client/calendar.ts:235](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-client/calendar.ts#L235)
 
 Updates many existing events in one request (`PATCH /api/event`).
 

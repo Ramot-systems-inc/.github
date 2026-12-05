@@ -32,3 +32,4 @@
 - [isCurriculumPullBackErrorPayload](functions/isCurriculumPullBackErrorPayload.md)
 - [parseTemplateId](functions/parseTemplateId.md)
 - [parseWeekId](functions/parseWeekId.md)
+- [parseWeekStarts](functions/parseWeekStarts.md)

@@ -8,7 +8,7 @@
 
 > `const` **TOOLBAR\_GROUP\_SX**: `object`
 
-Defined in: [ui/src/components/schedule/calendar/calendar/toolbar-button-sx.ts:4](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/calendar/toolbar-button-sx.ts#L4)
+Defined in: [ui/src/components/schedule/calendar/calendar/toolbar-button-sx.ts:4](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/calendar/calendar/toolbar-button-sx.ts#L4)
 
 Every toolbar `ButtonGroup`: one height, so mixed text and icon groups line up.
 

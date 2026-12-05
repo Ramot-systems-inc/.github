@@ -8,6 +8,6 @@
 
 > `const` **MAX\_STUDENT\_CLOCK\_SKEW\_MS**: `number`
 
-Defined in: [ui/src/api-shared/types/student-view.ts:188](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/student-view.ts#L188)
+Defined in: [ui/src/api-shared/types/student-view.ts:214](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/student-view.ts#L214)
 
 Device-clock drift past which a student board is logged as tampering.

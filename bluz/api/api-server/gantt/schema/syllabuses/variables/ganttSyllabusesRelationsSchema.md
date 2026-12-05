@@ -8,4 +8,4 @@
 
 > `const` **ganttSyllabusesRelationsSchema**: `Relations`\<`"s"`, \{ `c2s`: `Many`\<`"c2s"`\>; `s2m`: `Many`\<`"s2m"`\>; \}\>
 
-Defined in: [ui/src/api-server/gantt/schema/syllabuses.ts:48](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/gantt/schema/syllabuses.ts#L48)
+Defined in: [ui/src/api-server/gantt/schema/syllabuses.ts:48](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/gantt/schema/syllabuses.ts#L48)

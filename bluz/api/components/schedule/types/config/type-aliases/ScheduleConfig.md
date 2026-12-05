@@ -8,7 +8,7 @@
 
 > **ScheduleConfig** = `object`
 
-Defined in: [ui/src/components/schedule/types/config.ts:1](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/types/config.ts#L1)
+Defined in: [ui/src/components/schedule/types/config.ts:1](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/types/config.ts#L1)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/components/schedule/types/config.ts:1](https://github.com/Ra
 
 > **endHour**: `number`
 
-Defined in: [ui/src/components/schedule/types/config.ts:3](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/types/config.ts#L3)
+Defined in: [ui/src/components/schedule/types/config.ts:3](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/types/config.ts#L3)
 
 ***
 
@@ -24,4 +24,4 @@ Defined in: [ui/src/components/schedule/types/config.ts:3](https://github.com/Ra
 
 > **startHour**: `number`
 
-Defined in: [ui/src/components/schedule/types/config.ts:2](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/types/config.ts#L2)
+Defined in: [ui/src/components/schedule/types/config.ts:2](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/types/config.ts#L2)

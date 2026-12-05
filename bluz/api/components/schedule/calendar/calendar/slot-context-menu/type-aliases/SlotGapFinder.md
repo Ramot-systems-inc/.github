@@ -6,11 +6,11 @@
 
 # Type Alias: SlotGapFinder
 
-> **SlotGapFinder** = (`slot`) => [`Interval`](../../../../../../api-shared/interval-layout/type-aliases/Interval.md) \| `null`
+> **SlotGapFinder** = (`slot`) => [`SlotGap`](../../bucket-fill/type-aliases/SlotGap.md)[]
 
-Defined in: [ui/src/components/schedule/calendar/calendar/slot-context-menu.tsx:21](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/calendar/slot-context-menu.tsx#L21)
+Defined in: [ui/src/components/schedule/calendar/calendar/slot-context-menu.tsx:22](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/calendar/calendar/slot-context-menu.tsx#L22)
 
-Finds the empty run around a slot; see `emptyRunAround`.
+Finds the gap-fill runs around a slot; see `courseGapsAround`.
 
 ## Parameters
 
@@ -20,4 +20,4 @@ Finds the empty run around a slot; see `emptyRunAround`.
 
 ## Returns
 
-[`Interval`](../../../../../../api-shared/interval-layout/type-aliases/Interval.md) \| `null`
+[`SlotGap`](../../bucket-fill/type-aliases/SlotGap.md)[]

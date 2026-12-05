@@ -8,7 +8,7 @@
 
 > **CalendarSnapshotRestoreResult** = `object`
 
-Defined in: [ui/src/api-shared/types.ts:83](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types.ts#L83)
+Defined in: [ui/src/api-shared/types.ts:83](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types.ts#L83)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/api-shared/types.ts:83](https://github.com/Ramot-systems-inc
 
 > **rangeEnd**: `string`
 
-Defined in: [ui/src/api-shared/types.ts:87](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types.ts#L87)
+Defined in: [ui/src/api-shared/types.ts:87](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types.ts#L87)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [ui/src/api-shared/types.ts:87](https://github.com/Ramot-systems-inc
 
 > **rangeStart**: `string`
 
-Defined in: [ui/src/api-shared/types.ts:86](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types.ts#L86)
+Defined in: [ui/src/api-shared/types.ts:86](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types.ts#L86)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [ui/src/api-shared/types.ts:86](https://github.com/Ramot-systems-inc
 
 > **removedCount**: `number`
 
-Defined in: [ui/src/api-shared/types.ts:85](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types.ts#L85)
+Defined in: [ui/src/api-shared/types.ts:85](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types.ts#L85)
 
 ***
 
@@ -40,4 +40,4 @@ Defined in: [ui/src/api-shared/types.ts:85](https://github.com/Ramot-systems-inc
 
 > **restoredCount**: `number`
 
-Defined in: [ui/src/api-shared/types.ts:84](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types.ts#L84)
+Defined in: [ui/src/api-shared/types.ts:84](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types.ts#L84)

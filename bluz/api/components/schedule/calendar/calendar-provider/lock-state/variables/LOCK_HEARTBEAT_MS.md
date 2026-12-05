@@ -8,6 +8,6 @@
 
 > `const` **LOCK\_HEARTBEAT\_MS**: `10000` = `10_000`
 
-Defined in: [ui/src/components/schedule/calendar/calendar-provider/lock-state.ts:27](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/calendar-provider/lock-state.ts#L27)
+Defined in: [ui/src/components/schedule/calendar/calendar-provider/lock-state.ts:27](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/calendar/calendar-provider/lock-state.ts#L27)
 
 How often a lock holder re-broadcasts its lock while a dialog is open.

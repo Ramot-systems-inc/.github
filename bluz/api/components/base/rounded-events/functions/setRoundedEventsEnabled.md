@@ -8,7 +8,7 @@
 
 > **setRoundedEventsEnabled**(`enabled`): `void`
 
-Defined in: [ui/src/components/base/rounded-events.ts:10](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/rounded-events.ts#L10)
+Defined in: [ui/src/components/base/rounded-events.ts:10](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/rounded-events.ts#L10)
 
 Personal setting (#976): schedule events are rectangles unless the user
 opts into rounded corners. A root class, since the calendar's events are

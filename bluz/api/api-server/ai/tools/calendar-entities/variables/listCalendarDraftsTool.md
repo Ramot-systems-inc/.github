@@ -8,4 +8,4 @@
 
 > `const` **listCalendarDraftsTool**: [`AiTool`](../../types/type-aliases/AiTool.md)\<[`PageArgs`](../../page/type-aliases/PageArgs.md)\>
 
-Defined in: [ui/src/api-server/ai/tools/calendar-entities.ts:480](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/ai/tools/calendar-entities.ts#L480)
+Defined in: [ui/src/api-server/ai/tools/calendar-entities.ts:482](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/ai/tools/calendar-entities.ts#L482)

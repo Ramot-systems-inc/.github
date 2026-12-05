@@ -8,7 +8,7 @@
 
 > **default**(`__namedParameters`): `Promise`\<`Element`\>
 
-Defined in: [ui/src/app/(themed)/(post-auth)/(with-hive)/gantt/layout.tsx:11](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/app/(themed)/(post-auth)/(with-hive)/gantt/layout.tsx#L11)
+Defined in: [ui/src/app/(themed)/(post-auth)/(with-hive)/gantt/layout.tsx:11](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/app/(themed)/(post-auth)/(with-hive)/gantt/layout.tsx#L11)
 
 The gantt is staff-only: a Checker (read-only schedule viewer) is sent back
 to the schedule. Not a data gate — every gantt API refuses a Checker on its

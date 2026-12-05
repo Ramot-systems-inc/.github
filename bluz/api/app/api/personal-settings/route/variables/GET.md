@@ -8,7 +8,7 @@
 
 > `const` **GET**: (`request`, `context?`) => `Promise`\<`Response`\>
 
-Defined in: [ui/src/app/api/personal-settings/route.ts:21](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/app/api/personal-settings/route.ts#L21)
+Defined in: [ui/src/app/api/personal-settings/route.ts:21](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/app/api/personal-settings/route.ts#L21)
 
 GET /api/personal-settings — fetch the current user's personal settings.
 

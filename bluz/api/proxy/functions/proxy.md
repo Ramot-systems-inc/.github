@@ -8,7 +8,7 @@
 
 > **proxy**(`request`): `Promise`\<`NextResponse`\<`unknown`\>\>
 
-Defined in: [ui/src/proxy.ts:52](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/proxy.ts#L52)
+Defined in: [ui/src/proxy.ts:66](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/proxy.ts#L66)
 
 ## Parameters
 

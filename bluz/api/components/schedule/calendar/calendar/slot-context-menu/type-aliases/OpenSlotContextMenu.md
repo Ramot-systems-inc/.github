@@ -6,12 +6,13 @@
 
 # Type Alias: OpenSlotContextMenu
 
-> **OpenSlotContextMenu** = (`slot`, `clientX`, `clientY`, `gap`) => `void`
+> **OpenSlotContextMenu** = (`slot`, `clientX`, `clientY`, `gaps`) => `void`
 
-Defined in: [ui/src/components/schedule/calendar/calendar/slot-context-menu.tsx:13](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/calendar/slot-context-menu.tsx#L13)
+Defined in: [ui/src/components/schedule/calendar/calendar/slot-context-menu.tsx:14](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/calendar/calendar/slot-context-menu.tsx#L14)
 
-Right-click on an empty grid slot, in viewport coordinates (#859). `gap` is
-the empty run around the slot in its column, null when the slot is covered.
+Right-click on an empty grid slot, in viewport coordinates (#859). `gaps`
+are the ע"ע runs to fill around the slot: one per filtered course, or one
+course-less run without a course filter; empty when the slot is covered.
 
 ## Parameters
 
@@ -27,9 +28,9 @@ the empty run around the slot in its column, null when the slot is covered.
 
 `number`
 
-### gap
+### gaps
 
-[`Interval`](../../../../../../api-shared/interval-layout/type-aliases/Interval.md) \| `null`
+[`SlotGap`](../../bucket-fill/type-aliases/SlotGap.md)[]
 
 ## Returns
 

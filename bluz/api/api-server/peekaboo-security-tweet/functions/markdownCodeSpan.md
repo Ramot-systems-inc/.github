@@ -8,7 +8,7 @@
 
 > **markdownCodeSpan**(`text`): `string`
 
-Defined in: [ui/src/api-server/peekaboo-security-tweet.ts:51](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/peekaboo-security-tweet.ts#L51)
+Defined in: [ui/src/api-server/peekaboo-security-tweet.ts:51](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/peekaboo-security-tweet.ts#L51)
 
 `text` as one inline code span it cannot break out of. The detail is the
 attacker's own input (a query string, a request body, a header), so a

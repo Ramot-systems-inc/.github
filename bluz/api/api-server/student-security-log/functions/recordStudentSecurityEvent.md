@@ -6,9 +6,9 @@
 
 # Function: recordStudentSecurityEvent()
 
-> **recordStudentSecurityEvent**(`userId`, `action`, `detail`, `ip?`): `void`
+> **recordStudentSecurityEvent**(`userId`, `action`, `detail`, `ip?`, `userAgent?`): `void`
 
-Defined in: [ui/src/api-server/student-security-log.ts:119](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/student-security-log.ts#L119)
+Defined in: [ui/src/api-server/student-security-log.ts:145](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/student-security-log.ts#L145)
 
 Records a suspected malicious attempt by a student (or an unattributable
 caller) on that day's student time record.
@@ -42,6 +42,12 @@ The specifics (method + path, offending parameter, …).
 
 The caller's address, for callers outside a request scope (the
           proxy); route code leaves it out and the request's is used.
+
+### userAgent?
+
+`string`
+
+The caller's User-Agent, same rule as `ip`.
 
 ## Returns
 

@@ -8,7 +8,7 @@
 
 > **AiToolSpec** = `object`
 
-Defined in: [ui/src/api-server/ai/provider.ts:16](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/ai/provider.ts#L16)
+Defined in: [ui/src/api-server/ai/provider.ts:16](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/ai/provider.ts#L16)
 
 A tool offered to the model. `parameters` is a JSON Schema object; every
 current backend accepts that shape, so it needs no per-provider translation.
@@ -19,7 +19,7 @@ current backend accepts that shape, so it needs no per-provider translation.
 
 > **description**: `string`
 
-Defined in: [ui/src/api-server/ai/provider.ts:18](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/ai/provider.ts#L18)
+Defined in: [ui/src/api-server/ai/provider.ts:18](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/ai/provider.ts#L18)
 
 ***
 
@@ -27,7 +27,7 @@ Defined in: [ui/src/api-server/ai/provider.ts:18](https://github.com/Ramot-syste
 
 > **name**: `string`
 
-Defined in: [ui/src/api-server/ai/provider.ts:17](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/ai/provider.ts#L17)
+Defined in: [ui/src/api-server/ai/provider.ts:17](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/ai/provider.ts#L17)
 
 ***
 
@@ -35,4 +35,4 @@ Defined in: [ui/src/api-server/ai/provider.ts:17](https://github.com/Ramot-syste
 
 > **parameters**: `Record`\<`string`, `unknown`\>
 
-Defined in: [ui/src/api-server/ai/provider.ts:19](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/ai/provider.ts#L19)
+Defined in: [ui/src/api-server/ai/provider.ts:19](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/ai/provider.ts#L19)

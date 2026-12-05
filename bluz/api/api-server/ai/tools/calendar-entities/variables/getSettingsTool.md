@@ -8,4 +8,4 @@
 
 > `const` **getSettingsTool**: [`AiTool`](../../types/type-aliases/AiTool.md)\<\{ `name`: [`SettingName`](../../../../../api-shared/types/settings/settings/type-aliases/SettingName.md); \}\>
 
-Defined in: [ui/src/api-server/ai/tools/calendar-entities.ts:655](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/ai/tools/calendar-entities.ts#L655)
+Defined in: [ui/src/api-server/ai/tools/calendar-entities.ts:657](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/ai/tools/calendar-entities.ts#L657)

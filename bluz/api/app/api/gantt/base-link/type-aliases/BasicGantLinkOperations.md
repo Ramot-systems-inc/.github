@@ -8,7 +8,7 @@
 
 > **BasicGantLinkOperations**\<`TEntity`\> = `object`
 
-Defined in: [ui/src/app/api/gantt/base-link.ts:9](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/app/api/gantt/base-link.ts#L9)
+Defined in: [ui/src/app/api/gantt/base-link.ts:9](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/app/api/gantt/base-link.ts#L9)
 
 ## Type Parameters
 
@@ -22,7 +22,7 @@ Defined in: [ui/src/app/api/gantt/base-link.ts:9](https://github.com/Ramot-syste
 
 > **linkItem**: (`newParentId`, `id`) => `Promise`\<[`ApiT`](../../../../../api-shared/types/gantt/api-layer/type-aliases/ApiT.md)\<`TEntity`\>\>
 
-Defined in: [ui/src/app/api/gantt/base-link.ts:10](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/app/api/gantt/base-link.ts#L10)
+Defined in: [ui/src/app/api/gantt/base-link.ts:10](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/app/api/gantt/base-link.ts#L10)
 
 #### Parameters
 
@@ -44,7 +44,7 @@ Defined in: [ui/src/app/api/gantt/base-link.ts:10](https://github.com/Ramot-syst
 
 > **unlinkItem**: (`oldParentId`, `id`) => `Promise`\<`void`\>
 
-Defined in: [ui/src/app/api/gantt/base-link.ts:14](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/app/api/gantt/base-link.ts#L14)
+Defined in: [ui/src/app/api/gantt/base-link.ts:14](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/app/api/gantt/base-link.ts#L14)
 
 #### Parameters
 

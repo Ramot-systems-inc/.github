@@ -8,7 +8,7 @@
 
 > `const` **DELETE**: (`request`, `context?`) => `Promise`\<`Response`\>
 
-Defined in: [ui/src/app/api/gantt/curriculums/\[id\]/cut/route.ts:159](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/app/api/gantt/curriculums/[id]/cut/route.ts#L159)
+Defined in: [ui/src/app/api/gantt/curriculums/\[id\]/cut/route.ts:161](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/app/api/gantt/curriculums/[id]/cut/route.ts#L161)
 
 DELETE: pull back a previous cut — soft-delete every live schedule event that
 was generated for this curriculum in the linked iteration.

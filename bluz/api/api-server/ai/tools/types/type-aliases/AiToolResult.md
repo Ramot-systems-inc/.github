@@ -8,7 +8,7 @@
 
 > **AiToolResult** = `object`
 
-Defined in: [ui/src/api-server/ai/tools/types.ts:51](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/ai/tools/types.ts#L51)
+Defined in: [ui/src/api-server/ai/tools/types.ts:51](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/ai/tools/types.ts#L51)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/api-server/ai/tools/types.ts:51](https://github.com/Ramot-sy
 
 > **data**: `unknown`
 
-Defined in: [ui/src/api-server/ai/tools/types.ts:53](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/ai/tools/types.ts#L53)
+Defined in: [ui/src/api-server/ai/tools/types.ts:53](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/ai/tools/types.ts#L53)
 
 Returned to the model. Keep it compact — it is re-sent every turn.
 
@@ -26,7 +26,7 @@ Returned to the model. Keep it compact — it is re-sent every turn.
 
 > `optional` **hints?**: `string`[]
 
-Defined in: [ui/src/api-server/ai/tools/types.ts:61](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/ai/tools/types.ts#L61)
+Defined in: [ui/src/api-server/ai/tools/types.ts:61](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/ai/tools/types.ts#L61)
 
 Guidance that depends on what this call returned, e.g. a rule that only
 matters when the payload holds people. Keeps the system prompt short:
@@ -38,6 +38,6 @@ the model learns a rule at the moment it needs it.
 
 > **summary**: `string`
 
-Defined in: [ui/src/api-server/ai/tools/types.ts:55](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/ai/tools/types.ts#L55)
+Defined in: [ui/src/api-server/ai/tools/types.ts:55](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/ai/tools/types.ts#L55)
 
 One Hebrew line shown in the chat transcript.

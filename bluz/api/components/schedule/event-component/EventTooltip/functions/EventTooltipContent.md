@@ -8,7 +8,7 @@
 
 > **EventTooltipContent**(`breakWindows`): `Element`
 
-Defined in: [ui/src/components/schedule/event-component/EventTooltip.tsx:53](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/event-component/EventTooltip.tsx#L53)
+Defined in: [ui/src/components/schedule/event-component/EventTooltip.tsx:53](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/event-component/EventTooltip.tsx#L53)
 
 Rich tooltip content displayed on long-hover over any event.
 Shows ALL event information regardless of event size.

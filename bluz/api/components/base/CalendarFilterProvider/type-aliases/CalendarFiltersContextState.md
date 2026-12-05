@@ -8,7 +8,7 @@
 
 > **CalendarFiltersContextState** = `object`
 
-Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:32](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/CalendarFilterProvider.tsx#L32)
+Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:78](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/CalendarFilterProvider.tsx#L78)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:32](https://githu
 
 > **clearFilters**: () => `void`
 
-Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:98](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/CalendarFilterProvider.tsx#L98)
+Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:151](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/CalendarFilterProvider.tsx#L151)
 
 Resets every filter to its default, showing the full calendar again.
 
@@ -30,7 +30,7 @@ Resets every filter to its default, showing the full calendar again.
 
 > **default**: `boolean`
 
-Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:33](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/CalendarFilterProvider.tsx#L33)
+Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:79](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/CalendarFilterProvider.tsx#L79)
 
 ***
 
@@ -38,7 +38,7 @@ Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:33](https://githu
 
 > **eventFilteredOpacity**: (`event`) => `number`
 
-Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:93](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/CalendarFilterProvider.tsx#L93)
+Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:146](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/CalendarFilterProvider.tsx#L146)
 
 #### Parameters
 
@@ -56,7 +56,7 @@ Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:93](https://githu
 
 > **filteredCourses**: [`CourseId`](../../../../api-shared/types/course/type-aliases/CourseId.md)[]
 
-Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:36](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/CalendarFilterProvider.tsx#L36)
+Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:82](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/CalendarFilterProvider.tsx#L82)
 
 ***
 
@@ -64,7 +64,7 @@ Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:36](https://githu
 
 > **filteredInstructors**: `number`[]
 
-Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:34](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/CalendarFilterProvider.tsx#L34)
+Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:80](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/CalendarFilterProvider.tsx#L80)
 
 ***
 
@@ -72,7 +72,7 @@ Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:34](https://githu
 
 > **filteredRooms**: `string`[]
 
-Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:46](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/CalendarFilterProvider.tsx#L46)
+Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:92](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/CalendarFilterProvider.tsx#L92)
 
 Room resource keys to show; empty shows every room (#1018).
 
@@ -82,7 +82,7 @@ Room resource keys to show; empty shows every room (#1018).
 
 > **hasActiveFilters**: `boolean`
 
-Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:96](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/CalendarFilterProvider.tsx#L96)
+Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:149](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/CalendarFilterProvider.tsx#L149)
 
 True when any filter is narrowing the calendar.
 
@@ -92,7 +92,7 @@ True when any filter is narrowing the calendar.
 
 > **setFilteredCourses**: `Dispatch`\<`SetStateAction`\<[`CourseId`](../../../../api-shared/types/course/type-aliases/CourseId.md)[]\>\>
 
-Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:37](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/CalendarFilterProvider.tsx#L37)
+Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:83](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/CalendarFilterProvider.tsx#L83)
 
 ***
 
@@ -100,7 +100,7 @@ Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:37](https://githu
 
 > **setFilteredInstructors**: `Dispatch`\<`SetStateAction`\<`number`[]\>\>
 
-Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:35](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/CalendarFilterProvider.tsx#L35)
+Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:81](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/CalendarFilterProvider.tsx#L81)
 
 ***
 
@@ -108,7 +108,25 @@ Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:35](https://githu
 
 > **setFilteredRooms**: `Dispatch`\<`SetStateAction`\<`string`[]\>\>
 
-Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:47](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/CalendarFilterProvider.tsx#L47)
+Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:93](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/CalendarFilterProvider.tsx#L93)
+
+***
+
+### setShowHiddenEvents
+
+> **setShowHiddenEvents**: (`show`) => `void`
+
+Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:129](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/CalendarFilterProvider.tsx#L129)
+
+#### Parameters
+
+##### show
+
+`boolean`
+
+#### Returns
+
+`void`
 
 ***
 
@@ -116,7 +134,7 @@ Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:47](https://githu
 
 > **setShowHiveLessonIssues**: `Dispatch`\<`SetStateAction`\<`boolean`\>\>
 
-Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:63](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/CalendarFilterProvider.tsx#L63)
+Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:109](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/CalendarFilterProvider.tsx#L109)
 
 ***
 
@@ -124,7 +142,7 @@ Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:63](https://githu
 
 > **setShowInstructorsInEditMode**: `Dispatch`\<`SetStateAction`\<`boolean`\>\>
 
-Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:91](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/CalendarFilterProvider.tsx#L91)
+Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:144](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/CalendarFilterProvider.tsx#L144)
 
 The opt-in; meaningful only in week edit mode, reset on leaving it.
 
@@ -134,7 +152,7 @@ The opt-in; meaningful only in week edit mode, reset on leaving it.
 
 > **setShowMisconfigurations**: `Dispatch`\<`SetStateAction`\<`boolean`\>\>
 
-Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:56](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/CalendarFilterProvider.tsx#L56)
+Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:102](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/CalendarFilterProvider.tsx#L102)
 
 ***
 
@@ -142,7 +160,7 @@ Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:56](https://githu
 
 > **setShowPAsFor**: `Dispatch`\<`SetStateAction`\<[`PaTarget`](PaTarget.md)\>\>
 
-Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:44](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/CalendarFilterProvider.tsx#L44)
+Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:90](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/CalendarFilterProvider.tsx#L90)
 
 ***
 
@@ -150,7 +168,7 @@ Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:44](https://githu
 
 > **setShowPrayers**: `Dispatch`\<`SetStateAction`\<`boolean`\>\>
 
-Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:54](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/CalendarFilterProvider.tsx#L54)
+Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:100](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/CalendarFilterProvider.tsx#L100)
 
 ***
 
@@ -158,7 +176,7 @@ Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:54](https://githu
 
 > **setShowReservationsInEditMode**: `Dispatch`\<`SetStateAction`\<`boolean`\>\>
 
-Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:87](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/CalendarFilterProvider.tsx#L87)
+Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:140](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/CalendarFilterProvider.tsx#L140)
 
 The opt-in; meaningful only in week edit mode, reset on leaving it.
 
@@ -168,7 +186,7 @@ The opt-in; meaningful only in week edit mode, reset on leaving it.
 
 > **setShowUnavailabilities**: `Dispatch`\<`SetStateAction`\<`boolean`\>\>
 
-Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:76](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/CalendarFilterProvider.tsx#L76)
+Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:122](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/CalendarFilterProvider.tsx#L122)
 
 ***
 
@@ -176,7 +194,7 @@ Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:76](https://githu
 
 > **setShowUnstaffedOnly**: `Dispatch`\<`SetStateAction`\<`boolean`\>\>
 
-Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:69](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/CalendarFilterProvider.tsx#L69)
+Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:115](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/CalendarFilterProvider.tsx#L115)
 
 ***
 
@@ -184,7 +202,7 @@ Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:69](https://githu
 
 > **setWeekEditMode**: (`on`) => `void`
 
-Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:83](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/CalendarFilterProvider.tsx#L83)
+Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:136](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/CalendarFilterProvider.tsx#L136)
 
 #### Parameters
 
@@ -198,11 +216,23 @@ Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:83](https://githu
 
 ***
 
+### showHiddenEvents
+
+> **showHiddenEvents**: `boolean`
+
+Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:128](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/CalendarFilterProvider.tsx#L128)
+
+Show events marked hidden (מוסתר) (#1067). On by default, as before;
+the choice is remembered in localStorage. Staff-only: students never
+see hidden events either way.
+
+***
+
 ### showHiveLessonIssues
 
 > **showHiveLessonIssues**: `boolean`
 
-Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:62](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/CalendarFilterProvider.tsx#L62)
+Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:108](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/CalendarFilterProvider.tsx#L108)
 
 Mark events whose Hive lesson is missing or will not reach their
 shuffles (#1025). Off by default: a schedule still being built would be
@@ -214,7 +244,7 @@ all markers.
 
 > **showInstructors**: `boolean`
 
-Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:89](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/CalendarFilterProvider.tsx#L89)
+Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:142](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/CalendarFilterProvider.tsx#L142)
 
 Draw instructor chips on tiles: always outside week edit mode, opt-in inside it.
 
@@ -224,7 +254,7 @@ Draw instructor chips on tiles: always outside week edit mode, opt-in inside it.
 
 > **showMisconfigurations**: `boolean`
 
-Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:55](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/CalendarFilterProvider.tsx#L55)
+Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:101](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/CalendarFilterProvider.tsx#L101)
 
 ***
 
@@ -232,7 +262,7 @@ Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:55](https://githu
 
 > **showPAsFor**: [`PaTarget`](PaTarget.md)
 
-Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:43](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/CalendarFilterProvider.tsx#L43)
+Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:89](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/CalendarFilterProvider.tsx#L89)
 
 The פ"א view: off (`null`), one instructor's windows (their Hive id),
 dimming the slots they are busy in — the default, see
@@ -244,7 +274,7 @@ dimming the slots they are busy in — the default, see
 
 > **showPrayers**: `boolean`
 
-Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:53](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/CalendarFilterProvider.tsx#L53)
+Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:99](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/CalendarFilterProvider.tsx#L99)
 
 Tint the daily prayer windows and the Shabbat window (כניסת שבת → צאת
 שבת, #996) light red, and show the hand-made prayer events. Off hides
@@ -256,7 +286,7 @@ all three.
 
 > **showReservations**: `boolean`
 
-Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:85](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/CalendarFilterProvider.tsx#L85)
+Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:138](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/CalendarFilterProvider.tsx#L138)
 
 Draw room reservations: always outside week edit mode, opt-in inside it.
 
@@ -266,7 +296,7 @@ Draw room reservations: always outside week edit mode, opt-in inside it.
 
 > **showUnavailabilities**: `boolean`
 
-Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:75](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/CalendarFilterProvider.tsx#L75)
+Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:121](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/CalendarFilterProvider.tsx#L121)
 
 Show staff unavailabilities (אי זמינות), in the day view's "אי
 זמינויות" column. Off by default: they are planning context, not
@@ -278,7 +308,7 @@ schedule.
 
 > **showUnstaffedOnly**: `boolean`
 
-Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:68](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/CalendarFilterProvider.tsx#L68)
+Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:114](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/CalendarFilterProvider.tsx#L114)
 
 Show only events still missing a מבזר (#1029). Prayers and breaks never
 take one, so they leave the calendar too.
@@ -289,7 +319,7 @@ take one, so they leave the calendar too.
 
 > **weekEditMode**: `boolean`
 
-Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:82](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/CalendarFilterProvider.tsx#L82)
+Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:135](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/CalendarFilterProvider.tsx#L135)
 
 Week edit mode: a working view for building the week. Room reservations
 (שריון כיתה) become opt-in, instructor chips leave the tiles, and the

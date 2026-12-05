@@ -8,7 +8,7 @@
 
 > **memberCourseIds**\<`T`\>(`courses`, `memberOf`, `groups`): `string`[]
 
-Defined in: [ui/src/api-shared/hive-groups.ts:38](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/hive-groups.ts#L38)
+Defined in: [ui/src/api-shared/hive-groups.ts:38](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/hive-groups.ts#L38)
 
 The courses a Hive user belongs to: those whose student group (by the same
 rule as `findCourseHiveGroup`) is one of the user's groups. A course linked

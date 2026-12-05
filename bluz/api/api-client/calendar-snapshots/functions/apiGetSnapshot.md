@@ -8,7 +8,7 @@
 
 > **apiGetSnapshot**(`snapshotId`, `iterationId?`): `Promise`\<\{ `events`: [`Event`](../../../api-shared/types/event/type-aliases/Event.md)[]; `snapshot`: [`CalendarSnapshot`](../../../api-shared/types/type-aliases/CalendarSnapshot.md); \}\>
 
-Defined in: [ui/src/api-client/calendar-snapshots.ts:59](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-client/calendar-snapshots.ts#L59)
+Defined in: [ui/src/api-client/calendar-snapshots.ts:59](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-client/calendar-snapshots.ts#L59)
 
 Fetches a single snapshot including its captured events, mapped back into the
 client `Event` shape (Dayjs timestamps) ready for a SET_EVENTS restore.

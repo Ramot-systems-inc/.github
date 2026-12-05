@@ -8,7 +8,7 @@
 
 > **ReloadOptions** = `object`
 
-Defined in: [ui/src/api-server/gantt/reload.ts:60](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/gantt/reload.ts#L60)
+Defined in: [ui/src/api-server/gantt/reload.ts:60](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/gantt/reload.ts#L60)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/api-server/gantt/reload.ts:60](https://github.com/Ramot-syst
 
 > `optional` **dryRun?**: `boolean`
 
-Defined in: [ui/src/api-server/gantt/reload.ts:61](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/gantt/reload.ts#L61)
+Defined in: [ui/src/api-server/gantt/reload.ts:61](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/gantt/reload.ts#L61)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [ui/src/api-server/gantt/reload.ts:61](https://github.com/Ramot-syst
 
 > `optional` **force?**: `boolean`
 
-Defined in: [ui/src/api-server/gantt/reload.ts:62](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/gantt/reload.ts#L62)
+Defined in: [ui/src/api-server/gantt/reload.ts:62](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/gantt/reload.ts#L62)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [ui/src/api-server/gantt/reload.ts:62](https://github.com/Ramot-syst
 
 > `optional` **overrideEventIds?**: `string`[]
 
-Defined in: [ui/src/api-server/gantt/reload.ts:63](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/gantt/reload.ts#L63)
+Defined in: [ui/src/api-server/gantt/reload.ts:63](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/gantt/reload.ts#L63)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [ui/src/api-server/gantt/reload.ts:63](https://github.com/Ramot-syst
 
 > `optional` **parkNonTemplate?**: `boolean`
 
-Defined in: [ui/src/api-server/gantt/reload.ts:84](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/gantt/reload.ts#L84)
+Defined in: [ui/src/api-server/gantt/reload.ts:84](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/gantt/reload.ts#L84)
 
 True parks whatever the template does not place; false auto-places it.
 Either way `parked` becomes a field the reload reconciles. Omitted ⇒
@@ -52,7 +52,7 @@ auto-placed, and an event's parked state is left alone.
 
 > `optional` **templateId?**: `string`
 
-Defined in: [ui/src/api-server/gantt/reload.ts:78](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/gantt/reload.ts#L78)
+Defined in: [ui/src/api-server/gantt/reload.ts:78](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/gantt/reload.ts#L78)
 
 Re-plan the reloaded weeks (all, or just `weekId`) under this template
 instead of the one each was cut with, and stamp them with it (#997).
@@ -63,7 +63,7 @@ instead of the one each was cut with, and stamp them with it (#997).
 
 > `optional` **weekId?**: `string`
 
-Defined in: [ui/src/api-server/gantt/reload.ts:68](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/gantt/reload.ts#L68)
+Defined in: [ui/src/api-server/gantt/reload.ts:68](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/gantt/reload.ts#L68)
 
 Reload only this timeline week. The rest of the schedule is neither
 compared nor touched, so other weeks' events never look removed.
@@ -74,7 +74,7 @@ compared nor touched, so other weeks' events never look removed.
 
 > `optional` **weekStarts?**: `string`[]
 
-Defined in: [ui/src/api-server/gantt/reload.ts:73](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/gantt/reload.ts#L73)
+Defined in: [ui/src/api-server/gantt/reload.ts:73](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/gantt/reload.ts#L73)
 
 Reload only the weeks starting on these Sundays (YYYY-MM-DD). A template
 save re-applies itself to exactly the weeks cut with it (#997).

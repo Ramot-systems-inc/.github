@@ -8,7 +8,7 @@
 
 > `const` **UNAVAILABILITY\_ROOM\_ID**: `"unavailability"` = `"unavailability"`
 
-Defined in: [ui/src/api-shared/unavailability.ts:9](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/unavailability.ts#L9)
+Defined in: [ui/src/api-shared/unavailability.ts:9](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/unavailability.ts#L9)
 
 Staff unavailability (אי זמינות): an event a staff member creates to mark
 time they cannot instruct. All of them sit in one pseudo-room that exists

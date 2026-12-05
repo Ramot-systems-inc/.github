@@ -8,7 +8,7 @@
 
 > **LiveLessonSide** = `object`
 
-Defined in: [ui/src/api-server/hive/live-lesson-push.ts:21](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/hive/live-lesson-push.ts#L21)
+Defined in: [ui/src/api-server/hive/live-lesson-push.ts:21](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/hive/live-lesson-push.ts#L21)
 
 One side of an edit, as far as Hive cares.
 
@@ -18,7 +18,7 @@ One side of an edit, as far as Hive cares.
 
 > **groups**: `Set`\<`number`\>
 
-Defined in: [ui/src/api-server/hive/live-lesson-push.ts:25](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/hive/live-lesson-push.ts#L25)
+Defined in: [ui/src/api-server/hive/live-lesson-push.ts:25](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/hive/live-lesson-push.ts#L25)
 
 Hive student-group ids the event reaches.
 
@@ -28,6 +28,6 @@ Hive student-group ids the event reaches.
 
 > **occurrenceStart**: `string`
 
-Defined in: [ui/src/api-server/hive/live-lesson-push.ts:23](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/hive/live-lesson-push.ts#L23)
+Defined in: [ui/src/api-server/hive/live-lesson-push.ts:23](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/hive/live-lesson-push.ts#L23)
 
 ISO start of the occurrence, the activation ledger's key.

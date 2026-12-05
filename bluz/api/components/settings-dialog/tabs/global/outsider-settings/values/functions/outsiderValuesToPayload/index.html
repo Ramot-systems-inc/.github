@@ -1009,6 +1009,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#released" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        released
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#releasedate" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1051,7 +1062,7 @@
 <blockquote>
 <p><strong>outsiderValuesToPayload</strong>(<code>values</code>): <code>object</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/settings-dialog/tabs/global/outsider-settings/values.ts#L60">ui/src/components/settings-dialog/tabs/global/outsider-settings/values.ts:60</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/settings-dialog/tabs/global/outsider-settings/values.ts#L60">ui/src/components/settings-dialog/tabs/global/outsider-settings/values.ts:60</a></p>
 <p>Maps the form values onto the API payload, trimming blanks to <code>null</code>.</p>
 <p><code>null</code> rather than <code>undefined</code> on purpose: the server applies the payload
 as a plain <code>$set</code>, and <code>JSON.stringify</code> drops <code>undefined</code> keys entirely, so
@@ -1080,6 +1091,10 @@ a field the user cleared would silently keep its old value on the server.</p>
 <h3 id="phone">phone<a class="headerlink" href="#phone" title="Permanent link">&para;</a></h3>
 <blockquote>
 <p><strong>phone</strong>: <code>string</code></p>
+</blockquote>
+<h3 id="released">released<a class="headerlink" href="#released" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>released</strong>: <code>boolean</code> = <code>values.released</code></p>
 </blockquote>
 <h3 id="releasedate">releaseDate<a class="headerlink" href="#releasedate" title="Permanent link">&para;</a></h3>
 <blockquote>

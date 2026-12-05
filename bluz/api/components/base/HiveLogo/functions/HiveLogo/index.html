@@ -979,7 +979,11 @@
 <blockquote>
 <p><strong>HiveLogo</strong>(<code>__namedParameters</code>): <code>Element</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/HiveLogo.tsx#L105">ui/src/components/base/HiveLogo.tsx:105</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/HiveLogo.tsx#L18">ui/src/components/base/HiveLogo.tsx:18</a></p>
+<p>Hive logo, drawn inline.</p>
+<p>There used to be a "runtime" variant that loaded <code>/static/icon.svg</code> from the
+Hive server. Where Hive does not serve it, every render fired two failing
+(404) requests: an Image probe plus the <img> itself. Removed (#1078).</p>
 <h2 id="parameters">Parameters<a class="headerlink" href="#parameters" title="Permanent link">&para;</a></h2>
 <h3 id="__namedparameters">__namedParameters<a class="headerlink" href="#__namedparameters" title="Permanent link">&para;</a></h3>
 <p><a href="../../type-aliases/HiveLogoProps/"><code>HiveLogoProps</code></a></p>

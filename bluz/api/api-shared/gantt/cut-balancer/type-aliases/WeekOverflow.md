@@ -8,7 +8,7 @@
 
 > **WeekOverflow** = `object`
 
-Defined in: [ui/src/api-shared/gantt/cut-balancer.ts:68](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/gantt/cut-balancer.ts#L68)
+Defined in: [ui/src/api-shared/gantt/cut-balancer.ts:68](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/gantt/cut-balancer.ts#L68)
 
 A week whose load exceeds its own working hours even after balancing.
 
@@ -18,7 +18,7 @@ A week whose load exceeds its own working hours even after balancing.
 
 > **appliedResolution**: [`WeekOverflowResolution`](../../cut-rules/type-aliases/WeekOverflowResolution.md)
 
-Defined in: [ui/src/api-shared/gantt/cut-balancer.ts:75](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/gantt/cut-balancer.ts#L75)
+Defined in: [ui/src/api-shared/gantt/cut-balancer.ts:75](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/gantt/cut-balancer.ts#L75)
 
 What the balancer did, absent a user decision.
 
@@ -28,7 +28,7 @@ What the balancer did, absent a user decision.
 
 > **excessMinutes**: `number`
 
-Defined in: [ui/src/api-shared/gantt/cut-balancer.ts:71](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/gantt/cut-balancer.ts#L71)
+Defined in: [ui/src/api-shared/gantt/cut-balancer.ts:71](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/gantt/cut-balancer.ts#L71)
 
 Minutes of load that could not be placed inside any day's window.
 
@@ -38,7 +38,7 @@ Minutes of load that could not be placed inside any day's window.
 
 > **overloadedDays**: `object`[]
 
-Defined in: [ui/src/api-shared/gantt/cut-balancer.ts:73](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/gantt/cut-balancer.ts#L73)
+Defined in: [ui/src/api-shared/gantt/cut-balancer.ts:73](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/gantt/cut-balancer.ts#L73)
 
 Day ids still over capacity, with their overflow.
 
@@ -56,4 +56,4 @@ Day ids still over capacity, with their overflow.
 
 > **weekId**: `string`
 
-Defined in: [ui/src/api-shared/gantt/cut-balancer.ts:69](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/gantt/cut-balancer.ts#L69)
+Defined in: [ui/src/api-shared/gantt/cut-balancer.ts:69](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/gantt/cut-balancer.ts#L69)

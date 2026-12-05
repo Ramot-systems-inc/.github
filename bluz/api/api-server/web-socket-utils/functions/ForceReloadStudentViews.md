@@ -8,7 +8,7 @@
 
 > **ForceReloadStudentViews**(): `void`
 
-Defined in: [ui/src/api-server/web-socket-utils.ts:245](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/web-socket-utils.ts#L245)
+Defined in: [ui/src/api-server/web-socket-utils.ts:245](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/web-socket-utils.ts#L245)
 
 Staff "push update": every open student board reloads the whole page.
 

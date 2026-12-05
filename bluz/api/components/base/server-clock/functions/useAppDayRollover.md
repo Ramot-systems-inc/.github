@@ -8,7 +8,7 @@
 
 > **useAppDayRollover**(`onRollover`, `__namedParameters?`): `void`
 
-Defined in: [ui/src/components/base/server-clock.ts:133](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/server-clock.ts#L133)
+Defined in: [ui/src/components/base/server-clock.ts:133](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/server-clock.ts#L133)
 
 Calls `onRollover(newDate, previousDate)` when the server's day (Jerusalem
 time) changes: at midnight, on waking from sleep or returning to a tab whose

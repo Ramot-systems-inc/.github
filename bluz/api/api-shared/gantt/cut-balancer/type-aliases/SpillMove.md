@@ -8,7 +8,7 @@
 
 > **SpillMove** = `object`
 
-Defined in: [ui/src/api-shared/gantt/cut-balancer.ts:59](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/gantt/cut-balancer.ts#L59)
+Defined in: [ui/src/api-shared/gantt/cut-balancer.ts:59](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/gantt/cut-balancer.ts#L59)
 
 A slot the balancer relocated, reported for the preview's diff highlight.
 
@@ -18,7 +18,7 @@ A slot the balancer relocated, reported for the preview's diff highlight.
 
 > **durationMinutes**: `number`
 
-Defined in: [ui/src/api-shared/gantt/cut-balancer.ts:64](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/gantt/cut-balancer.ts#L64)
+Defined in: [ui/src/api-shared/gantt/cut-balancer.ts:64](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/gantt/cut-balancer.ts#L64)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [ui/src/api-shared/gantt/cut-balancer.ts:64](https://github.com/Ramo
 
 > **eventId**: `string`
 
-Defined in: [ui/src/api-shared/gantt/cut-balancer.ts:61](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/gantt/cut-balancer.ts#L61)
+Defined in: [ui/src/api-shared/gantt/cut-balancer.ts:61](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/gantt/cut-balancer.ts#L61)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [ui/src/api-shared/gantt/cut-balancer.ts:61](https://github.com/Ramo
 
 > **fromDayId**: `string`
 
-Defined in: [ui/src/api-shared/gantt/cut-balancer.ts:62](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/gantt/cut-balancer.ts#L62)
+Defined in: [ui/src/api-shared/gantt/cut-balancer.ts:62](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/gantt/cut-balancer.ts#L62)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [ui/src/api-shared/gantt/cut-balancer.ts:62](https://github.com/Ramo
 
 > **slotKey**: `string`
 
-Defined in: [ui/src/api-shared/gantt/cut-balancer.ts:60](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/gantt/cut-balancer.ts#L60)
+Defined in: [ui/src/api-shared/gantt/cut-balancer.ts:60](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/gantt/cut-balancer.ts#L60)
 
 ***
 
@@ -50,4 +50,4 @@ Defined in: [ui/src/api-shared/gantt/cut-balancer.ts:60](https://github.com/Ramo
 
 > **toDayId**: `string`
 
-Defined in: [ui/src/api-shared/gantt/cut-balancer.ts:63](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/gantt/cut-balancer.ts#L63)
+Defined in: [ui/src/api-shared/gantt/cut-balancer.ts:63](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/gantt/cut-balancer.ts#L63)

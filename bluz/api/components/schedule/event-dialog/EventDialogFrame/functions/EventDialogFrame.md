@@ -8,7 +8,7 @@
 
 > **EventDialogFrame**(`__namedParameters`): `Element`
 
-Defined in: [ui/src/components/schedule/event-dialog/EventDialogFrame.tsx:32](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/event-dialog/EventDialogFrame.tsx#L32)
+Defined in: [ui/src/components/schedule/event-dialog/EventDialogFrame.tsx:32](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/event-dialog/EventDialogFrame.tsx#L32)
 
 The shell every schedule-item dialog shares — events and room reservations
 alike — so both read and behave the same: a bold title over the day it

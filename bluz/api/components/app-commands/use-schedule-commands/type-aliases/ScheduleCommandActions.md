@@ -8,7 +8,7 @@
 
 > **ScheduleCommandActions** = `object`
 
-Defined in: [ui/src/components/app-commands/use-schedule-commands.tsx:26](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/app-commands/use-schedule-commands.tsx#L26)
+Defined in: [ui/src/components/app-commands/use-schedule-commands.tsx:26](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/app-commands/use-schedule-commands.tsx#L26)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/components/app-commands/use-schedule-commands.tsx:26](https:
 
 > **createEvent**: () => `void`
 
-Defined in: [ui/src/components/app-commands/use-schedule-commands.tsx:27](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/app-commands/use-schedule-commands.tsx#L27)
+Defined in: [ui/src/components/app-commands/use-schedule-commands.tsx:27](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/app-commands/use-schedule-commands.tsx#L27)
 
 #### Returns
 
@@ -28,7 +28,7 @@ Defined in: [ui/src/components/app-commands/use-schedule-commands.tsx:27](https:
 
 > **exportIcs**: () => `void`
 
-Defined in: [ui/src/components/app-commands/use-schedule-commands.tsx:40](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/app-commands/use-schedule-commands.tsx#L40)
+Defined in: [ui/src/components/app-commands/use-schedule-commands.tsx:40](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/app-commands/use-schedule-commands.tsx#L40)
 
 #### Returns
 
@@ -40,7 +40,7 @@ Defined in: [ui/src/components/app-commands/use-schedule-commands.tsx:40](https:
 
 > **navigateNext**: () => `void`
 
-Defined in: [ui/src/components/app-commands/use-schedule-commands.tsx:31](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/app-commands/use-schedule-commands.tsx#L31)
+Defined in: [ui/src/components/app-commands/use-schedule-commands.tsx:31](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/app-commands/use-schedule-commands.tsx#L31)
 
 #### Returns
 
@@ -52,7 +52,7 @@ Defined in: [ui/src/components/app-commands/use-schedule-commands.tsx:31](https:
 
 > **navigatePrev**: () => `void`
 
-Defined in: [ui/src/components/app-commands/use-schedule-commands.tsx:30](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/app-commands/use-schedule-commands.tsx#L30)
+Defined in: [ui/src/components/app-commands/use-schedule-commands.tsx:30](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/app-commands/use-schedule-commands.tsx#L30)
 
 #### Returns
 
@@ -64,7 +64,7 @@ Defined in: [ui/src/components/app-commands/use-schedule-commands.tsx:30](https:
 
 > **navigateToday**: () => `void`
 
-Defined in: [ui/src/components/app-commands/use-schedule-commands.tsx:32](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/app-commands/use-schedule-commands.tsx#L32)
+Defined in: [ui/src/components/app-commands/use-schedule-commands.tsx:32](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/app-commands/use-schedule-commands.tsx#L32)
 
 #### Returns
 
@@ -76,7 +76,7 @@ Defined in: [ui/src/components/app-commands/use-schedule-commands.tsx:32](https:
 
 > **redo**: () => `void`
 
-Defined in: [ui/src/components/app-commands/use-schedule-commands.tsx:29](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/app-commands/use-schedule-commands.tsx#L29)
+Defined in: [ui/src/components/app-commands/use-schedule-commands.tsx:29](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/app-commands/use-schedule-commands.tsx#L29)
 
 #### Returns
 
@@ -88,7 +88,7 @@ Defined in: [ui/src/components/app-commands/use-schedule-commands.tsx:29](https:
 
 > **setView**: (`view`) => `void`
 
-Defined in: [ui/src/components/app-commands/use-schedule-commands.tsx:33](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/app-commands/use-schedule-commands.tsx#L33)
+Defined in: [ui/src/components/app-commands/use-schedule-commands.tsx:33](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/app-commands/use-schedule-commands.tsx#L33)
 
 #### Parameters
 
@@ -106,7 +106,7 @@ Defined in: [ui/src/components/app-commands/use-schedule-commands.tsx:33](https:
 
 > **showWeekDay**: (`dayIndex`) => `void`
 
-Defined in: [ui/src/components/app-commands/use-schedule-commands.tsx:35](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/app-commands/use-schedule-commands.tsx#L35)
+Defined in: [ui/src/components/app-commands/use-schedule-commands.tsx:35](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/app-commands/use-schedule-commands.tsx#L35)
 
 Day view of the shown week's day `dayIndex` (0 = Sunday).
 
@@ -126,7 +126,7 @@ Day view of the shown week's day `dayIndex` (0 = Sunday).
 
 > **toggleFullscreen**: () => `void`
 
-Defined in: [ui/src/components/app-commands/use-schedule-commands.tsx:39](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/app-commands/use-schedule-commands.tsx#L39)
+Defined in: [ui/src/components/app-commands/use-schedule-commands.tsx:39](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/app-commands/use-schedule-commands.tsx#L39)
 
 #### Returns
 
@@ -138,7 +138,7 @@ Defined in: [ui/src/components/app-commands/use-schedule-commands.tsx:39](https:
 
 > **toggleToolbar**: () => `void`
 
-Defined in: [ui/src/components/app-commands/use-schedule-commands.tsx:36](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/app-commands/use-schedule-commands.tsx#L36)
+Defined in: [ui/src/components/app-commands/use-schedule-commands.tsx:36](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/app-commands/use-schedule-commands.tsx#L36)
 
 #### Returns
 
@@ -150,7 +150,7 @@ Defined in: [ui/src/components/app-commands/use-schedule-commands.tsx:36](https:
 
 > **toolbarVisible**: `boolean`
 
-Defined in: [ui/src/components/app-commands/use-schedule-commands.tsx:38](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/app-commands/use-schedule-commands.tsx#L38)
+Defined in: [ui/src/components/app-commands/use-schedule-commands.tsx:38](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/app-commands/use-schedule-commands.tsx#L38)
 
 Whether the toolbar is showing, so the command says what it will do.
 
@@ -160,7 +160,7 @@ Whether the toolbar is showing, so the command says what it will do.
 
 > **undo**: () => `void`
 
-Defined in: [ui/src/components/app-commands/use-schedule-commands.tsx:28](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/app-commands/use-schedule-commands.tsx#L28)
+Defined in: [ui/src/components/app-commands/use-schedule-commands.tsx:28](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/app-commands/use-schedule-commands.tsx#L28)
 
 #### Returns
 

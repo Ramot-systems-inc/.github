@@ -6,9 +6,9 @@
 
 # Variable: create
 
-> `const` **create**: (`outsider`, `controller`) => `Promise`\<`Pick`\<[`Outsider`](../../../../../api-shared/types/outsider/type-aliases/Outsider.md), `"id"` \| `"name"` \| `"comment"` \| `"phone"` \| `"personalNumber"` \| `"idNumber"` \| `"releaseDate"`\>\> = `createDbOutsider`
+> `const` **create**: (`outsider`, `controller`) => `Promise`\<`Pick`\<[`Outsider`](../../../../../api-shared/types/outsider/type-aliases/Outsider.md), `"id"` \| `"name"` \| `"comment"` \| `"released"` \| `"releaseDate"` \| `"phone"` \| `"personalNumber"` \| `"idNumber"`\>\> = `createDbOutsider`
 
-Defined in: [ui/src/api-server/db-outsiders.ts:93](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/db-outsiders.ts#L93)
+Defined in: [ui/src/api-server/db-outsiders.ts:106](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/db-outsiders.ts#L106)
 
 ## Parameters
 
@@ -22,4 +22,4 @@ Defined in: [ui/src/api-server/db-outsiders.ts:93](https://github.com/Ramot-syst
 
 ## Returns
 
-`Promise`\<`Pick`\<[`Outsider`](../../../../../api-shared/types/outsider/type-aliases/Outsider.md), `"id"` \| `"name"` \| `"comment"` \| `"phone"` \| `"personalNumber"` \| `"idNumber"` \| `"releaseDate"`\>\>
+`Promise`\<`Pick`\<[`Outsider`](../../../../../api-shared/types/outsider/type-aliases/Outsider.md), `"id"` \| `"name"` \| `"comment"` \| `"released"` \| `"releaseDate"` \| `"phone"` \| `"personalNumber"` \| `"idNumber"`\>\>

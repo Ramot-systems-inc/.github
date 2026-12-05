@@ -8,7 +8,7 @@
 
 > **workingMsUpTo**(`start`, `point`, `windows`, `options?`): `number`
 
-Defined in: [ui/src/api-shared/interval-layout.ts:175](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/interval-layout.ts#L175)
+Defined in: [ui/src/api-shared/interval-layout.ts:175](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/interval-layout.ts#L175)
 
 Inverse of [layoutAroundWindows](layoutAroundWindows.md): how much *working* time a run
 starting at `start` has consumed by the time the clock reaches `point`.

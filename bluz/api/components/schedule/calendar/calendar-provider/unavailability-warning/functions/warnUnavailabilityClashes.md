@@ -8,7 +8,7 @@
 
 > **warnUnavailabilityClashes**(`saved`, `events`, `personName`): `void`
 
-Defined in: [ui/src/components/schedule/calendar/calendar-provider/unavailability-warning.ts:16](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/calendar-provider/unavailability-warning.ts#L16)
+Defined in: [ui/src/components/schedule/calendar/calendar-provider/unavailability-warning.ts:16](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/calendar/calendar-provider/unavailability-warning.ts#L16)
 
 Warns, one snackbar per person, when a save books someone in parallel to
 their own unavailability (אי זמינות) — or marks someone unavailable over

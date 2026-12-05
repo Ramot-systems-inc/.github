@@ -8,7 +8,7 @@
 
 > **CliHandoffCode** = `object`
 
-Defined in: [ui/src/api-shared/types/cli-handoff.ts:25](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/cli-handoff.ts#L25)
+Defined in: [ui/src/api-shared/types/cli-handoff.ts:25](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/cli-handoff.ts#L25)
 
 One outstanding CLI login handoff. `code` is the lookup key (opaque,
 crypto.randomBytes-derived — never the verification code shown on screen,
@@ -30,7 +30,7 @@ next TTL sweep (which runs on a ~60s cadence).
 
 > **code**: `string`
 
-Defined in: [ui/src/api-shared/types/cli-handoff.ts:26](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/cli-handoff.ts#L26)
+Defined in: [ui/src/api-shared/types/cli-handoff.ts:26](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/cli-handoff.ts#L26)
 
 ***
 
@@ -38,7 +38,7 @@ Defined in: [ui/src/api-shared/types/cli-handoff.ts:26](https://github.com/Ramot
 
 > **createdAt**: `Date`
 
-Defined in: [ui/src/api-shared/types/cli-handoff.ts:29](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/cli-handoff.ts#L29)
+Defined in: [ui/src/api-shared/types/cli-handoff.ts:29](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/cli-handoff.ts#L29)
 
 ***
 
@@ -46,7 +46,7 @@ Defined in: [ui/src/api-shared/types/cli-handoff.ts:29](https://github.com/Ramot
 
 > **sealedToken**: `string`
 
-Defined in: [ui/src/api-shared/types/cli-handoff.ts:27](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/cli-handoff.ts#L27)
+Defined in: [ui/src/api-shared/types/cli-handoff.ts:27](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/cli-handoff.ts#L27)
 
 ***
 
@@ -54,4 +54,4 @@ Defined in: [ui/src/api-shared/types/cli-handoff.ts:27](https://github.com/Ramot
 
 > **userId**: `string`
 
-Defined in: [ui/src/api-shared/types/cli-handoff.ts:28](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/cli-handoff.ts#L28)
+Defined in: [ui/src/api-shared/types/cli-handoff.ts:28](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/cli-handoff.ts#L28)

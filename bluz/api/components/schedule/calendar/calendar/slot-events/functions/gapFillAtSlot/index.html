@@ -958,6 +958,17 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#courses" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        courses?
+      
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -999,9 +1010,9 @@
 <p><a href="../../../../../../../">TypeDoc API</a> / <a href="../../">components/schedule/calendar/calendar/slot-events</a> / gapFillAtSlot</p>
 <h1 id="function-gapfillatslot">Function: gapFillAtSlot()<a class="headerlink" href="#function-gapfillatslot" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p><strong>gapFillAtSlot</strong>(<code>slot</code>, <code>gap</code>, <code>subjectId</code>): <code>Partial</code>\&lt;<a href="../../../../../../../api-shared/types/event/type-aliases/Event/"><code>Event</code></a>&gt;</p>
+<p><strong>gapFillAtSlot</strong>(<code>slot</code>, <code>gap</code>, <code>subjectId</code>, <code>courses?</code>): <code>Partial</code>\&lt;<a href="../../../../../../../api-shared/types/event/type-aliases/Event/"><code>Event</code></a>&gt;</p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/calendar/slot-events.ts#L41">ui/src/components/schedule/calendar/calendar/slot-events.ts:41</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/calendar/calendar/slot-events.ts#L43">ui/src/components/schedule/calendar/calendar/slot-events.ts:43</a></p>
 <p>A general ע"ע covering the empty run around the slot (see
 <code>emptyRunAround</code>), in the slot's room column.</p>
 <h2 id="parameters">Parameters<a class="headerlink" href="#parameters" title="Permanent link">&para;</a></h2>
@@ -1012,6 +1023,9 @@
 <h3 id="subjectid">subjectId<a class="headerlink" href="#subjectid" title="Permanent link">&para;</a></h3>
 <p><code>number</code></p>
 <p>The "כללי" Hive subject.</p>
+<h3 id="courses">courses?<a class="headerlink" href="#courses" title="Permanent link">&para;</a></h3>
+<p><code>string</code>[] = <code>[]</code></p>
+<p>The filtered course it is for (#1063); none without a filter.</p>
 <h2 id="returns">Returns<a class="headerlink" href="#returns" title="Permanent link">&para;</a></h2>
 <p><code>Partial</code>\&lt;<a href="../../../../../../../api-shared/types/event/type-aliases/Event/"><code>Event</code></a>&gt;</p>
 

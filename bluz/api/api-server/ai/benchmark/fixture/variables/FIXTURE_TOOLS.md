@@ -8,7 +8,7 @@
 
 > `const` **FIXTURE\_TOOLS**: [`AiTool`](../../../tools/types/type-aliases/AiTool.md)\<`any`\>[]
 
-Defined in: [ui/src/api-server/ai/benchmark/fixture.ts:513](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/ai/benchmark/fixture.ts#L513)
+Defined in: [ui/src/api-server/ai/benchmark/fixture.ts:513](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/ai/benchmark/fixture.ts#L513)
 
 The fixture's own tools. The run lays them over the production registry
 (see `benchmarkTools`), so the model sees every real tool; these only

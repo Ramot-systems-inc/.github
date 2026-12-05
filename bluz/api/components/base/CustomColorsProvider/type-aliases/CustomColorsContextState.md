@@ -8,7 +8,7 @@
 
 > **CustomColorsContextState** = `object`
 
-Defined in: [ui/src/components/base/CustomColorsProvider.tsx:27](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/CustomColorsProvider.tsx#L27)
+Defined in: [ui/src/components/base/CustomColorsProvider.tsx:27](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/CustomColorsProvider.tsx#L27)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/components/base/CustomColorsProvider.tsx:27](https://github.
 
 > **addCustomColor**: (`colorData`) => `Promise`\<`boolean`\>
 
-Defined in: [ui/src/components/base/CustomColorsProvider.tsx:35](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/CustomColorsProvider.tsx#L35)
+Defined in: [ui/src/components/base/CustomColorsProvider.tsx:35](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/CustomColorsProvider.tsx#L35)
 
 #### Parameters
 
@@ -34,7 +34,7 @@ Defined in: [ui/src/components/base/CustomColorsProvider.tsx:35](https://github.
 
 > **customColors**: [`CustomColor`](../../../../api-shared/types/custom-color/type-aliases/CustomColor.md)[]
 
-Defined in: [ui/src/components/base/CustomColorsProvider.tsx:29](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/CustomColorsProvider.tsx#L29)
+Defined in: [ui/src/components/base/CustomColorsProvider.tsx:29](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/CustomColorsProvider.tsx#L29)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [ui/src/components/base/CustomColorsProvider.tsx:29](https://github.
 
 > **default**: `boolean`
 
-Defined in: [ui/src/components/base/CustomColorsProvider.tsx:28](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/CustomColorsProvider.tsx#L28)
+Defined in: [ui/src/components/base/CustomColorsProvider.tsx:28](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/CustomColorsProvider.tsx#L28)
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [ui/src/components/base/CustomColorsProvider.tsx:28](https://github.
 
 > **deleteCustomColor**: (`colorId`) => `Promise`\<`boolean`\>
 
-Defined in: [ui/src/components/base/CustomColorsProvider.tsx:37](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/CustomColorsProvider.tsx#L37)
+Defined in: [ui/src/components/base/CustomColorsProvider.tsx:37](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/CustomColorsProvider.tsx#L37)
 
 #### Parameters
 
@@ -68,7 +68,7 @@ Defined in: [ui/src/components/base/CustomColorsProvider.tsx:37](https://github.
 
 > **getCustomColor**: (`id`) => [`CustomColor`](../../../../api-shared/types/custom-color/type-aliases/CustomColor.md) \| `null`
 
-Defined in: [ui/src/components/base/CustomColorsProvider.tsx:31](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/CustomColorsProvider.tsx#L31)
+Defined in: [ui/src/components/base/CustomColorsProvider.tsx:31](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/CustomColorsProvider.tsx#L31)
 
 #### Parameters
 
@@ -86,7 +86,7 @@ Defined in: [ui/src/components/base/CustomColorsProvider.tsx:31](https://github.
 
 > **isLoading**: `boolean`
 
-Defined in: [ui/src/components/base/CustomColorsProvider.tsx:30](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/CustomColorsProvider.tsx#L30)
+Defined in: [ui/src/components/base/CustomColorsProvider.tsx:30](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/CustomColorsProvider.tsx#L30)
 
 ***
 
@@ -94,7 +94,7 @@ Defined in: [ui/src/components/base/CustomColorsProvider.tsx:30](https://github.
 
 > **updateCustomColor**: (`color`) => `Promise`\<`boolean`\>
 
-Defined in: [ui/src/components/base/CustomColorsProvider.tsx:36](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/CustomColorsProvider.tsx#L36)
+Defined in: [ui/src/components/base/CustomColorsProvider.tsx:36](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/CustomColorsProvider.tsx#L36)
 
 #### Parameters
 

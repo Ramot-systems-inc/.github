@@ -8,7 +8,7 @@
 
 > **ChatExportMeta** = `object`
 
-Defined in: [ui/src/components/ai/chat-export.ts:17](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/ai/chat-export.ts#L17)
+Defined in: [ui/src/components/ai/chat-export.ts:17](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/ai/chat-export.ts#L17)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/components/ai/chat-export.ts:17](https://github.com/Ramot-sy
 
 > **exportedAt**: `Date`
 
-Defined in: [ui/src/components/ai/chat-export.ts:18](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/ai/chat-export.ts#L18)
+Defined in: [ui/src/components/ai/chat-export.ts:18](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/ai/chat-export.ts#L18)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [ui/src/components/ai/chat-export.ts:18](https://github.com/Ramot-sy
 
 > `optional` **model?**: `string`
 
-Defined in: [ui/src/components/ai/chat-export.ts:19](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/ai/chat-export.ts#L19)
+Defined in: [ui/src/components/ai/chat-export.ts:19](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/ai/chat-export.ts#L19)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [ui/src/components/ai/chat-export.ts:19](https://github.com/Ramot-sy
 
 > `optional` **reasoning?**: `object`[]
 
-Defined in: [ui/src/components/ai/chat-export.ts:21](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/ai/chat-export.ts#L21)
+Defined in: [ui/src/components/ai/chat-export.ts:21](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/ai/chat-export.ts#L21)
 
 Thinking/reasoning blocks, in order, for inclusion in export.
 

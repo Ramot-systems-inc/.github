@@ -8,7 +8,7 @@
 
 > `const` **EVENT\_FIELD\_LABELS**: `Record`\<`string`, `string`\>
 
-Defined in: [ui/src/api-shared/event-history.ts:130](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/event-history.ts#L130)
+Defined in: [ui/src/api-shared/event-history.ts:130](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/event-history.ts#L130)
 
 Hebrew labels for the event fields a change row can name. Shared by the
 history panel and the reload-conflicts dialog so a field is never called

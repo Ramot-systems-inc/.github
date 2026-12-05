@@ -8,7 +8,7 @@
 
 > **scrubStudentText**(`text`): `string`
 
-Defined in: [ui/src/api-shared/student-hidden-words.ts:52](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/student-hidden-words.ts#L52)
+Defined in: [ui/src/api-shared/student-hidden-words.ts:52](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/student-hidden-words.ts#L52)
 
 `text` with every hidden word removed, plus the brackets, separators and
 spaces that removal leaves behind: `מתמטיקה (מתקדמים)` → `מתמטיקה`.

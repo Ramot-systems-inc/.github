@@ -8,6 +8,6 @@
 
 > `const` **DRAFT\_QUERY\_PARAM**: `"draft"` = `"draft"`
 
-Defined in: [ui/src/components/schedule/calendar/calendar/use-draft-url.ts:10](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/calendar/use-draft-url.ts#L10)
+Defined in: [ui/src/components/schedule/calendar/calendar/use-draft-url.ts:10](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/calendar/calendar/use-draft-url.ts#L10)
 
 URL param naming a shared draft to show on open (`/?date=…&draft=<id>`).

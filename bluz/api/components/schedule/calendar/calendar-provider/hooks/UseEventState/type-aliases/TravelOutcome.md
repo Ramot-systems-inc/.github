@@ -8,7 +8,7 @@
 
 > **TravelOutcome** = `"applied"` \| `"conflict"` \| `"empty"`
 
-Defined in: [ui/src/components/schedule/calendar/calendar-provider/hooks/UseEventState.ts:272](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/calendar-provider/hooks/UseEventState.ts#L272)
+Defined in: [ui/src/components/schedule/calendar/calendar-provider/hooks/UseEventState.ts:272](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/calendar/calendar-provider/hooks/UseEventState.ts#L272)
 
 What one undo/redo did: `empty` when there was no step to take, `conflict`
 when every event in it had since been changed by someone else (so the step

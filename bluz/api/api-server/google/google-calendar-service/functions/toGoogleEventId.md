@@ -8,7 +8,7 @@
 
 > **toGoogleEventId**(`bluzEventId`): `string`
 
-Defined in: [ui/src/api-server/google/google-calendar-service.ts:280](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-server/google/google-calendar-service.ts#L280)
+Defined in: [ui/src/api-server/google/google-calendar-service.ts:280](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/google/google-calendar-service.ts#L280)
 
 Deterministic, idempotent Google event id derived from the Bluz event id.
 Bluz ids are mostly UUIDs / Mongo ObjectIds, so stripping dashes leaves

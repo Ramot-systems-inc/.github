@@ -8,7 +8,7 @@
 
 > **TrackedLock** = `object`
 
-Defined in: [ui/src/components/schedule/calendar/calendar-provider/lock-state.ts:40](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/calendar-provider/lock-state.ts#L40)
+Defined in: [ui/src/components/schedule/calendar/calendar-provider/lock-state.ts:40](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/calendar/calendar-provider/lock-state.ts#L40)
 
 A received lock paired with the local clock time at which it expires.
 
@@ -18,7 +18,7 @@ A received lock paired with the local clock time at which it expires.
 
 > **expiresAt**: `number`
 
-Defined in: [ui/src/components/schedule/calendar/calendar-provider/lock-state.ts:42](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/calendar-provider/lock-state.ts#L42)
+Defined in: [ui/src/components/schedule/calendar/calendar-provider/lock-state.ts:42](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/calendar/calendar-provider/lock-state.ts#L42)
 
 ***
 
@@ -26,4 +26,4 @@ Defined in: [ui/src/components/schedule/calendar/calendar-provider/lock-state.ts
 
 > **lock**: [`EventLockMessage`](../../../../../../api-shared/types/type-aliases/EventLockMessage.md)
 
-Defined in: [ui/src/components/schedule/calendar/calendar-provider/lock-state.ts:41](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/calendar-provider/lock-state.ts#L41)
+Defined in: [ui/src/components/schedule/calendar/calendar-provider/lock-state.ts:41](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/calendar/calendar-provider/lock-state.ts#L41)

@@ -8,7 +8,7 @@
 
 > **InstructorHours** = `object`
 
-Defined in: [ui/src/components/schedule/calendar/calendar/instructor-hours.ts:6](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/calendar/instructor-hours.ts#L6)
+Defined in: [ui/src/components/schedule/calendar/calendar/instructor-hours.ts:6](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/calendar/calendar/instructor-hours.ts#L6)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/components/schedule/calendar/calendar/instructor-hours.ts:6]
 
 > **earlyDays**: `number`
 
-Defined in: [ui/src/components/schedule/calendar/calendar/instructor-hours.ts:17](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/calendar/instructor-hours.ts#L17)
+Defined in: [ui/src/components/schedule/calendar/calendar/instructor-hours.ts:17](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/calendar/calendar/instructor-hours.ts#L17)
 
 Days (Israel time) whose first teaching starts before the early cutoff.
 
@@ -26,7 +26,7 @@ Days (Israel time) whose first teaching starts before the early cutoff.
 
 > **instructingEvents**: `number`
 
-Defined in: [ui/src/components/schedule/calendar/calendar/instructor-hours.ts:14](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/calendar/instructor-hours.ts#L14)
+Defined in: [ui/src/components/schedule/calendar/calendar/instructor-hours.ts:14](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/calendar/calendar/instructor-hours.ts#L14)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [ui/src/components/schedule/calendar/calendar/instructor-hours.ts:14
 
 > **instructingMinutes**: `number`
 
-Defined in: [ui/src/components/schedule/calendar/calendar/instructor-hours.ts:9](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/calendar/instructor-hours.ts#L9)
+Defined in: [ui/src/components/schedule/calendar/calendar/instructor-hours.ts:9](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/calendar/calendar/instructor-hours.ts#L9)
 
 Instructing minutes, minus any time they lecture at the same moment.
 
@@ -44,7 +44,7 @@ Instructing minutes, minus any time they lecture at the same moment.
 
 > **instructorId**: `number`
 
-Defined in: [ui/src/components/schedule/calendar/calendar/instructor-hours.ts:7](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/calendar/instructor-hours.ts#L7)
+Defined in: [ui/src/components/schedule/calendar/calendar/instructor-hours.ts:7](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/calendar/calendar/instructor-hours.ts#L7)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [ui/src/components/schedule/calendar/calendar/instructor-hours.ts:7]
 
 > **lecturingEvents**: `number`
 
-Defined in: [ui/src/components/schedule/calendar/calendar/instructor-hours.ts:15](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/calendar/instructor-hours.ts#L15)
+Defined in: [ui/src/components/schedule/calendar/calendar/instructor-hours.ts:15](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/calendar/calendar/instructor-hours.ts#L15)
 
 ***
 
@@ -60,7 +60,7 @@ Defined in: [ui/src/components/schedule/calendar/calendar/instructor-hours.ts:15
 
 > **lecturingMinutes**: `number`
 
-Defined in: [ui/src/components/schedule/calendar/calendar/instructor-hours.ts:11](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/calendar/instructor-hours.ts#L11)
+Defined in: [ui/src/components/schedule/calendar/calendar/instructor-hours.ts:11](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/calendar/calendar/instructor-hours.ts#L11)
 
 Lecturing minutes (in `lecturers`: lectures, workshops).
 
@@ -70,6 +70,6 @@ Lecturing minutes (in `lecturers`: lectures, workshops).
 
 > **minutes**: `number`
 
-Defined in: [ui/src/components/schedule/calendar/calendar/instructor-hours.ts:13](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/calendar/instructor-hours.ts#L13)
+Defined in: [ui/src/components/schedule/calendar/calendar/instructor-hours.ts:13](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/calendar/calendar/instructor-hours.ts#L13)
 
 Both together; no moment counts twice.

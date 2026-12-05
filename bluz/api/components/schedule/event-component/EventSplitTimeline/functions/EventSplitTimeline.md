@@ -8,7 +8,7 @@
 
 > **EventSplitTimeline**(`activePiece`): `Element`
 
-Defined in: [ui/src/components/schedule/event-component/EventSplitTimeline.tsx:79](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/event-component/EventSplitTimeline.tsx#L79)
+Defined in: [ui/src/components/schedule/event-component/EventSplitTimeline.tsx:79](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/event-component/EventSplitTimeline.tsx#L79)
 
 The tooltip's itinerary for an event split across breaks. Time flows top to
 bottom like the day view it came from: a solid rail for each working piece,

@@ -959,10 +959,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#gap" class="md-nav__link">
+  <a href="#gaps" class="md-nav__link">
     <span class="md-ellipsis">
       
-        gap
+        gaps
       
     </span>
   </a>
@@ -1010,11 +1010,12 @@
 <p><a href="../../../../../../../">TypeDoc API</a> / <a href="../../">components/schedule/calendar/calendar/slot-context-menu</a> / OpenSlotContextMenu</p>
 <h1 id="type-alias-openslotcontextmenu">Type Alias: OpenSlotContextMenu<a class="headerlink" href="#type-alias-openslotcontextmenu" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p><strong>OpenSlotContextMenu</strong> = (<code>slot</code>, <code>clientX</code>, <code>clientY</code>, <code>gap</code>) =&gt; <code>void</code></p>
+<p><strong>OpenSlotContextMenu</strong> = (<code>slot</code>, <code>clientX</code>, <code>clientY</code>, <code>gaps</code>) =&gt; <code>void</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/calendar/slot-context-menu.tsx#L13">ui/src/components/schedule/calendar/calendar/slot-context-menu.tsx:13</a></p>
-<p>Right-click on an empty grid slot, in viewport coordinates (#859). <code>gap</code> is
-the empty run around the slot in its column, null when the slot is covered.</p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/calendar/calendar/slot-context-menu.tsx#L14">ui/src/components/schedule/calendar/calendar/slot-context-menu.tsx:14</a></p>
+<p>Right-click on an empty grid slot, in viewport coordinates (#859). <code>gaps</code>
+are the ע"ע runs to fill around the slot: one per filtered course, or one
+course-less run without a course filter; empty when the slot is covered.</p>
 <h2 id="parameters">Parameters<a class="headerlink" href="#parameters" title="Permanent link">&para;</a></h2>
 <h3 id="slot">slot<a class="headerlink" href="#slot" title="Permanent link">&para;</a></h3>
 <p><a href="../../../paste/type-aliases/PasteSlot/"><code>PasteSlot</code></a></p>
@@ -1022,8 +1023,8 @@ the empty run around the slot in its column, null when the slot is covered.</p>
 <p><code>number</code></p>
 <h3 id="clienty">clientY<a class="headerlink" href="#clienty" title="Permanent link">&para;</a></h3>
 <p><code>number</code></p>
-<h3 id="gap">gap<a class="headerlink" href="#gap" title="Permanent link">&para;</a></h3>
-<p><a href="../../../../../../../api-shared/interval-layout/type-aliases/Interval/"><code>Interval</code></a> | <code>null</code></p>
+<h3 id="gaps">gaps<a class="headerlink" href="#gaps" title="Permanent link">&para;</a></h3>
+<p><a href="../../../bucket-fill/type-aliases/SlotGap/"><code>SlotGap</code></a>[]</p>
 <h2 id="returns">Returns<a class="headerlink" href="#returns" title="Permanent link">&para;</a></h2>
 <p><code>void</code></p>
 

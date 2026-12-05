@@ -8,7 +8,7 @@
 
 > `const` **PUT**: (`request`, `context?`) => `Promise`\<`Response`\>
 
-Defined in: [ui/src/app/api/week-templates/\[id\]/route.ts:77](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/app/api/week-templates/[id]/route.ts#L77)
+Defined in: [ui/src/app/api/week-templates/\[id\]/route.ts:77](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/app/api/week-templates/[id]/route.ts#L77)
 
 PUT /api/week-templates/[id] — replace the template's events with an edited
 week. Course names are taken from the current iteration.

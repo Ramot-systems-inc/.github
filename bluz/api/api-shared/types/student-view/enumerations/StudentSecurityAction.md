@@ -6,7 +6,7 @@
 
 # Enumeration: StudentSecurityAction
 
-Defined in: [ui/src/api-shared/types/student-view.ts:148](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/student-view.ts#L148)
+Defined in: [ui/src/api-shared/types/student-view.ts:155](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/student-view.ts#L155)
 
 Suspected malicious attempts recorded against a student's daily time record.
 Each value names *what* was tried; the specifics ride in `detail`.
@@ -17,7 +17,7 @@ Each value names *what* was tried; the specifics ride in `detail`.
 
 > **CLOCK\_TAMPERING**: `"clock-tampering"`
 
-Defined in: [ui/src/api-shared/types/student-view.ts:172](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/student-view.ts#L172)
+Defined in: [ui/src/api-shared/types/student-view.ts:179](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/student-view.ts#L179)
 
 The board's device clock is more than [MAX\_STUDENT\_CLOCK\_SKEW\_MS](../variables/MAX_STUDENT_CLOCK_SKEW_MS.md)
 off the server's (or the clock header is not a timestamp): a student
@@ -25,11 +25,21 @@ winding the clock to reach another day.
 
 ***
 
+### DEVTOOLS\_OPENED
+
+> **DEVTOOLS\_OPENED**: `"devtools-opened"`
+
+Defined in: [ui/src/api-shared/types/student-view.ts:194](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/student-view.ts#L194)
+
+Browser DevTools opened on the student board (best-effort, client-side).
+
+***
+
 ### ENGAGEMENT\_TAMPERING
 
 > **ENGAGEMENT\_TAMPERING**: `"engagement-tampering"`
 
-Defined in: [ui/src/api-shared/types/student-view.ts:156](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/student-view.ts#L156)
+Defined in: [ui/src/api-shared/types/student-view.ts:163](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/student-view.ts#L163)
 
 A malformed engagement report — a body the board cannot produce.
 
@@ -39,7 +49,7 @@ A malformed engagement report — a body the board cannot produce.
 
 > **FORGED\_SESSION\_TOKEN**: `"forged-session-token"`
 
-Defined in: [ui/src/api-shared/types/student-view.ts:158](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/student-view.ts#L158)
+Defined in: [ui/src/api-shared/types/student-view.ts:165](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/student-view.ts#L165)
 
 A session cookie that fails decryption: forged or altered, not merely expired.
 
@@ -49,7 +59,7 @@ A session cookie that fails decryption: forged or altered, not merely expired.
 
 > **FUTURE\_DATE\_PROBE**: `"future-date-probe"`
 
-Defined in: [ui/src/api-shared/types/student-view.ts:178](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/student-view.ts#L178)
+Defined in: [ui/src/api-shared/types/student-view.ts:185](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/student-view.ts#L185)
 
 A page or API request whose `?date=` lies more than
 [FUTURE\_DATE\_PROBE\_MS](../variables/FUTURE_DATE_PROBE_MS.md) ahead: reaching for a schedule that is
@@ -61,7 +71,7 @@ not out yet. Seen in `proxy.ts`, so pages count, not only APIs.
 
 > **HEADER\_TAMPERING**: `"header-tampering"`
 
-Defined in: [ui/src/api-shared/types/student-view.ts:166](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/student-view.ts#L166)
+Defined in: [ui/src/api-shared/types/student-view.ts:173](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/student-view.ts#L173)
 
 Headers a browser never sends — Next.js internals, verb/path overrides,
 spoofed client addresses. nginx strips them and names them in
@@ -73,9 +83,20 @@ spoofed client addresses. nginx strips them and names them in
 
 > **INVALID\_ACCESS\_TOKEN**: `"invalid-access-token"`
 
-Defined in: [ui/src/api-shared/types/student-view.ts:160](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/student-view.ts#L160)
+Defined in: [ui/src/api-shared/types/student-view.ts:167](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/student-view.ts#L167)
 
 A bearer token that is not a live Bluz access token.
+
+***
+
+### NON\_BROWSER\_CLIENT
+
+> **NON\_BROWSER\_CLIENT**: `"non-browser-client"`
+
+Defined in: [ui/src/api-shared/types/student-view.ts:199](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/student-view.ts#L199)
+
+A request whose User-Agent is empty or not a normal browser (`curl`,
+`python-requests`, `httpx`, …). Spoofable, so a signal, not proof.
 
 ***
 
@@ -83,7 +104,7 @@ A bearer token that is not a live Bluz access token.
 
 > **PARAM\_TAMPERING**: `"param-tampering"`
 
-Defined in: [ui/src/api-shared/types/student-view.ts:154](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/student-view.ts#L154)
+Defined in: [ui/src/api-shared/types/student-view.ts:161](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/student-view.ts#L161)
 
 A Hanich session sent query parameters the board never sends (`?date=`, `?it=`, …).
 
@@ -93,9 +114,30 @@ A Hanich session sent query parameters the board never sends (`?date=`, `?it=`, 
 
 > **STAFF\_API\_PROBE**: `"staff-api-probe"`
 
-Defined in: [ui/src/api-shared/types/student-view.ts:150](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/student-view.ts#L150)
+Defined in: [ui/src/api-shared/types/student-view.ts:157](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/student-view.ts#L157)
 
 A Hanich session called a staff-only API.
+
+***
+
+### UNAUTHORIZED\_PROBE
+
+> **UNAUTHORIZED\_PROBE**: `"unauthorized-probe"`
+
+Defined in: [ui/src/api-shared/types/student-view.ts:192](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/student-view.ts#L192)
+
+A protected API called with no session at all, or a tier refused at the proxy.
+
+***
+
+### UNKNOWN\_PAGE
+
+> **UNKNOWN\_PAGE**: `"unknown-page"`
+
+Defined in: [ui/src/api-shared/types/student-view.ts:190](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/student-view.ts#L190)
+
+A non-API page that does not exist (`/teacher-view`): guessing at staff
+pages. Logged from `not-found.tsx`; the student still sees the plain 404.
 
 ***
 
@@ -103,6 +145,6 @@ A Hanich session called a staff-only API.
 
 > **UNKNOWN\_ROUTE**: `"unknown-route"`
 
-Defined in: [ui/src/api-shared/types/student-view.ts:152](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/student-view.ts#L152)
+Defined in: [ui/src/api-shared/types/student-view.ts:159](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/student-view.ts#L159)
 
 A Hanich session requested an API path that does not exist (dir-busting).

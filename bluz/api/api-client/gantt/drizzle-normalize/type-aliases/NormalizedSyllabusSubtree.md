@@ -8,7 +8,7 @@
 
 > **NormalizedSyllabusSubtree** = `object`
 
-Defined in: [ui/src/api-client/gantt/drizzle-normalize.ts:52](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-client/gantt/drizzle-normalize.ts#L52)
+Defined in: [ui/src/api-client/gantt/drizzle-normalize.ts:52](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-client/gantt/drizzle-normalize.ts#L52)
 
 Normalized store slices for a single syllabus and its module/event subtree.
 Reused both by full-curriculum normalization and by the link flow (#320),
@@ -21,7 +21,7 @@ events into the store — not just the bare syllabus record.
 
 > **events**: ([`ModuleEventDocument`](../../module-event/type-aliases/ModuleEventDocument.md) & `object`)[]
 
-Defined in: [ui/src/api-client/gantt/drizzle-normalize.ts:55](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-client/gantt/drizzle-normalize.ts#L55)
+Defined in: [ui/src/api-client/gantt/drizzle-normalize.ts:55](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-client/gantt/drizzle-normalize.ts#L55)
 
 ***
 
@@ -29,7 +29,7 @@ Defined in: [ui/src/api-client/gantt/drizzle-normalize.ts:55](https://github.com
 
 > **modules**: ([`ModuleDocument`](../../module/type-aliases/ModuleDocument.md) & `object`)[]
 
-Defined in: [ui/src/api-client/gantt/drizzle-normalize.ts:54](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-client/gantt/drizzle-normalize.ts#L54)
+Defined in: [ui/src/api-client/gantt/drizzle-normalize.ts:54](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-client/gantt/drizzle-normalize.ts#L54)
 
 ***
 
@@ -37,7 +37,7 @@ Defined in: [ui/src/api-client/gantt/drizzle-normalize.ts:54](https://github.com
 
 > **syllabus**: [`SyllabusDocument`](../../syllabus/type-aliases/SyllabusDocument.md) & `object`
 
-Defined in: [ui/src/api-client/gantt/drizzle-normalize.ts:53](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-client/gantt/drizzle-normalize.ts#L53)
+Defined in: [ui/src/api-client/gantt/drizzle-normalize.ts:53](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-client/gantt/drizzle-normalize.ts#L53)
 
 #### Type Declaration
 

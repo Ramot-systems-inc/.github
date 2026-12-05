@@ -8,7 +8,7 @@
 
 > **NotesField**(`__namedParameters`): `Element`
 
-Defined in: [ui/src/components/schedule/event-dialog/EventPrimaryDetails.tsx:101](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/event-dialog/EventPrimaryDetails.tsx#L101)
+Defined in: [ui/src/components/schedule/event-dialog/EventPrimaryDetails.tsx:101](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/event-dialog/EventPrimaryDetails.tsx#L101)
 
 The notes field with its typewriter placeholder. Split out so the
 animation's ~15 state updates a second re-render only this field, not the

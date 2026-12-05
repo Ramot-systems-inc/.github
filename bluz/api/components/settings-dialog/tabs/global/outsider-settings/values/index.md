@@ -13,10 +13,10 @@
 ## Variables
 
 - [EMPTY\_OUTSIDER\_VALUES](variables/EMPTY_OUTSIDER_VALUES.md)
+- [isPhoneValid](variables/isPhoneValid.md)
 
 ## Functions
 
-- [isPhoneValid](functions/isPhoneValid.md)
 - [outsiderToValues](functions/outsiderToValues.md)
 - [outsiderValuesToPayload](functions/outsiderValuesToPayload.md)
 - [validateOutsider](functions/validateOutsider.md)

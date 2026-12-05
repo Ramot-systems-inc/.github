@@ -1343,7 +1343,7 @@
 <blockquote>
 <p><strong>BasicGantOperations</strong>\&lt;<code>TEntity</code>, <code>TCreatePayload</code>&gt; = <code>object</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/gantt/api-layer.ts#L37">ui/src/api-shared/types/gantt/api-layer.ts:37</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/gantt/api-layer.ts#L37">ui/src/api-shared/types/gantt/api-layer.ts:37</a></p>
 <p>The DB-facing operations a Gantt entity must provide for the generic
 collection/item route builders. Declared here so <code>api-server</code> can implement
 it without importing from the route layer that consumes it.</p>
@@ -1357,7 +1357,7 @@ it without importing from the route layer that consumes it.</p>
 <blockquote>
 <p><strong>createNewItem</strong>: (<code>payload</code>) =&gt; <code>Promise</code>\&lt;<a href="../ApiT/"><code>ApiT</code></a>\&lt;<code>TEntity</code>&gt; | <code>TEntity</code>&gt;</p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/gantt/api-layer.ts#L49">ui/src/api-shared/types/gantt/api-layer.ts:49</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/gantt/api-layer.ts#L49">ui/src/api-shared/types/gantt/api-layer.ts:49</a></p>
 <h4 id="parameters">Parameters<a class="headerlink" href="#parameters" title="Permanent link">&para;</a></h4>
 <h5 id="payload">payload<a class="headerlink" href="#payload" title="Permanent link">&para;</a></h5>
 <p><code>TCreatePayload</code></p>
@@ -1368,7 +1368,7 @@ it without importing from the route layer that consumes it.</p>
 <blockquote>
 <p><strong>deleteItem</strong>: (<code>id</code>) =&gt; <code>Promise</code>\&lt;<code>void</code>&gt;</p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/gantt/api-layer.ts#L56">ui/src/api-shared/types/gantt/api-layer.ts:56</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/gantt/api-layer.ts#L56">ui/src/api-shared/types/gantt/api-layer.ts:56</a></p>
 <h4 id="parameters_1">Parameters<a class="headerlink" href="#parameters_1" title="Permanent link">&para;</a></h4>
 <h5 id="id">id<a class="headerlink" href="#id" title="Permanent link">&para;</a></h5>
 <p><code>TEntity</code>[<code>"id"</code>]</p>
@@ -1379,7 +1379,7 @@ it without importing from the route layer that consumes it.</p>
 <blockquote>
 <p><strong>getItem</strong>: (<code>id</code>) =&gt; <code>Promise</code>\&lt;<code>any</code>&gt;</p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/gantt/api-layer.ts#L48">ui/src/api-shared/types/gantt/api-layer.ts:48</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/gantt/api-layer.ts#L48">ui/src/api-shared/types/gantt/api-layer.ts:48</a></p>
 <h4 id="parameters_2">Parameters<a class="headerlink" href="#parameters_2" title="Permanent link">&para;</a></h4>
 <h5 id="id_1">id<a class="headerlink" href="#id_1" title="Permanent link">&para;</a></h5>
 <p><code>TEntity</code>[<code>"id"</code>]</p>
@@ -1390,7 +1390,7 @@ it without importing from the route layer that consumes it.</p>
 <blockquote>
 <p><strong>getMultipleItems</strong>: (<code>ids</code>) =&gt; <code>Promise</code>\&lt;<code>TEntity</code>[]&gt;</p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/gantt/api-layer.ts#L47">ui/src/api-shared/types/gantt/api-layer.ts:47</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/gantt/api-layer.ts#L47">ui/src/api-shared/types/gantt/api-layer.ts:47</a></p>
 <h4 id="parameters_3">Parameters<a class="headerlink" href="#parameters_3" title="Permanent link">&para;</a></h4>
 <h5 id="ids">ids<a class="headerlink" href="#ids" title="Permanent link">&para;</a></h5>
 <p><code>string</code>[]</p>
@@ -1401,7 +1401,7 @@ it without importing from the route layer that consumes it.</p>
 <blockquote>
 <p><strong>listItems</strong>: (<code>withParents?</code>) =&gt; <code>Promise</code>\&lt;<code>Record</code>\&lt;<code>TEntity</code>[<code>"id"</code>], { <code>title</code>: <code>TEntity</code>[<code>"title"</code>]; }&gt; | <code>Record</code>\&lt;<code>TEntity</code>[<code>"id"</code>], <code>TEntity</code>[<code>"title"</code>]&gt;&gt;</p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/gantt/api-layer.ts#L41">ui/src/api-shared/types/gantt/api-layer.ts:41</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/gantt/api-layer.ts#L41">ui/src/api-shared/types/gantt/api-layer.ts:41</a></p>
 <h4 id="parameters_4">Parameters<a class="headerlink" href="#parameters_4" title="Permanent link">&para;</a></h4>
 <h5 id="withparents">withParents?<a class="headerlink" href="#withparents" title="Permanent link">&para;</a></h5>
 <p><code>boolean</code></p>
@@ -1412,7 +1412,7 @@ it without importing from the route layer that consumes it.</p>
 <blockquote>
 <p><strong>updateItem</strong>: (<code>id</code>, <code>updates</code>) =&gt; <code>Promise</code>\&lt;<code>TEntity</code>&gt;</p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/types/gantt/api-layer.ts#L52">ui/src/api-shared/types/gantt/api-layer.ts:52</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/gantt/api-layer.ts#L52">ui/src/api-shared/types/gantt/api-layer.ts:52</a></p>
 <h4 id="parameters_5">Parameters<a class="headerlink" href="#parameters_5" title="Permanent link">&para;</a></h4>
 <h5 id="id_2">id<a class="headerlink" href="#id_2" title="Permanent link">&para;</a></h5>
 <p><code>TEntity</code>[<code>"id"</code>]</p>

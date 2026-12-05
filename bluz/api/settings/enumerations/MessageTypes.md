@@ -6,7 +6,7 @@
 
 # Enumeration: MessageTypes
 
-Defined in: [session-server/session-common.ts:31](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/session-server/session-common.ts#L31)
+Defined in: [session-server/session-common.ts:31](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/session-server/session-common.ts#L31)
 
 Bluz's complete wire vocabulary. The first four values mirror
 CoreMessageTypes from @ramot-systems-inc/session-ws (handled by the server core);
@@ -22,7 +22,7 @@ rather than a wire mismatch discovered at runtime (#540 item 8).
 
 > **COURSES\_UPDATE**: `"cu"`
 
-Defined in: [session-server/session-common.ts:40](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/session-server/session-common.ts#L40)
+Defined in: [session-server/session-common.ts:40](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/session-server/session-common.ts#L40)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [session-server/session-common.ts:40](https://github.com/Ramot-syste
 
 > **CURRENT\_ITERATION\_CHANGED**: `"cic"`
 
-Defined in: [session-server/session-common.ts:53](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/session-server/session-common.ts#L53)
+Defined in: [session-server/session-common.ts:53](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/session-server/session-common.ts#L53)
 
 The current iteration changed (Settings → Iterations → "make current").
 Every per-iteration collection provider resolves its data against
@@ -45,7 +45,7 @@ iteration that just stopped being current.
 
 > **CUSTOM\_COLORS\_UPDATE**: `"ccu"`
 
-Defined in: [session-server/session-common.ts:43](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/session-server/session-common.ts#L43)
+Defined in: [session-server/session-common.ts:43](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/session-server/session-common.ts#L43)
 
 ***
 
@@ -53,7 +53,7 @@ Defined in: [session-server/session-common.ts:43](https://github.com/Ramot-syste
 
 > **DEREGISTER\_SYNC\_PROVIDER**: `"deregister-sync-provider"`
 
-Defined in: [session-server/session-common.ts:35](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/session-server/session-common.ts#L35)
+Defined in: [session-server/session-common.ts:35](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/session-server/session-common.ts#L35)
 
 ***
 
@@ -61,7 +61,7 @@ Defined in: [session-server/session-common.ts:35](https://github.com/Ramot-syste
 
 > **EVENT\_ADDED\_OR\_REMOVED**: `"ear"`
 
-Defined in: [session-server/session-common.ts:37](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/session-server/session-common.ts#L37)
+Defined in: [session-server/session-common.ts:37](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/session-server/session-common.ts#L37)
 
 ***
 
@@ -69,7 +69,7 @@ Defined in: [session-server/session-common.ts:37](https://github.com/Ramot-syste
 
 > **EVENT\_DATA\_UPDATE**: `"edu"`
 
-Defined in: [session-server/session-common.ts:36](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/session-server/session-common.ts#L36)
+Defined in: [session-server/session-common.ts:36](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/session-server/session-common.ts#L36)
 
 ***
 
@@ -77,7 +77,7 @@ Defined in: [session-server/session-common.ts:36](https://github.com/Ramot-syste
 
 > **EVENT\_LOCK**: `"el"`
 
-Defined in: [session-server/session-common.ts:56](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/session-server/session-common.ts#L56)
+Defined in: [session-server/session-common.ts:56](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/session-server/session-common.ts#L56)
 
 ***
 
@@ -85,7 +85,7 @@ Defined in: [session-server/session-common.ts:56](https://github.com/Ramot-syste
 
 > **EVENT\_UNLOCK**: `"eu"`
 
-Defined in: [session-server/session-common.ts:57](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/session-server/session-common.ts#L57)
+Defined in: [session-server/session-common.ts:57](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/session-server/session-common.ts#L57)
 
 ***
 
@@ -93,7 +93,7 @@ Defined in: [session-server/session-common.ts:57](https://github.com/Ramot-syste
 
 > **OUTSIDERS\_UPDATE**: `"ou"`
 
-Defined in: [session-server/session-common.ts:42](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/session-server/session-common.ts#L42)
+Defined in: [session-server/session-common.ts:42](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/session-server/session-common.ts#L42)
 
 ***
 
@@ -101,7 +101,7 @@ Defined in: [session-server/session-common.ts:42](https://github.com/Ramot-syste
 
 > **REGISTER\_SESSION**: `"register-session"`
 
-Defined in: [session-server/session-common.ts:32](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/session-server/session-common.ts#L32)
+Defined in: [session-server/session-common.ts:32](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/session-server/session-common.ts#L32)
 
 ***
 
@@ -109,7 +109,7 @@ Defined in: [session-server/session-common.ts:32](https://github.com/Ramot-syste
 
 > **REGISTER\_SYNC\_PROVIDER**: `"register-sync-provider"`
 
-Defined in: [session-server/session-common.ts:33](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/session-server/session-common.ts#L33)
+Defined in: [session-server/session-common.ts:33](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/session-server/session-common.ts#L33)
 
 ***
 
@@ -117,7 +117,7 @@ Defined in: [session-server/session-common.ts:33](https://github.com/Ramot-syste
 
 > **ROOMS\_UPDATE**: `"ru"`
 
-Defined in: [session-server/session-common.ts:41](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/session-server/session-common.ts#L41)
+Defined in: [session-server/session-common.ts:41](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/session-server/session-common.ts#L41)
 
 ***
 
@@ -125,7 +125,7 @@ Defined in: [session-server/session-common.ts:41](https://github.com/Ramot-syste
 
 > **SETTINGS\_UPDATE**: `"su"`
 
-Defined in: [session-server/session-common.ts:39](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/session-server/session-common.ts#L39)
+Defined in: [session-server/session-common.ts:39](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/session-server/session-common.ts#L39)
 
 ***
 
@@ -133,7 +133,7 @@ Defined in: [session-server/session-common.ts:39](https://github.com/Ramot-syste
 
 > **STUDENT\_REFRESH**: `"srf"`
 
-Defined in: [session-server/session-common.ts:63](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/session-server/session-common.ts#L63)
+Defined in: [session-server/session-common.ts:63](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/session-server/session-common.ts#L63)
 
 Content-free "something changed, refetch" ping for student sockets
 (#656). Carries no data by construction — see `STUDENT_SYNC_ID`.
@@ -144,7 +144,7 @@ Content-free "something changed, refetch" ping for student sockets
 
 > **STUDENT\_RELOAD**: `"srl"`
 
-Defined in: [session-server/session-common.ts:70](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/session-server/session-common.ts#L70)
+Defined in: [session-server/session-common.ts:70](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/session-server/session-common.ts#L70)
 
 Staff "push update": every student board does a full page reload, so a
 new deploy or a stuck client is picked up without anyone touching the
@@ -156,4 +156,4 @@ screen. Content-free, same channel as `STUDENT_REFRESH`.
 
 > **SYNC\_OBJECT\_UPDATE**: `"sync-object-update"`
 
-Defined in: [session-server/session-common.ts:34](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/session-server/session-common.ts#L34)
+Defined in: [session-server/session-common.ts:34](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/session-server/session-common.ts#L34)

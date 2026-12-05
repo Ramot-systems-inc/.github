@@ -8,7 +8,7 @@
 
 > **CutPlanMappingInput** = `object`
 
-Defined in: [ui/src/api-shared/gantt/cut-planner.ts:105](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/gantt/cut-planner.ts#L105)
+Defined in: [ui/src/api-shared/gantt/cut-planner.ts:105](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/gantt/cut-planner.ts#L105)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/api-shared/gantt/cut-planner.ts:105](https://github.com/Ramo
 
 > **allottedMinutes**: `number`
 
-Defined in: [ui/src/api-shared/gantt/cut-planner.ts:110](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/gantt/cut-planner.ts#L110)
+Defined in: [ui/src/api-shared/gantt/cut-planner.ts:110](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/gantt/cut-planner.ts#L110)
 
 Minutes the event takes on this day; 0 leaves it out of the cut.
 
@@ -26,7 +26,7 @@ Minutes the event takes on this day; 0 leaves it out of the cut.
 
 > **dayId**: `string`
 
-Defined in: [ui/src/api-shared/gantt/cut-planner.ts:107](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/gantt/cut-planner.ts#L107)
+Defined in: [ui/src/api-shared/gantt/cut-planner.ts:107](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/gantt/cut-planner.ts#L107)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [ui/src/api-shared/gantt/cut-planner.ts:107](https://github.com/Ramo
 
 > **eventId**: `string`
 
-Defined in: [ui/src/api-shared/gantt/cut-planner.ts:106](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/gantt/cut-planner.ts#L106)
+Defined in: [ui/src/api-shared/gantt/cut-planner.ts:106](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/gantt/cut-planner.ts#L106)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [ui/src/api-shared/gantt/cut-planner.ts:106](https://github.com/Ramo
 
 > **sortOrder**: `number`
 
-Defined in: [ui/src/api-shared/gantt/cut-planner.ts:108](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/gantt/cut-planner.ts#L108)
+Defined in: [ui/src/api-shared/gantt/cut-planner.ts:108](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/gantt/cut-planner.ts#L108)
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [ui/src/api-shared/gantt/cut-planner.ts:108](https://github.com/Ramo
 
 > `optional` **weekOnly?**: `boolean`
 
-Defined in: [ui/src/api-shared/gantt/cut-planner.ts:115](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/api-shared/gantt/cut-planner.ts#L115)
+Defined in: [ui/src/api-shared/gantt/cut-planner.ts:115](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/gantt/cut-planner.ts#L115)
 
 Placed for the week, not this exact day (#964). A week whose mappings are
 all week-only is cut onto the weekend window instead of its weekdays.

@@ -18,5 +18,6 @@
 ## Functions
 
 - [currentRequestIp](functions/currentRequestIp.md)
+- [currentRequestUserAgent](functions/currentRequestUserAgent.md)
 - [recordStudentSecurityEvent](functions/recordStudentSecurityEvent.md)
 - [setStudentSecurityListener](functions/setStudentSecurityListener.md)

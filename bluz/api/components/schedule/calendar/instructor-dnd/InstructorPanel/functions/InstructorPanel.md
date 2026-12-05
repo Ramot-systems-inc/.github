@@ -8,7 +8,7 @@
 
 > **InstructorPanel**(`__namedParameters`): `Element`
 
-Defined in: [ui/src/components/schedule/calendar/instructor-dnd/InstructorPanel.tsx:149](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/instructor-dnd/InstructorPanel.tsx#L149)
+Defined in: [ui/src/components/schedule/calendar/instructor-dnd/InstructorPanel.tsx:149](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/calendar/instructor-dnd/InstructorPanel.tsx#L149)
 
 Every instructor as a drag source for the schedule calendar, plus the drop
 zone that unassigns a dragged person chip. Lives in the schedule side dock,

@@ -8,7 +8,7 @@
 
 > **invalidateDayReservations**(): `void`
 
-Defined in: [ui/src/components/schedule/calendar/calendar/reservation-overlay.tsx:26](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/schedule/calendar/calendar/reservation-overlay.tsx#L26)
+Defined in: [ui/src/components/schedule/calendar/calendar/reservation-overlay.tsx:26](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/calendar/calendar/reservation-overlay.tsx#L26)
 
 Refetch the shown day's reservations, e.g. after one was made or cancelled.
 

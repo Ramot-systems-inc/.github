@@ -8,7 +8,7 @@
 
 > **NodeSlot** = `object`
 
-Defined in: [ui/src/components/base/dnd/drag-over-store.tsx:132](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/dnd/drag-over-store.tsx#L132)
+Defined in: [ui/src/components/base/dnd/drag-over-store.tsx:132](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/dnd/drag-over-store.tsx#L132)
 
 Hands the element a ref lands on to a dnd-kit registration rendered
 elsewhere: `setNode` is the ref, and `connect` is how a
@@ -21,7 +21,7 @@ the element, now and whenever it changes.
 
 > **connect**: (`attach`) => () => `void`
 
-Defined in: [ui/src/components/base/dnd/drag-over-store.tsx:134](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/dnd/drag-over-store.tsx#L134)
+Defined in: [ui/src/components/base/dnd/drag-over-store.tsx:134](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/dnd/drag-over-store.tsx#L134)
 
 #### Parameters
 
@@ -39,4 +39,4 @@ Defined in: [ui/src/components/base/dnd/drag-over-store.tsx:134](https://github.
 
 > **setNode**: `RefCallback`\<`HTMLElement`\>
 
-Defined in: [ui/src/components/base/dnd/drag-over-store.tsx:133](https://github.com/Ramot-systems-inc/Bluz/blob/63296521214ae826e0ff098268bd95bd2448c9ff/ui/src/components/base/dnd/drag-over-store.tsx#L133)
+Defined in: [ui/src/components/base/dnd/drag-over-store.tsx:133](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/dnd/drag-over-store.tsx#L133)
