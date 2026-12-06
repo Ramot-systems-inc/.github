@@ -8,7 +8,7 @@
 
 > `const` **apiGetServerTime**: [`ClientApiNoPayload`](../../common/type-aliases/ClientApiNoPayload.md)\<[`ApiServerTimeGetResponse`](../../../api-shared/types/server-time/type-aliases/ApiServerTimeGetResponse.md)\>
 
-Defined in: [ui/src/api-client/server-time.ts:13](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-client/server-time.ts#L13)
+Defined in: [ui/src/api-client/server-time.ts:13](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-client/server-time.ts#L13)
 
 The server clock — the only source of "now" for the student board, and of
 "today" for the staff calendar.

@@ -1023,7 +1023,7 @@
 <blockquote>
 <p><code>const</code> <strong>update</strong>: (<code>eventData</code>, <code>options?</code>, <code>controller</code>, <code>iterationId?</code>, <code>origin</code>) =&gt; <code>Promise</code>\&lt;{ <code>after</code>: <a href="../../../../../../api-shared/types/event/type-aliases/DbEventDocument/"><code>DbEventDocument</code></a>; <code>before</code>: <a href="../../../../../../api-shared/types/event/type-aliases/DbEventDocument/"><code>DbEventDocument</code></a>; <code>stale?</code>: <code>boolean</code>; }&gt; = <code>updateDbEvent</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/db-event.ts#L809">ui/src/api-server/db-event.ts:809</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/db-event.ts#L809">ui/src/api-server/db-event.ts:809</a></p>
 <p>setDbEvent that also returns the stored copy it replaced, so callers
 that need the old version (the Google fan-out) don't read it again (#926).
 Read and write are one atomic <code>findOneAndUpdate</code>, so <code>before</code> is exactly

@@ -8,7 +8,7 @@
 
 > `const` **ROOM\_SOURCE\_PARAM**: `object`
 
-Defined in: [ui/src/api-server/ai/tools/common.ts:31](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/ai/tools/common.ts#L31)
+Defined in: [ui/src/api-server/ai/tools/common.ts:31](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/ai/tools/common.ts#L31)
 
 `RoomSource` is a numeric enum, so `Object.values` would also advertise its
 reverse-mapped names ("Custom", "Hive") — values the store never matches.

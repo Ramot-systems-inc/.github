@@ -8,7 +8,7 @@
 
 > **useScheduleTours**(`__namedParameters`): `void`
 
-Defined in: [ui/src/components/app-onboarding/schedule/use-schedule-tours.tsx:22](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/app-onboarding/schedule/use-schedule-tours.tsx#L22)
+Defined in: [ui/src/components/app-onboarding/schedule/use-schedule-tours.tsx:22](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/app-onboarding/schedule/use-schedule-tours.tsx#L22)
 
 Registers every schedule tutorial (#986) for as long as the screen is
 mounted: the intro, which runs by itself on the first visit, and one tour

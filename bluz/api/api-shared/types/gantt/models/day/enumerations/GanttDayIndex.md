@@ -6,7 +6,7 @@
 
 # Enumeration: GanttDayIndex
 
-Defined in: [ui/src/api-shared/types/gantt/models/day.ts:4](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/gantt/models/day.ts#L4)
+Defined in: [ui/src/api-shared/types/gantt/models/day.ts:4](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/gantt/models/day.ts#L4)
 
 ## Enumeration Members
 
@@ -14,7 +14,7 @@ Defined in: [ui/src/api-shared/types/gantt/models/day.ts:4](https://github.com/R
 
 > **Friday**: `5`
 
-Defined in: [ui/src/api-shared/types/gantt/models/day.ts:10](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/gantt/models/day.ts#L10)
+Defined in: [ui/src/api-shared/types/gantt/models/day.ts:10](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/gantt/models/day.ts#L10)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [ui/src/api-shared/types/gantt/models/day.ts:10](https://github.com/
 
 > **Monday**: `1`
 
-Defined in: [ui/src/api-shared/types/gantt/models/day.ts:6](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/gantt/models/day.ts#L6)
+Defined in: [ui/src/api-shared/types/gantt/models/day.ts:6](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/gantt/models/day.ts#L6)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [ui/src/api-shared/types/gantt/models/day.ts:6](https://github.com/R
 
 > **Saturday**: `6`
 
-Defined in: [ui/src/api-shared/types/gantt/models/day.ts:11](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/gantt/models/day.ts#L11)
+Defined in: [ui/src/api-shared/types/gantt/models/day.ts:11](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/gantt/models/day.ts#L11)
 
 ***
 
@@ -38,7 +38,7 @@ Defined in: [ui/src/api-shared/types/gantt/models/day.ts:11](https://github.com/
 
 > **Sunday**: `0`
 
-Defined in: [ui/src/api-shared/types/gantt/models/day.ts:5](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/gantt/models/day.ts#L5)
+Defined in: [ui/src/api-shared/types/gantt/models/day.ts:5](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/gantt/models/day.ts#L5)
 
 ***
 
@@ -46,7 +46,7 @@ Defined in: [ui/src/api-shared/types/gantt/models/day.ts:5](https://github.com/R
 
 > **Thursday**: `4`
 
-Defined in: [ui/src/api-shared/types/gantt/models/day.ts:9](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/gantt/models/day.ts#L9)
+Defined in: [ui/src/api-shared/types/gantt/models/day.ts:9](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/gantt/models/day.ts#L9)
 
 ***
 
@@ -54,7 +54,7 @@ Defined in: [ui/src/api-shared/types/gantt/models/day.ts:9](https://github.com/R
 
 > **Tuesday**: `2`
 
-Defined in: [ui/src/api-shared/types/gantt/models/day.ts:7](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/gantt/models/day.ts#L7)
+Defined in: [ui/src/api-shared/types/gantt/models/day.ts:7](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/gantt/models/day.ts#L7)
 
 ***
 
@@ -62,4 +62,4 @@ Defined in: [ui/src/api-shared/types/gantt/models/day.ts:7](https://github.com/R
 
 > **Wednesday**: `3`
 
-Defined in: [ui/src/api-shared/types/gantt/models/day.ts:8](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/gantt/models/day.ts#L8)
+Defined in: [ui/src/api-shared/types/gantt/models/day.ts:8](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/gantt/models/day.ts#L8)

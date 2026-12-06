@@ -8,7 +8,7 @@
 
 > **RequestAuth** = `object`
 
-Defined in: [ui/src/api-server/session-user.ts:37](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/session-user.ts#L37)
+Defined in: [ui/src/api-server/session-user.ts:37](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/session-user.ts#L37)
 
 Who is calling, and how. `accessToken` is set when the caller sent a
 personal access token instead of a browser session cookie.
@@ -19,7 +19,7 @@ personal access token instead of a browser session cookie.
 
 > **accessToken**: [`AccessTokenDocument`](../../db-access-tokens/type-aliases/AccessTokenDocument.md) \| `null`
 
-Defined in: [ui/src/api-server/session-user.ts:39](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/session-user.ts#L39)
+Defined in: [ui/src/api-server/session-user.ts:39](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/session-user.ts#L39)
 
 ***
 
@@ -27,4 +27,4 @@ Defined in: [ui/src/api-server/session-user.ts:39](https://github.com/Ramot-syst
 
 > **user**: `AuthSessionUser`
 
-Defined in: [ui/src/api-server/session-user.ts:38](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/session-user.ts#L38)
+Defined in: [ui/src/api-server/session-user.ts:38](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/session-user.ts#L38)

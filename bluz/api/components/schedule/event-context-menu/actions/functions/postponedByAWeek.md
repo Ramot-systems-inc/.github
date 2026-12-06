@@ -8,7 +8,7 @@
 
 > **postponedByAWeek**(`event`): [`Event`](../../../../../api-shared/types/event/type-aliases/Event.md)
 
-Defined in: [ui/src/components/schedule/event-context-menu/actions.ts:42](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/event-context-menu/actions.ts#L42)
+Defined in: [ui/src/components/schedule/event-context-menu/actions.ts:42](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/schedule/event-context-menu/actions.ts#L42)
 
 The same event a week later. Only the times move — duration, rooms and
 every marker are preserved, so a postponed event is the event it was.

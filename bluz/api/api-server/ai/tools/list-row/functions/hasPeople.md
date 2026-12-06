@@ -8,7 +8,7 @@
 
 > **hasPeople**(`event`): `boolean`
 
-Defined in: [ui/src/api-server/ai/tools/list-row.ts:43](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/ai/tools/list-row.ts#L43)
+Defined in: [ui/src/api-server/ai/tools/list-row.ts:43](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/ai/tools/list-row.ts#L43)
 
 Drops events without an instructor or lecturer, for `withPeople`.
 

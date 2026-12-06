@@ -8,6 +8,6 @@
 
 > `const` **SECURITY\_TWEET\_COMMANDER**: `"מערכת בלוז"` = `"מערכת בלוז"`
 
-Defined in: [ui/src/api-server/peekaboo-security-tweet.ts:41](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/peekaboo-security-tweet.ts#L41)
+Defined in: [ui/src/api-server/peekaboo-security-tweet.ts:41](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/peekaboo-security-tweet.ts#L41)
 
 How the tweet names its sender, in place of the service account.

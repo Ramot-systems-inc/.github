@@ -8,7 +8,7 @@
 
 > **placeNoOverlap**\<`TEvent`\>(`__namedParameters`, `laneKey?`): [`PlacedTile`](../type-aliases/PlacedTile.md)\<`TEvent`\>[]
 
-Defined in: [ui/src/components/student-view/no-overlap-layout.ts:119](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/student-view/no-overlap-layout.ts#L119)
+Defined in: [ui/src/components/student-view/no-overlap-layout.ts:119](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/student-view/no-overlap-layout.ts#L119)
 
 ## Type Parameters
 

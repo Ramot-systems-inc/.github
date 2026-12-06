@@ -8,7 +8,7 @@
 
 > **pushEventToGoogle**(`userId`, `event`, `action`, `iterationId?`): `Promise`\<`boolean`\>
 
-Defined in: [ui/src/api-server/google/google-calendar-service.ts:748](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/google/google-calendar-service.ts#L748)
+Defined in: [ui/src/api-server/google/google-calendar-service.ts:748](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/google/google-calendar-service.ts#L748)
 
 Push a single Bluz event to the user's linked Google calendar. Silent no-op
 when the integration isn't configured/connected, or when Google is

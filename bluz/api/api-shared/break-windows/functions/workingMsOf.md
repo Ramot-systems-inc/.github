@@ -8,7 +8,7 @@
 
 > **workingMsOf**(`event`): `number`
 
-Defined in: [ui/src/api-shared/break-windows.ts:52](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/break-windows.ts#L52)
+Defined in: [ui/src/api-shared/break-windows.ts:52](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/break-windows.ts#L52)
 
 Net working length of an event. `endTime` is a derivative of `startTime` and
 this duration — it is never inflated by the breaks the event steps over.

@@ -8,7 +8,7 @@
 
 > **useFollowToday**(`view`, `setCurrentDate`): `void`
 
-Defined in: [ui/src/components/schedule/calendar/calendar/use-follow-today.ts:23](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/calendar/calendar/use-follow-today.ts#L23)
+Defined in: [ui/src/components/schedule/calendar/calendar/use-follow-today.ts:23](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/schedule/calendar/calendar/use-follow-today.ts#L23)
 
 Keeps the staff calendar on the server's "today" across midnight.
 

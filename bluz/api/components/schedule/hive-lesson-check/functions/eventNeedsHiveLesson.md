@@ -8,7 +8,7 @@
 
 > **eventNeedsHiveLesson**(`event`): `boolean`
 
-Defined in: [ui/src/components/schedule/hive-lesson-check.ts:60](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/hive-lesson-check.ts#L60)
+Defined in: [ui/src/components/schedule/hive-lesson-check.ts:60](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/schedule/hive-lesson-check.ts#L60)
 
 Whether an event should carry a Hive lesson at all: a subject-bound type
 ("אחר" only once a subject is set), real and visible to students.

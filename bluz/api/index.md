@@ -292,6 +292,7 @@
 - [app/(themed)/(student)/student-view/layout](app/(themed)/(student)/student-view/layout/index.md)
 - [app/(themed)/(student)/student-view/page](app/(themed)/(student)/student-view/page/index.md)
 - [app/(themed)/layout](app/(themed)/layout/index.md)
+- [app/\[...unknown\]/page](app/[...unknown]/page/index.md)
 - [app/api/\[...unknown\]/route](app/api/[...unknown]/route/index.md)
 - [app/api/access-tokens/\[id\]/route](app/api/access-tokens/[id]/route/index.md)
 - [app/api/access-tokens/current/route](app/api/access-tokens/current/route/index.md)

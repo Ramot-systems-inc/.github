@@ -8,7 +8,7 @@
 
 > **parseModelList**(`body`): [`AiModelInfo`](../type-aliases/AiModelInfo.md)[]
 
-Defined in: [ui/src/api-shared/types/ai-models.ts:34](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/ai-models.ts#L34)
+Defined in: [ui/src/api-shared/types/ai-models.ts:34](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/ai-models.ts#L34)
 
 Normalises a `/models` response. OpenAI and most gateways answer
 `{ data: [{ id }] }`; Open WebUI's `/api/models` answers the same envelope

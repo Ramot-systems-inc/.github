@@ -8,7 +8,7 @@
 
 > `const` **SCHEDULE\_RULES\_PATH**: `"/rules"` = `"/rules"`
 
-Defined in: [ui/src/api-shared/schedule-rules.ts:11](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/schedule-rules.ts#L11)
+Defined in: [ui/src/api-shared/schedule-rules.ts:11](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/schedule-rules.ts#L11)
 
 The week-building rules ("R-<n>") as data: one id, title and meaning per
 rule. Mirrors `plugin/bluz/skills/bluz/RULES.md` (the agent's copy); keep

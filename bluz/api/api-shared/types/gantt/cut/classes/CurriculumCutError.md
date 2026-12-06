@@ -6,7 +6,7 @@
 
 # Class: CurriculumCutError
 
-Defined in: [ui/src/api-shared/types/gantt/cut.ts:291](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/gantt/cut.ts#L291)
+Defined in: [ui/src/api-shared/types/gantt/cut.ts:291](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/gantt/cut.ts#L291)
 
 Thrown by the client wrapper when a cut is rejected. Carries the full
 structured payload (code + planner validation errors + already-cut count)
@@ -28,7 +28,7 @@ the shared snackbar handling.
 
 > **new CurriculumCutError**(`payload`): `CurriculumCutError`
 
-Defined in: [ui/src/api-shared/types/gantt/cut.ts:300](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/gantt/cut.ts#L300)
+Defined in: [ui/src/api-shared/types/gantt/cut.ts:300](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/gantt/cut.ts#L300)
 
 #### Parameters
 
@@ -50,7 +50,7 @@ Defined in: [ui/src/api-shared/types/gantt/cut.ts:300](https://github.com/Ramot-
 
 > `readonly` **code**: [`CurriculumCutErrorCode`](../type-aliases/CurriculumCutErrorCode.md)
 
-Defined in: [ui/src/api-shared/types/gantt/cut.ts:295](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/gantt/cut.ts#L295)
+Defined in: [ui/src/api-shared/types/gantt/cut.ts:295](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/gantt/cut.ts#L295)
 
 #### Implementation of
 
@@ -62,7 +62,7 @@ Defined in: [ui/src/api-shared/types/gantt/cut.ts:295](https://github.com/Ramot-
 
 > `readonly` `optional` **count?**: `number`
 
-Defined in: [ui/src/api-shared/types/gantt/cut.ts:297](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/gantt/cut.ts#L297)
+Defined in: [ui/src/api-shared/types/gantt/cut.ts:297](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/gantt/cut.ts#L297)
 
 Present for `already-cut` (this curriculum's own live cut events) and for
 `foreign-cut` (another curriculum's, still live in the same iteration).
@@ -77,7 +77,7 @@ Present for `already-cut` (this curriculum's own live cut events) and for
 
 > `readonly` `optional` **errors?**: [`CutValidationError`](../../../../gantt/cut-planner/type-aliases/CutValidationError.md)[]
 
-Defined in: [ui/src/api-shared/types/gantt/cut.ts:296](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/gantt/cut.ts#L296)
+Defined in: [ui/src/api-shared/types/gantt/cut.ts:296](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/gantt/cut.ts#L296)
 
 Present for `invalid-plan`: the pure planner's collected validation errors.
 
@@ -91,7 +91,7 @@ Present for `invalid-plan`: the pure planner's collected validation errors.
 
 > `readonly` `optional` **foreignCurriculumId?**: `string`
 
-Defined in: [ui/src/api-shared/types/gantt/cut.ts:298](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/gantt/cut.ts#L298)
+Defined in: [ui/src/api-shared/types/gantt/cut.ts:298](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/gantt/cut.ts#L298)
 
 Present for `foreign-cut`: the curriculum whose cut is occupying the iteration.
 

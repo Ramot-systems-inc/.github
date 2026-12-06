@@ -8,7 +8,7 @@
 
 > **ApiCutWeek** = `object`
 
-Defined in: [ui/src/api-shared/types/gantt/cut.ts:109](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/gantt/cut.ts#L109)
+Defined in: [ui/src/api-shared/types/gantt/cut.ts:109](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/gantt/cut.ts#L109)
 
 A timeline week the cut dialog can offer for a single-week cut (#970).
 
@@ -18,7 +18,7 @@ A timeline week the cut dialog can offer for a single-week cut (#970).
 
 > **id**: `string`
 
-Defined in: [ui/src/api-shared/types/gantt/cut.ts:110](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/gantt/cut.ts#L110)
+Defined in: [ui/src/api-shared/types/gantt/cut.ts:110](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/gantt/cut.ts#L110)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [ui/src/api-shared/types/gantt/cut.ts:110](https://github.com/Ramot-
 
 > **number**: `number`
 
-Defined in: [ui/src/api-shared/types/gantt/cut.ts:112](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/gantt/cut.ts#L112)
+Defined in: [ui/src/api-shared/types/gantt/cut.ts:112](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/gantt/cut.ts#L112)
 
 1-based position on the timeline.
 
@@ -36,6 +36,6 @@ Defined in: [ui/src/api-shared/types/gantt/cut.ts:112](https://github.com/Ramot-
 
 > **startDate**: `null` \| `string`
 
-Defined in: [ui/src/api-shared/types/gantt/cut.ts:114](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/gantt/cut.ts#L114)
+Defined in: [ui/src/api-shared/types/gantt/cut.ts:114](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/gantt/cut.ts#L114)
 
 The week's Sunday (YYYY-MM-DD), or null without a start date.

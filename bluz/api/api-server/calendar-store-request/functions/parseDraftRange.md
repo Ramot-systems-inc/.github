@@ -8,7 +8,7 @@
 
 > **parseDraftRange**(`value`, `what?`): [`CalendarDraftRange`](../../../api-shared/types/type-aliases/CalendarDraftRange.md) \| `undefined`
 
-Defined in: [ui/src/api-server/calendar-store-request.ts:74](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/calendar-store-request.ts#L74)
+Defined in: [ui/src/api-server/calendar-store-request.ts:74](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/calendar-store-request.ts#L74)
 
 A validated range, or `undefined` when none was sent. Both ends are
 required together and must be real instants in order.

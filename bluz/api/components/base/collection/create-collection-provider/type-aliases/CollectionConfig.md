@@ -8,7 +8,7 @@
 
 > **CollectionConfig**\<`T`, `TId`, `TCreate`\> = `object`
 
-Defined in: [ui/src/components/base/collection/create-collection-provider.tsx:98](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/collection/create-collection-provider.tsx#L98)
+Defined in: [ui/src/components/base/collection/create-collection-provider.tsx:98](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/base/collection/create-collection-provider.tsx#L98)
 
 ## Type Parameters
 
@@ -30,7 +30,7 @@ Defined in: [ui/src/components/base/collection/create-collection-provider.tsx:98
 
 > **api**: [`CollectionApi`](CollectionApi.md)\<`T`, `TId`\>
 
-Defined in: [ui/src/components/base/collection/create-collection-provider.tsx:99](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/collection/create-collection-provider.tsx#L99)
+Defined in: [ui/src/components/base/collection/create-collection-provider.tsx:99](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/base/collection/create-collection-provider.tsx#L99)
 
 ***
 
@@ -38,7 +38,7 @@ Defined in: [ui/src/components/base/collection/create-collection-provider.tsx:99
 
 > **buildItem**: (`data`) => `T`
 
-Defined in: [ui/src/components/base/collection/create-collection-provider.tsx:106](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/collection/create-collection-provider.tsx#L106)
+Defined in: [ui/src/components/base/collection/create-collection-provider.tsx:106](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/base/collection/create-collection-provider.tsx#L106)
 
 Builds the optimistic item — including its temporary id — from form data.
 
@@ -58,7 +58,7 @@ Builds the optimistic item — including its temporary id — from form data.
 
 > **getId**: (`item`) => `TId`
 
-Defined in: [ui/src/components/base/collection/create-collection-provider.tsx:102](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/collection/create-collection-provider.tsx#L102)
+Defined in: [ui/src/components/base/collection/create-collection-provider.tsx:102](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/base/collection/create-collection-provider.tsx#L102)
 
 #### Parameters
 
@@ -76,7 +76,7 @@ Defined in: [ui/src/components/base/collection/create-collection-provider.tsx:10
 
 > **getKey**: (`item`) => `string`
 
-Defined in: [ui/src/components/base/collection/create-collection-provider.tsx:101](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/collection/create-collection-provider.tsx#L101)
+Defined in: [ui/src/components/base/collection/create-collection-provider.tsx:101](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/base/collection/create-collection-provider.tsx#L101)
 
 Stable store key. May be composite (e.g. rooms key on `source:id`).
 
@@ -96,7 +96,7 @@ Stable store key. May be composite (e.g. rooms key on `source:id`).
 
 > **getLabel**: (`item`) => `string`
 
-Defined in: [ui/src/components/base/collection/create-collection-provider.tsx:104](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/collection/create-collection-provider.tsx#L104)
+Defined in: [ui/src/components/base/collection/create-collection-provider.tsx:104](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/base/collection/create-collection-provider.tsx#L104)
 
 Human-readable name used in the Hebrew snackbar texts.
 
@@ -116,7 +116,7 @@ Human-readable name used in the Hebrew snackbar texts.
 
 > **messages**: `object`
 
-Defined in: [ui/src/components/base/collection/create-collection-provider.tsx:107](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/collection/create-collection-provider.tsx#L107)
+Defined in: [ui/src/components/base/collection/create-collection-provider.tsx:107](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/base/collection/create-collection-provider.tsx#L107)
 
 #### createFailure
 
@@ -212,7 +212,7 @@ Defined in: [ui/src/components/base/collection/create-collection-provider.tsx:10
 
 > **websocket**: `object`
 
-Defined in: [ui/src/components/base/collection/create-collection-provider.tsx:116](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/collection/create-collection-provider.tsx#L116)
+Defined in: [ui/src/components/base/collection/create-collection-provider.tsx:116](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/base/collection/create-collection-provider.tsx#L116)
 
 #### keyOf?
 

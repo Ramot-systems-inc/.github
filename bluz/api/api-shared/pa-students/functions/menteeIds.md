@@ -8,7 +8,7 @@
 
 > **menteeIds**(`instructorId`, `users`): `Set`\<`number`\>
 
-Defined in: [ui/src/api-shared/pa-students.ts:15](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/pa-students.ts#L15)
+Defined in: [ui/src/api-shared/pa-students.ts:15](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/pa-students.ts#L15)
 
 An instructor's students (Hive mentees). A mentee is listed on either side
 in Hive (`mentees` on the instructor, `mentor` on the student), so both

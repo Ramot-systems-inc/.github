@@ -8,7 +8,7 @@
 
 > **CutTarget** = \{ `iterationLabel`: `string`; `plannedEvents`: `null` \| `number`; `status`: `"linked"`; \} \| \{ `status`: `"loading"`; \} \| \{ `status`: `"unknown"`; \} \| \{ `status`: `"unlinked"`; \}
 
-Defined in: [ui/src/components/gantt/cut-dialog/cut-target.ts:8](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/cut-dialog/cut-target.ts#L8)
+Defined in: [ui/src/components/gantt/cut-dialog/cut-target.ts:8](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/gantt/cut-dialog/cut-target.ts#L8)
 
 What the cut dialog knows, before the user presses "גזירה", about where the
 cut will land (#838). Resolved when the dialog opens so a missing iteration

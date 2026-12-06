@@ -8,4 +8,4 @@
 
 > `const` **logger**: `Logger`
 
-Defined in: [ui/src/logging/pino.ts:34](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/logging/pino.ts#L34)
+Defined in: [ui/src/logging/pino.ts:34](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/logging/pino.ts#L34)

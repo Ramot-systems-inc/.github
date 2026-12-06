@@ -8,7 +8,7 @@
 
 > **EventMappingWeek** = `object`
 
-Defined in: [ui/src/components/gantt/module-dialog/EventMappingBadge.tsx:19](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/module-dialog/EventMappingBadge.tsx#L19)
+Defined in: [ui/src/components/gantt/module-dialog/EventMappingBadge.tsx:19](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/gantt/module-dialog/EventMappingBadge.tsx#L19)
 
 One week an event is allotted time in, and on which days.
 
@@ -18,7 +18,7 @@ One week an event is allotted time in, and on which days.
 
 > **days**: [`GanttDayIndex`](../../../../../api-shared/types/gantt/models/day/enumerations/GanttDayIndex.md)[]
 
-Defined in: [ui/src/components/gantt/module-dialog/EventMappingBadge.tsx:22](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/module-dialog/EventMappingBadge.tsx#L22)
+Defined in: [ui/src/components/gantt/module-dialog/EventMappingBadge.tsx:22](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/gantt/module-dialog/EventMappingBadge.tsx#L22)
 
 Day indexes it is placed on, ascending.
 
@@ -28,7 +28,7 @@ Day indexes it is placed on, ascending.
 
 > **weekNumber**: `number`
 
-Defined in: [ui/src/components/gantt/module-dialog/EventMappingBadge.tsx:20](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/module-dialog/EventMappingBadge.tsx#L20)
+Defined in: [ui/src/components/gantt/module-dialog/EventMappingBadge.tsx:20](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/gantt/module-dialog/EventMappingBadge.tsx#L20)
 
 ***
 
@@ -36,6 +36,6 @@ Defined in: [ui/src/components/gantt/module-dialog/EventMappingBadge.tsx:20](htt
 
 > **weekOnly**: `boolean`
 
-Defined in: [ui/src/components/gantt/module-dialog/EventMappingBadge.tsx:24](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/module-dialog/EventMappingBadge.tsx#L24)
+Defined in: [ui/src/components/gantt/module-dialog/EventMappingBadge.tsx:24](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/gantt/module-dialog/EventMappingBadge.tsx#L24)
 
 Also placed for the week as a whole, not a day (#964).

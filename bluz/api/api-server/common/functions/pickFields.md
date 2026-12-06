@@ -8,7 +8,7 @@
 
 > **pickFields**\<`T`, `K`\>(`payload`, `fields`): `Pick`\<`T`, `K`\>
 
-Defined in: [ui/src/api-server/common.ts:66](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/common.ts#L66)
+Defined in: [ui/src/api-server/common.ts:66](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/common.ts#L66)
 
 Copy only the listed fields off a client-supplied payload.
 

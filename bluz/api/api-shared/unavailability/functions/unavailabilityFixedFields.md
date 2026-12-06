@@ -8,7 +8,7 @@
 
 > **unavailabilityFixedFields**(): `Pick`\<[`Event`](../../types/event/type-aliases/Event.md), `"courses"` \| `"fake"` \| `"hidden"` \| `"hiveLesson"` \| `"hiveModule"` \| `"lecturers"` \| `"locked"` \| `"personalTalk"` \| `"required"` \| `"rooms"` \| `"splitAcrossBreaks"` \| `"subject"`\>
 
-Defined in: [ui/src/api-shared/unavailability.ts:42](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/unavailability.ts#L42)
+Defined in: [ui/src/api-shared/unavailability.ts:42](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/unavailability.ts#L42)
 
 The fields an unavailability is pinned to: the pseudo-room, always hidden
 from students, and none of a lesson's attributes. Applied by the client

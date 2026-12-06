@@ -6,7 +6,7 @@
 
 # Enumeration: ChatExportFormat
 
-Defined in: [ui/src/components/ai/chat-export.ts:12](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/ai/chat-export.ts#L12)
+Defined in: [ui/src/components/ai/chat-export.ts:12](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/ai/chat-export.ts#L12)
 
 ## Enumeration Members
 
@@ -14,7 +14,7 @@ Defined in: [ui/src/components/ai/chat-export.ts:12](https://github.com/Ramot-sy
 
 > **Json**: `"json"`
 
-Defined in: [ui/src/components/ai/chat-export.ts:14](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/ai/chat-export.ts#L14)
+Defined in: [ui/src/components/ai/chat-export.ts:14](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/ai/chat-export.ts#L14)
 
 ***
 
@@ -22,4 +22,4 @@ Defined in: [ui/src/components/ai/chat-export.ts:14](https://github.com/Ramot-sy
 
 > **Markdown**: `"md"`
 
-Defined in: [ui/src/components/ai/chat-export.ts:13](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/ai/chat-export.ts#L13)
+Defined in: [ui/src/components/ai/chat-export.ts:13](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/ai/chat-export.ts#L13)

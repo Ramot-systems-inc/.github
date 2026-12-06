@@ -8,7 +8,7 @@
 
 > **Outsider** = `object`
 
-Defined in: [ui/src/api-shared/types/outsider.ts:1](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/outsider.ts#L1)
+Defined in: [ui/src/api-shared/types/outsider.ts:1](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/outsider.ts#L1)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/api-shared/types/outsider.ts:1](https://github.com/Ramot-sys
 
 > `optional` **comment?**: `null` \| `string`
 
-Defined in: [ui/src/api-shared/types/outsider.ts:14](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/outsider.ts#L14)
+Defined in: [ui/src/api-shared/types/outsider.ts:14](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/outsider.ts#L14)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [ui/src/api-shared/types/outsider.ts:14](https://github.com/Ramot-sy
 
 > **id**: `string`
 
-Defined in: [ui/src/api-shared/types/outsider.ts:2](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/outsider.ts#L2)
+Defined in: [ui/src/api-shared/types/outsider.ts:2](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/outsider.ts#L2)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [ui/src/api-shared/types/outsider.ts:2](https://github.com/Ramot-sys
 
 > `optional` **idNumber?**: `null` \| `string`
 
-Defined in: [ui/src/api-shared/types/outsider.ts:9](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/outsider.ts#L9)
+Defined in: [ui/src/api-shared/types/outsider.ts:9](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/outsider.ts#L9)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [ui/src/api-shared/types/outsider.ts:9](https://github.com/Ramot-sys
 
 > **name**: `string`
 
-Defined in: [ui/src/api-shared/types/outsider.ts:3](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/outsider.ts#L3)
+Defined in: [ui/src/api-shared/types/outsider.ts:3](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/outsider.ts#L3)
 
 ***
 
@@ -48,7 +48,7 @@ Defined in: [ui/src/api-shared/types/outsider.ts:3](https://github.com/Ramot-sys
 
 > `optional` **personalNumber?**: `null` \| `string`
 
-Defined in: [ui/src/api-shared/types/outsider.ts:8](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/outsider.ts#L8)
+Defined in: [ui/src/api-shared/types/outsider.ts:8](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/outsider.ts#L8)
 
 ***
 
@@ -56,7 +56,7 @@ Defined in: [ui/src/api-shared/types/outsider.ts:8](https://github.com/Ramot-sys
 
 > `optional` **phone?**: `null` \| `string`
 
-Defined in: [ui/src/api-shared/types/outsider.ts:4](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/outsider.ts#L4)
+Defined in: [ui/src/api-shared/types/outsider.ts:4](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/outsider.ts#L4)
 
 ***
 
@@ -64,7 +64,7 @@ Defined in: [ui/src/api-shared/types/outsider.ts:4](https://github.com/Ramot-sys
 
 > `optional` **released?**: `boolean` \| `null`
 
-Defined in: [ui/src/api-shared/types/outsider.ts:13](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/outsider.ts#L13)
+Defined in: [ui/src/api-shared/types/outsider.ts:13](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/outsider.ts#L13)
 
 ***
 
@@ -72,4 +72,4 @@ Defined in: [ui/src/api-shared/types/outsider.ts:13](https://github.com/Ramot-sy
 
 > `optional` **releaseDate?**: `null` \| `string`
 
-Defined in: [ui/src/api-shared/types/outsider.ts:10](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/outsider.ts#L10)
+Defined in: [ui/src/api-shared/types/outsider.ts:10](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/outsider.ts#L10)

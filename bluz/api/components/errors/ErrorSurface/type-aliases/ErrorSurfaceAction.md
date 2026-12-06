@@ -8,7 +8,7 @@
 
 > **ErrorSurfaceAction** = `object`
 
-Defined in: [ui/src/components/errors/ErrorSurface.tsx:7](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/errors/ErrorSurface.tsx#L7)
+Defined in: [ui/src/components/errors/ErrorSurface.tsx:7](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/errors/ErrorSurface.tsx#L7)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/components/errors/ErrorSurface.tsx:7](https://github.com/Ram
 
 > `optional` **href?**: `string`
 
-Defined in: [ui/src/components/errors/ErrorSurface.tsx:10](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/errors/ErrorSurface.tsx#L10)
+Defined in: [ui/src/components/errors/ErrorSurface.tsx:10](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/errors/ErrorSurface.tsx#L10)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [ui/src/components/errors/ErrorSurface.tsx:10](https://github.com/Ra
 
 > **label**: `string`
 
-Defined in: [ui/src/components/errors/ErrorSurface.tsx:8](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/errors/ErrorSurface.tsx#L8)
+Defined in: [ui/src/components/errors/ErrorSurface.tsx:8](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/errors/ErrorSurface.tsx#L8)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [ui/src/components/errors/ErrorSurface.tsx:8](https://github.com/Ram
 
 > `optional` **onClick?**: () => `void`
 
-Defined in: [ui/src/components/errors/ErrorSurface.tsx:9](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/errors/ErrorSurface.tsx#L9)
+Defined in: [ui/src/components/errors/ErrorSurface.tsx:9](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/errors/ErrorSurface.tsx#L9)
 
 #### Returns
 
@@ -44,4 +44,4 @@ Defined in: [ui/src/components/errors/ErrorSurface.tsx:9](https://github.com/Ram
 
 > `optional` **variant?**: `"contained"` \| `"outlined"` \| `"text"`
 
-Defined in: [ui/src/components/errors/ErrorSurface.tsx:11](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/errors/ErrorSurface.tsx#L11)
+Defined in: [ui/src/components/errors/ErrorSurface.tsx:11](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/errors/ErrorSurface.tsx#L11)

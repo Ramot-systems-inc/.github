@@ -8,7 +8,7 @@
 
 > **PaCoverageEvent** = `object`
 
-Defined in: [ui/src/api-shared/pa-coverage.ts:9](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/pa-coverage.ts#L9)
+Defined in: [ui/src/api-shared/pa-coverage.ts:9](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/pa-coverage.ts#L9)
 
 The event fields the check reads; works on Dayjs or Date instants.
 
@@ -18,7 +18,7 @@ The event fields the check reads; works on Dayjs or Date instants.
 
 > **endTime**: `object`
 
-Defined in: [ui/src/api-shared/pa-coverage.ts:12](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/pa-coverage.ts#L12)
+Defined in: [ui/src/api-shared/pa-coverage.ts:12](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/pa-coverage.ts#L12)
 
 #### valueOf
 
@@ -34,7 +34,7 @@ Defined in: [ui/src/api-shared/pa-coverage.ts:12](https://github.com/Ramot-syste
 
 > **id**: `string`
 
-Defined in: [ui/src/api-shared/pa-coverage.ts:10](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/pa-coverage.ts#L10)
+Defined in: [ui/src/api-shared/pa-coverage.ts:10](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/pa-coverage.ts#L10)
 
 ***
 
@@ -42,7 +42,7 @@ Defined in: [ui/src/api-shared/pa-coverage.ts:10](https://github.com/Ramot-syste
 
 > **instructors**: `number`[]
 
-Defined in: [ui/src/api-shared/pa-coverage.ts:13](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/pa-coverage.ts#L13)
+Defined in: [ui/src/api-shared/pa-coverage.ts:13](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/pa-coverage.ts#L13)
 
 ***
 
@@ -50,7 +50,7 @@ Defined in: [ui/src/api-shared/pa-coverage.ts:13](https://github.com/Ramot-syste
 
 > `optional` **lecturers?**: (`number` \| `string`)[]
 
-Defined in: [ui/src/api-shared/pa-coverage.ts:14](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/pa-coverage.ts#L14)
+Defined in: [ui/src/api-shared/pa-coverage.ts:14](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/pa-coverage.ts#L14)
 
 ***
 
@@ -58,7 +58,7 @@ Defined in: [ui/src/api-shared/pa-coverage.ts:14](https://github.com/Ramot-syste
 
 > `optional` **parked?**: `boolean`
 
-Defined in: [ui/src/api-shared/pa-coverage.ts:16](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/pa-coverage.ts#L16)
+Defined in: [ui/src/api-shared/pa-coverage.ts:16](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/pa-coverage.ts#L16)
 
 ***
 
@@ -66,7 +66,7 @@ Defined in: [ui/src/api-shared/pa-coverage.ts:16](https://github.com/Ramot-syste
 
 > **personalTalk**: `boolean`
 
-Defined in: [ui/src/api-shared/pa-coverage.ts:15](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/pa-coverage.ts#L15)
+Defined in: [ui/src/api-shared/pa-coverage.ts:15](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/pa-coverage.ts#L15)
 
 ***
 
@@ -74,7 +74,7 @@ Defined in: [ui/src/api-shared/pa-coverage.ts:15](https://github.com/Ramot-syste
 
 > **startTime**: `object`
 
-Defined in: [ui/src/api-shared/pa-coverage.ts:11](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/pa-coverage.ts#L11)
+Defined in: [ui/src/api-shared/pa-coverage.ts:11](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/pa-coverage.ts#L11)
 
 #### valueOf
 

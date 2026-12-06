@@ -8,7 +8,7 @@
 
 > **requireStaffAuth**(): `Promise`\<[`RequestAuth`](../type-aliases/RequestAuth.md)\>
 
-Defined in: [ui/src/api-server/session-user.ts:229](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/session-user.ts#L229)
+Defined in: [ui/src/api-server/session-user.ts:229](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/session-user.ts#L229)
 
 Gates a route to Segel/Admin clearance (#199), returning how the caller
 authenticated. Every request re-checks the JWT (or token), not just the

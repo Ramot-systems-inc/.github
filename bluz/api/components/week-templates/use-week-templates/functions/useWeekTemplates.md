@@ -8,7 +8,7 @@
 
 > **useWeekTemplates**(`enabled?`): `object`
 
-Defined in: [ui/src/components/week-templates/use-week-templates.ts:12](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/week-templates/use-week-templates.ts#L12)
+Defined in: [ui/src/components/week-templates/use-week-templates.ts:12](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/week-templates/use-week-templates.ts#L12)
 
 The week templates (#997), loaded on mount. `refresh` reloads them after a
 change; `setTemplates` lets a caller apply a known result without a round trip.

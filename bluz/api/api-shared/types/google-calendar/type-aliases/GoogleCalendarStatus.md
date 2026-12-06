@@ -8,7 +8,7 @@
 
 > **GoogleCalendarStatus** = `object`
 
-Defined in: [ui/src/api-shared/types/google-calendar.ts:75](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/google-calendar.ts#L75)
+Defined in: [ui/src/api-shared/types/google-calendar.ts:75](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/google-calendar.ts#L75)
 
 Client-safe view of the connection state — no tokens.
 
@@ -18,7 +18,7 @@ Client-safe view of the connection state — no tokens.
 
 > `optional` **calendar?**: [`GoogleCalendarSelection`](GoogleCalendarSelection.md)
 
-Defined in: [ui/src/api-shared/types/google-calendar.ts:86](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/google-calendar.ts#L86)
+Defined in: [ui/src/api-shared/types/google-calendar.ts:86](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/google-calendar.ts#L86)
 
 Present while connected.
 
@@ -28,7 +28,7 @@ Present while connected.
 
 > **clientId**: `string`
 
-Defined in: [ui/src/api-shared/types/google-calendar.ts:82](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/google-calendar.ts#L82)
+Defined in: [ui/src/api-shared/types/google-calendar.ts:82](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/google-calendar.ts#L82)
 
 Public OAuth client id the browser uses for the GIS "Continue with Google" popup.
 
@@ -38,7 +38,7 @@ Public OAuth client id the browser uses for the GIS "Continue with Google" popup
 
 > **configured**: `boolean`
 
-Defined in: [ui/src/api-shared/types/google-calendar.ts:76](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/google-calendar.ts#L76)
+Defined in: [ui/src/api-shared/types/google-calendar.ts:76](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/google-calendar.ts#L76)
 
 ***
 
@@ -46,7 +46,7 @@ Defined in: [ui/src/api-shared/types/google-calendar.ts:76](https://github.com/R
 
 > **connected**: `boolean`
 
-Defined in: [ui/src/api-shared/types/google-calendar.ts:77](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/google-calendar.ts#L77)
+Defined in: [ui/src/api-shared/types/google-calendar.ts:77](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/google-calendar.ts#L77)
 
 ***
 
@@ -54,7 +54,7 @@ Defined in: [ui/src/api-shared/types/google-calendar.ts:77](https://github.com/R
 
 > **enabled**: `boolean`
 
-Defined in: [ui/src/api-shared/types/google-calendar.ts:80](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/google-calendar.ts#L80)
+Defined in: [ui/src/api-shared/types/google-calendar.ts:80](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/google-calendar.ts#L80)
 
 ***
 
@@ -62,7 +62,7 @@ Defined in: [ui/src/api-shared/types/google-calendar.ts:80](https://github.com/R
 
 > `optional` **needsReauth?**: `boolean`
 
-Defined in: [ui/src/api-shared/types/google-calendar.ts:79](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/google-calendar.ts#L79)
+Defined in: [ui/src/api-shared/types/google-calendar.ts:79](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/google-calendar.ts#L79)
 
 A link exists but its Google token expired or was revoked; `connected` is false (#914).
 
@@ -72,6 +72,6 @@ A link exists but its Google token expired or was revoked; `connected` is false 
 
 > **scopes**: `string`[]
 
-Defined in: [ui/src/api-shared/types/google-calendar.ts:84](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/google-calendar.ts#L84)
+Defined in: [ui/src/api-shared/types/google-calendar.ts:84](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/google-calendar.ts#L84)
 
 OAuth scopes the GIS popup must request.

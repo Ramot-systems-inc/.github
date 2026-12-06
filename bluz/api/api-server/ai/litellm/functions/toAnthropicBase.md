@@ -8,7 +8,7 @@
 
 > **toAnthropicBase**(`url`): `string`
 
-Defined in: [ui/src/api-server/ai/litellm.ts:70](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/ai/litellm.ts#L70)
+Defined in: [ui/src/api-server/ai/litellm.ts:70](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/ai/litellm.ts#L70)
 
 `ANTHROPIC_BASE_URL` as Claude Code reads it: the LiteLLM root or its
 `/anthropic` pass-through, with `/v1/messages` appended. A pasted `/v1`

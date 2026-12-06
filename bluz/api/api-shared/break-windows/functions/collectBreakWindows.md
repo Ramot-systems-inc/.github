@@ -8,7 +8,7 @@
 
 > **collectBreakWindows**(`events`, `expandCourses?`): [`BreakWindow`](../type-aliases/BreakWindow.md)[]
 
-Defined in: [ui/src/api-shared/break-windows.ts:65](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/break-windows.ts#L65)
+Defined in: [ui/src/api-shared/break-windows.ts:65](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/break-windows.ts#L65)
 
 Extracts every break event in `events` as a scoped window. Pass the complete
 event set, not a filtered/visible subset — a break hidden by a filter still

@@ -8,7 +8,7 @@
 
 > **ApiAccessTokenCurrentResponse** = `object`
 
-Defined in: [ui/src/api-shared/types/access-token.ts:72](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/access-token.ts#L72)
+Defined in: [ui/src/api-shared/types/access-token.ts:72](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/access-token.ts#L72)
 
 `GET /api/access-tokens/current`: who the calling token acts as. Shaped
 like next-auth's `/api/auth/session` so `bz.whoami()` parses either.
@@ -19,7 +19,7 @@ like next-auth's `/api/auth/session` so `bz.whoami()` parses either.
 
 > **accessToken**: [`AccessTokenSummary`](AccessTokenSummary.md)
 
-Defined in: [ui/src/api-shared/types/access-token.ts:75](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/access-token.ts#L75)
+Defined in: [ui/src/api-shared/types/access-token.ts:75](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/access-token.ts#L75)
 
 ***
 
@@ -27,7 +27,7 @@ Defined in: [ui/src/api-shared/types/access-token.ts:75](https://github.com/Ramo
 
 > **expires**: `string`
 
-Defined in: [ui/src/api-shared/types/access-token.ts:74](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/access-token.ts#L74)
+Defined in: [ui/src/api-shared/types/access-token.ts:74](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/access-token.ts#L74)
 
 ***
 
@@ -35,7 +35,7 @@ Defined in: [ui/src/api-shared/types/access-token.ts:74](https://github.com/Ramo
 
 > **user**: `object`
 
-Defined in: [ui/src/api-shared/types/access-token.ts:73](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/access-token.ts#L73)
+Defined in: [ui/src/api-shared/types/access-token.ts:73](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/access-token.ts#L73)
 
 #### email
 

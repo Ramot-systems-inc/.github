@@ -8,7 +8,7 @@
 
 > **BalancerWeek** = `object`
 
-Defined in: [ui/src/api-shared/gantt/cut-balancer.ts:45](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/gantt/cut-balancer.ts#L45)
+Defined in: [ui/src/api-shared/gantt/cut-balancer.ts:45](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/gantt/cut-balancer.ts#L45)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/api-shared/gantt/cut-balancer.ts:45](https://github.com/Ramo
 
 > **dayIds**: `string`[]
 
-Defined in: [ui/src/api-shared/gantt/cut-balancer.ts:48](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/gantt/cut-balancer.ts#L48)
+Defined in: [ui/src/api-shared/gantt/cut-balancer.ts:48](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/gantt/cut-balancer.ts#L48)
 
 Day ids in display order.
 
@@ -26,4 +26,4 @@ Day ids in display order.
 
 > **id**: `string`
 
-Defined in: [ui/src/api-shared/gantt/cut-balancer.ts:46](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/gantt/cut-balancer.ts#L46)
+Defined in: [ui/src/api-shared/gantt/cut-balancer.ts:46](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/gantt/cut-balancer.ts#L46)

@@ -8,7 +8,7 @@
 
 > **breakWindowsReaching**(`event`, `windows`, `options?`): [`Interval`](../../interval-layout/type-aliases/Interval.md)[]
 
-Defined in: [ui/src/api-shared/break-windows.ts:156](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/break-windows.ts#L156)
+Defined in: [ui/src/api-shared/break-windows.ts:156](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/break-windows.ts#L156)
 
 [breakWindowsFor](breakWindowsFor.md), narrowed to the windows the event can actually run
 into from where it starts now (#927). The cheap time test runs before the

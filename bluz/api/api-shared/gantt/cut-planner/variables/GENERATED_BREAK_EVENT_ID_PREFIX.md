@@ -8,7 +8,7 @@
 
 > `const` **GENERATED\_BREAK\_EVENT\_ID\_PREFIX**: `"cut-break:"` = `"cut-break:"`
 
-Defined in: [ui/src/api-shared/gantt/cut-planner.ts:182](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/gantt/cut-planner.ts#L182)
+Defined in: [ui/src/api-shared/gantt/cut-planner.ts:182](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/gantt/cut-planner.ts#L182)
 
 Synthetic `ganttEventId` prefix for breaks the post-pass generated. They are
 real schedule events with no gantt event behind them; the prefix marks their

@@ -8,7 +8,7 @@
 
 > **subtractWindows**(`start`, `end`, `windows`, `options?`): [`Interval`](../type-aliases/Interval.md)[]
 
-Defined in: [ui/src/api-shared/interval-layout.ts:129](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/interval-layout.ts#L129)
+Defined in: [ui/src/api-shared/interval-layout.ts:129](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/interval-layout.ts#L129)
 
 What is left of `[start, end]` once every window is cut out of it. Unlike
 [layoutAroundWindows](layoutAroundWindows.md) the span does not grow: window time is lost,

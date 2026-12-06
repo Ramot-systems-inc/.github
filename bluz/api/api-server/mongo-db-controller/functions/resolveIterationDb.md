@@ -8,7 +8,7 @@
 
 > **resolveIterationDb**(`iterationId?`): `Promise`\<[`DatabaseController`](../classes/DatabaseController.md)\>
 
-Defined in: [ui/src/api-server/mongo-db-controller.ts:630](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/mongo-db-controller.ts#L630)
+Defined in: [ui/src/api-server/mongo-db-controller.ts:630](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/mongo-db-controller.ts#L630)
 
 Resolve the controller for a given iteration. When `iterationId` is omitted the
 current iteration is used (backward compatible with single-iteration callers).

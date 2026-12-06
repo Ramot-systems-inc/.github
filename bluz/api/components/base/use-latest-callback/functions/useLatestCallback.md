@@ -8,7 +8,7 @@
 
 > **useLatestCallback**\<`Args`, `Result`\>(`handler`): (...`args`) => `Result`
 
-Defined in: [ui/src/components/base/use-latest-callback.ts:11](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/use-latest-callback.ts#L11)
+Defined in: [ui/src/components/base/use-latest-callback.ts:11](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/base/use-latest-callback.ts#L11)
 
 A function whose identity never changes but which always runs the `handler`
 of the latest render. For event handlers handed to many memoised children

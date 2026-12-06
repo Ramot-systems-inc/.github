@@ -8,7 +8,7 @@
 
 > **mergeTouching**\<`T`\>(`tiles`): `T`[]
 
-Defined in: [ui/src/components/student-view/merge-touching.ts:19](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/student-view/merge-touching.ts#L19)
+Defined in: [ui/src/components/student-view/merge-touching.ts:19](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/student-view/merge-touching.ts#L19)
 
 Joins tiles that continue one another into one long tile (#1028): same
 name, color, room and courses, one ending exactly where the next starts.

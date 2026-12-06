@@ -8,7 +8,7 @@
 
 > **pastedEventFrom**(`copied`, `slot`): [`Event`](../../../../../../api-shared/types/event/type-aliases/Event.md)
 
-Defined in: [ui/src/components/schedule/calendar/calendar/paste.ts:38](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/calendar/calendar/paste.ts#L38)
+Defined in: [ui/src/components/schedule/calendar/calendar/paste.ts:38](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/schedule/calendar/calendar/paste.ts#L38)
 
 The new event a paste creates (shared by Ctrl+V and the right-click menus,
 #859). It keeps the copied event's duration; with a slot it starts there and

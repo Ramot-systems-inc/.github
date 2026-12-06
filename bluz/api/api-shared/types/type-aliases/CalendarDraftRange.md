@@ -8,7 +8,7 @@
 
 > **CalendarDraftRange** = `object`
 
-Defined in: [ui/src/api-shared/types.ts:124](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types.ts#L124)
+Defined in: [ui/src/api-shared/types.ts:124](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types.ts#L124)
 
 A draft's covered range, as sent on create/update.
 
@@ -18,7 +18,7 @@ A draft's covered range, as sent on create/update.
 
 > **rangeEnd**: `string`
 
-Defined in: [ui/src/api-shared/types.ts:124](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types.ts#L124)
+Defined in: [ui/src/api-shared/types.ts:124](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types.ts#L124)
 
 ***
 
@@ -26,4 +26,4 @@ Defined in: [ui/src/api-shared/types.ts:124](https://github.com/Ramot-systems-in
 
 > **rangeStart**: `string`
 
-Defined in: [ui/src/api-shared/types.ts:124](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types.ts#L124)
+Defined in: [ui/src/api-shared/types.ts:124](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types.ts#L124)

@@ -8,7 +8,7 @@
 
 > **EventDataUpdateMessage**\<`T`\> = `object`
 
-Defined in: [ui/src/api-shared/types.ts:3](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types.ts#L3)
+Defined in: [ui/src/api-shared/types.ts:3](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types.ts#L3)
 
 ## Type Parameters
 
@@ -22,7 +22,7 @@ Defined in: [ui/src/api-shared/types.ts:3](https://github.com/Ramot-systems-inc/
 
 > **events**: `Record`\<`string`, `T`\>
 
-Defined in: [ui/src/api-shared/types.ts:4](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types.ts#L4)
+Defined in: [ui/src/api-shared/types.ts:4](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types.ts#L4)
 
 ***
 
@@ -30,4 +30,4 @@ Defined in: [ui/src/api-shared/types.ts:4](https://github.com/Ramot-systems-inc/
 
 > `optional` **iterationId?**: `string`
 
-Defined in: [ui/src/api-shared/types.ts:7](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types.ts#L7)
+Defined in: [ui/src/api-shared/types.ts:7](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types.ts#L7)

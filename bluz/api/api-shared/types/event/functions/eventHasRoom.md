@@ -8,7 +8,7 @@
 
 > **eventHasRoom**(`type`): `boolean`
 
-Defined in: [ui/src/api-shared/types/event.ts:232](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/event.ts#L232)
+Defined in: [ui/src/api-shared/types/event.ts:232](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/event.ts#L232)
 
 Checks if an event type can be placed in a room (the room picker applies).
 Prayers may carry one — "בית כנסת", say — but need not; see

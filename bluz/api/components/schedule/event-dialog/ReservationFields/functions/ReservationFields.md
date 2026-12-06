@@ -8,7 +8,7 @@
 
 > **ReservationFields**(`__namedParameters`): `Element`
 
-Defined in: [ui/src/components/schedule/event-dialog/ReservationFields.tsx:32](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/event-dialog/ReservationFields.tsx#L32)
+Defined in: [ui/src/components/schedule/event-dialog/ReservationFields.tsx:32](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/schedule/event-dialog/ReservationFields.tsx#L32)
 
 A room reservation's fields, laid out in the event dialog's own order so
 the two read alike: who (where an event has its name) beside the date and

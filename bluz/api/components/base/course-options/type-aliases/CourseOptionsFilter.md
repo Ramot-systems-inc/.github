@@ -8,7 +8,7 @@
 
 > **CourseOptionsFilter** = `object`
 
-Defined in: [ui/src/components/base/course-options.ts:13](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/course-options.ts#L13)
+Defined in: [ui/src/components/base/course-options.ts:13](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/base/course-options.ts#L13)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/components/base/course-options.ts:13](https://github.com/Ram
 
 > `optional` **rootId?**: [`CourseId`](../../../../api-shared/types/course/type-aliases/CourseId.md) \| `null`
 
-Defined in: [ui/src/components/base/course-options.ts:15](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/course-options.ts#L15)
+Defined in: [ui/src/components/base/course-options.ts:15](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/base/course-options.ts#L15)
 
 List only courses nested (at any depth) under this course.
 
@@ -26,7 +26,7 @@ List only courses nested (at any depth) under this course.
 
 > `optional` **searchQuery?**: `string`
 
-Defined in: [ui/src/components/base/course-options.ts:17](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/course-options.ts#L17)
+Defined in: [ui/src/components/base/course-options.ts:17](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/base/course-options.ts#L17)
 
 ***
 
@@ -34,4 +34,4 @@ Defined in: [ui/src/components/base/course-options.ts:17](https://github.com/Ram
 
 > `optional` **showShuffles?**: `boolean`
 
-Defined in: [ui/src/components/base/course-options.ts:16](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/course-options.ts#L16)
+Defined in: [ui/src/components/base/course-options.ts:16](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/base/course-options.ts#L16)

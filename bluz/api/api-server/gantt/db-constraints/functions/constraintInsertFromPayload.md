@@ -8,7 +8,7 @@
 
 > **constraintInsertFromPayload**(`body`): `object`
 
-Defined in: [ui/src/api-server/gantt/db-constraints.ts:89](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/gantt/db-constraints.ts#L89)
+Defined in: [ui/src/api-server/gantt/db-constraints.ts:89](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/gantt/db-constraints.ts#L89)
 
 Validates a client (or assistant) constraint payload and maps it to the
 row shape. Shared by the REST route and the AI tool so both enforce the

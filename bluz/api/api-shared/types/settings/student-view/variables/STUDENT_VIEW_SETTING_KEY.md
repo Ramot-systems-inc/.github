@@ -8,4 +8,4 @@
 
 > `const` **STUDENT\_VIEW\_SETTING\_KEY**: `"studentView"` = `"studentView"`
 
-Defined in: [ui/src/api-shared/types/settings/student-view.ts:4](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/settings/student-view.ts#L4)
+Defined in: [ui/src/api-shared/types/settings/student-view.ts:4](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/settings/student-view.ts#L4)

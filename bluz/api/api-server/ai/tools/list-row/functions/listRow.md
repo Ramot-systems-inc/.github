@@ -8,7 +8,7 @@
 
 > **listRow**(`summary`, `fields`): `Partial`\<[`AiEventSummary`](../../calendar/type-aliases/AiEventSummary.md)\>
 
-Defined in: [ui/src/api-server/ai/tools/list-row.ts:51](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/ai/tools/list-row.ts#L51)
+Defined in: [ui/src/api-server/ai/tools/list-row.ts:51](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/ai/tools/list-row.ts#L51)
 
 One list row: the base columns plus the requested extras, minus empty
 values. A week of meals would otherwise repeat the same `[]` and `false`

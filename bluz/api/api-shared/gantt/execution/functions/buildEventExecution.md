@@ -8,7 +8,7 @@
 
 > **buildEventExecution**(`args`): [`GanttEventExecution`](../../../types/gantt/execution/type-aliases/GanttEventExecution.md)
 
-Defined in: [ui/src/api-shared/gantt/execution.ts:62](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/gantt/execution.ts#L62)
+Defined in: [ui/src/api-shared/gantt/execution.ts:62](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/gantt/execution.ts#L62)
 
 Joins one gantt event's planned occurrences with its cut schedule events.
 

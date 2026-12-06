@@ -8,7 +8,7 @@
 
 > **CutPlanInput** = `object`
 
-Defined in: [ui/src/api-shared/gantt/cut-planner.ts:123](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/gantt/cut-planner.ts#L123)
+Defined in: [ui/src/api-shared/gantt/cut-planner.ts:123](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/gantt/cut-planner.ts#L123)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/api-shared/gantt/cut-planner.ts:123](https://github.com/Ramo
 
 > `optional` **breakfastTime?**: `string`
 
-Defined in: [ui/src/api-shared/gantt/cut-planner.ts:141](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/gantt/cut-planner.ts#L141)
+Defined in: [ui/src/api-shared/gantt/cut-planner.ts:141](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/gantt/cut-planner.ts#L141)
 
 Preferred meal times (`"HH:mm"`), blocked out as breaks during stacking. Any subset may be omitted.
 
@@ -26,7 +26,7 @@ Preferred meal times (`"HH:mm"`), blocked out as breaks during stacking. Any sub
 
 > **days**: `Record`\<`string`, [`CutPlanDayInput`](CutPlanDayInput.md)\>
 
-Defined in: [ui/src/api-shared/gantt/cut-planner.ts:128](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/gantt/cut-planner.ts#L128)
+Defined in: [ui/src/api-shared/gantt/cut-planner.ts:128](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/gantt/cut-planner.ts#L128)
 
 All days referenced by `weeks`, keyed by id.
 
@@ -36,7 +36,7 @@ All days referenced by `weeks`, keyed by id.
 
 > **dayStartTime**: `string`
 
-Defined in: [ui/src/api-shared/gantt/cut-planner.ts:134](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/gantt/cut-planner.ts#L134)
+Defined in: [ui/src/api-shared/gantt/cut-planner.ts:134](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/gantt/cut-planner.ts#L134)
 
 Day-start time for stacking, `"HH:mm"`.
 
@@ -46,7 +46,7 @@ Day-start time for stacking, `"HH:mm"`.
 
 > `optional` **dinnerTime?**: `string`
 
-Defined in: [ui/src/api-shared/gantt/cut-planner.ts:143](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/gantt/cut-planner.ts#L143)
+Defined in: [ui/src/api-shared/gantt/cut-planner.ts:143](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/gantt/cut-planner.ts#L143)
 
 ***
 
@@ -54,7 +54,7 @@ Defined in: [ui/src/api-shared/gantt/cut-planner.ts:143](https://github.com/Ramo
 
 > `optional` **eventIdsByModule?**: `Record`\<`string`, `string`[]\>
 
-Defined in: [ui/src/api-shared/gantt/cut-planner.ts:158](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/gantt/cut-planner.ts#L158)
+Defined in: [ui/src/api-shared/gantt/cut-planner.ts:158](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/gantt/cut-planner.ts#L158)
 
 Module id → the event ids it contains, for module-level constraints.
 
@@ -64,7 +64,7 @@ Module id → the event ids it contains, for module-level constraints.
 
 > **events**: [`CutPlanEventInput`](CutPlanEventInput.md)[]
 
-Defined in: [ui/src/api-shared/gantt/cut-planner.ts:129](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/gantt/cut-planner.ts#L129)
+Defined in: [ui/src/api-shared/gantt/cut-planner.ts:129](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/gantt/cut-planner.ts#L129)
 
 ***
 
@@ -72,7 +72,7 @@ Defined in: [ui/src/api-shared/gantt/cut-planner.ts:129](https://github.com/Ramo
 
 > `optional` **lunchTime?**: `string`
 
-Defined in: [ui/src/api-shared/gantt/cut-planner.ts:142](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/gantt/cut-planner.ts#L142)
+Defined in: [ui/src/api-shared/gantt/cut-planner.ts:142](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/gantt/cut-planner.ts#L142)
 
 ***
 
@@ -80,7 +80,7 @@ Defined in: [ui/src/api-shared/gantt/cut-planner.ts:142](https://github.com/Ramo
 
 > **mappings**: [`CutPlanMappingInput`](CutPlanMappingInput.md)[]
 
-Defined in: [ui/src/api-shared/gantt/cut-planner.ts:131](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/gantt/cut-planner.ts#L131)
+Defined in: [ui/src/api-shared/gantt/cut-planner.ts:131](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/gantt/cut-planner.ts#L131)
 
 Event-to-day mappings (`cMDA` rows with an `eventId`).
 
@@ -90,7 +90,7 @@ Event-to-day mappings (`cMDA` rows with an `eventId`).
 
 > `optional` **moduleConstraints?**: `object`[]
 
-Defined in: [ui/src/api-shared/gantt/cut-planner.ts:152](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/gantt/cut-planner.ts#L152)
+Defined in: [ui/src/api-shared/gantt/cut-planner.ts:152](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/gantt/cut-planner.ts#L152)
 
 Constraints owned by gantt modules, fanned out to their events.
 
@@ -112,7 +112,7 @@ Constraints owned by gantt modules, fanned out to their events.
 
 > `optional` **pins?**: [`CutPlanPinInput`](CutPlanPinInput.md)[]
 
-Defined in: [ui/src/api-shared/gantt/cut-planner.ts:164](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/gantt/cut-planner.ts#L164)
+Defined in: [ui/src/api-shared/gantt/cut-planner.ts:164](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/gantt/cut-planner.ts#L164)
 
 Week-template placements (#997). Each pins one occurrence of an event
 in one week to a weekday and clock time; everything else is planned
@@ -124,7 +124,7 @@ around it. An event with no occurrence in that week drops its pin.
 
 > `optional` **prayerTimes?**: `object`[]
 
-Defined in: [ui/src/api-shared/gantt/cut-planner.ts:150](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/gantt/cut-planner.ts#L150)
+Defined in: [ui/src/api-shared/gantt/cut-planner.ts:150](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/gantt/cut-planner.ts#L150)
 
 Prayer windows (`"HH:mm"` starts) read from the schedule settings by the
 server and handed in here — the pure planner has no way to reach Mongo.
@@ -149,7 +149,7 @@ and neither ever extends a day. See `PRAYER_RULES`.
 
 > **recurrenceExceptions**: [`CutPlanRecurrenceExceptionInput`](CutPlanRecurrenceExceptionInput.md)[]
 
-Defined in: [ui/src/api-shared/gantt/cut-planner.ts:132](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/gantt/cut-planner.ts#L132)
+Defined in: [ui/src/api-shared/gantt/cut-planner.ts:132](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/gantt/cut-planner.ts#L132)
 
 ***
 
@@ -157,7 +157,7 @@ Defined in: [ui/src/api-shared/gantt/cut-planner.ts:132](https://github.com/Ramo
 
 > **startDate**: `null` \| `string`
 
-Defined in: [ui/src/api-shared/gantt/cut-planner.ts:124](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/gantt/cut-planner.ts#L124)
+Defined in: [ui/src/api-shared/gantt/cut-planner.ts:124](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/gantt/cut-planner.ts#L124)
 
 ***
 
@@ -165,7 +165,7 @@ Defined in: [ui/src/api-shared/gantt/cut-planner.ts:124](https://github.com/Ramo
 
 > `optional` **weekendHomeStartTime?**: `string`
 
-Defined in: [ui/src/api-shared/gantt/cut-planner.ts:139](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/gantt/cut-planner.ts#L139)
+Defined in: [ui/src/api-shared/gantt/cut-planner.ts:139](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/gantt/cut-planner.ts#L139)
 
 Sunday start time (`"HH:mm"`) when the trainee was home (not on
 weekend duty). Falls back to `dayStartTime` when omitted.
@@ -176,6 +176,6 @@ weekend duty). Falls back to `dayStartTime` when omitted.
 
 > **weeks**: [`CutPlanWeekInput`](CutPlanWeekInput.md)[]
 
-Defined in: [ui/src/api-shared/gantt/cut-planner.ts:126](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/gantt/cut-planner.ts#L126)
+Defined in: [ui/src/api-shared/gantt/cut-planner.ts:126](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/gantt/cut-planner.ts#L126)
 
 Weeks in timeline (junction) order.

@@ -8,7 +8,7 @@
 
 > **ShufflesSectionProps** = `object`
 
-Defined in: [ui/src/components/gantt/syllabus-dialog/ShufflesSection.tsx:62](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/syllabus-dialog/ShufflesSection.tsx#L62)
+Defined in: [ui/src/components/gantt/syllabus-dialog/ShufflesSection.tsx:62](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/gantt/syllabus-dialog/ShufflesSection.tsx#L62)
 
 ## Properties
 
@@ -16,4 +16,4 @@ Defined in: [ui/src/components/gantt/syllabus-dialog/ShufflesSection.tsx:62](htt
 
 > **syllabusId**: [`GanttSyllabusId`](../../../../../api-shared/types/gantt/models/syllabus/type-aliases/GanttSyllabusId.md) \| `null`
 
-Defined in: [ui/src/components/gantt/syllabus-dialog/ShufflesSection.tsx:63](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/syllabus-dialog/ShufflesSection.tsx#L63)
+Defined in: [ui/src/components/gantt/syllabus-dialog/ShufflesSection.tsx:63](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/gantt/syllabus-dialog/ShufflesSection.tsx#L63)

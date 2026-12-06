@@ -8,7 +8,7 @@
 
 > **EventNoteIndicator**(`__namedParameters`): `Element` \| `null`
 
-Defined in: [ui/src/components/gantt/EventNoteIndicator.tsx:26](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/EventNoteIndicator.tsx#L26)
+Defined in: [ui/src/components/gantt/EventNoteIndicator.tsx:26](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/gantt/EventNoteIndicator.tsx#L26)
 
 Small note icon beside a gantt event title. Hovering shows the note, so the
 user sees it without opening the edit dialog (#773). Renders nothing for an

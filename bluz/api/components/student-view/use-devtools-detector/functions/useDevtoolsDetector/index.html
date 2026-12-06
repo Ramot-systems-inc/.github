@@ -979,13 +979,13 @@
 <blockquote>
 <p><strong>useDevtoolsDetector</strong>(<code>enabled</code>): <code>void</code></p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/student-view/use-devtools-detector.ts#L50">ui/src/components/student-view/use-devtools-detector.ts:50</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/student-view/use-devtools-detector.ts#L34">ui/src/components/student-view/use-devtools-detector.ts:34</a></p>
 <p>Best-effort detection of browser DevTools on the student board (#1085).</p>
-<p>Two heuristics: a docked panel (window-size gap), and an undocked one,
-caught by a console-logged object whose <code>id</code> getter only runs when the
-console is open and renders it. Neither is proof; both are reported to
-the server, which logs the attempt against the session. Nothing changes
-on screen.</p>
+<p>A console-logged object whose <code>id</code> getter only runs when the console is
+open and renders it. Not proof; reported to the server, which logs the
+attempt against the session. Nothing changes on screen.</p>
+<p>No window-size heuristic: the outer/inner gap also comes from zoom,
+sidebars and OS chrome, and raised too many false positives.</p>
 <h2 id="parameters">Parameters<a class="headerlink" href="#parameters" title="Permanent link">&para;</a></h2>
 <h3 id="enabled">enabled<a class="headerlink" href="#enabled" title="Permanent link">&para;</a></h3>
 <p><code>boolean</code></p>

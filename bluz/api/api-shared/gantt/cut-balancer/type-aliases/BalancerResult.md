@@ -8,7 +8,7 @@
 
 > **BalancerResult** = `object`
 
-Defined in: [ui/src/api-shared/gantt/cut-balancer.ts:78](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/gantt/cut-balancer.ts#L78)
+Defined in: [ui/src/api-shared/gantt/cut-balancer.ts:78](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/gantt/cut-balancer.ts#L78)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/api-shared/gantt/cut-balancer.ts:78](https://github.com/Ramo
 
 > **moves**: [`SpillMove`](SpillMove.md)[]
 
-Defined in: [ui/src/api-shared/gantt/cut-balancer.ts:80](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/gantt/cut-balancer.ts#L80)
+Defined in: [ui/src/api-shared/gantt/cut-balancer.ts:80](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/gantt/cut-balancer.ts#L80)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [ui/src/api-shared/gantt/cut-balancer.ts:80](https://github.com/Ramo
 
 > **overflows**: [`WeekOverflow`](WeekOverflow.md)[]
 
-Defined in: [ui/src/api-shared/gantt/cut-balancer.ts:81](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/gantt/cut-balancer.ts#L81)
+Defined in: [ui/src/api-shared/gantt/cut-balancer.ts:81](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/gantt/cut-balancer.ts#L81)
 
 ***
 
@@ -32,4 +32,4 @@ Defined in: [ui/src/api-shared/gantt/cut-balancer.ts:81](https://github.com/Ramo
 
 > **slotsByDay**: `Map`\<`string`, [`BalancerSlot`](BalancerSlot.md)[]\>
 
-Defined in: [ui/src/api-shared/gantt/cut-balancer.ts:79](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/gantt/cut-balancer.ts#L79)
+Defined in: [ui/src/api-shared/gantt/cut-balancer.ts:79](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/gantt/cut-balancer.ts#L79)

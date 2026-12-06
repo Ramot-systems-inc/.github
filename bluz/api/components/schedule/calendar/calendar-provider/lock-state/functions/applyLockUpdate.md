@@ -8,7 +8,7 @@
 
 > **applyLockUpdate**(`state`, `eventId`, `lock`, `options`, `unlockedById?`): [`LockState`](../type-aliases/LockState.md)
 
-Defined in: [ui/src/components/schedule/calendar/calendar-provider/lock-state.ts:70](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/calendar/calendar-provider/lock-state.ts#L70)
+Defined in: [ui/src/components/schedule/calendar/calendar-provider/lock-state.ts:70](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/schedule/calendar/calendar-provider/lock-state.ts#L70)
 
 Apply a single lock or unlock update to the lock state.
 

@@ -8,7 +8,7 @@
 
 > **CourseTreeDiagram**(): `Element`
 
-Defined in: [ui/src/components/schedule-rules/CourseTreeDiagram.tsx:26](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule-rules/CourseTreeDiagram.tsx#L26)
+Defined in: [ui/src/components/schedule-rules/CourseTreeDiagram.tsx:26](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/schedule-rules/CourseTreeDiagram.tsx#L26)
 
 R-53: the course tree. Every student is in Bis90 and in at most one of the
 exclusive courses, so their separate syllabuses never constrain each other.

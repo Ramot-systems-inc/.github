@@ -8,4 +8,4 @@
 
 > `const` **FUN\_INSIGHTS**: [`InsightGenerator`](../../../types/type-aliases/InsightGenerator.md)[]
 
-Defined in: [ui/src/components/gantt/curriculum-view/components/insights/generators/fun.ts:106](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/curriculum-view/components/insights/generators/fun.ts#L106)
+Defined in: [ui/src/components/gantt/curriculum-view/components/insights/generators/fun.ts:106](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/gantt/curriculum-view/components/insights/generators/fun.ts#L106)

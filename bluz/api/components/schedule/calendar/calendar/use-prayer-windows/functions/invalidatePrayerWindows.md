@@ -8,7 +8,7 @@
 
 > **invalidatePrayerWindows**(): `void`
 
-Defined in: [ui/src/components/schedule/calendar/calendar/use-prayer-windows.ts:19](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/calendar/calendar/use-prayer-windows.ts#L19)
+Defined in: [ui/src/components/schedule/calendar/calendar/use-prayer-windows.ts:19](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/schedule/calendar/calendar/use-prayer-windows.ts#L19)
 
 Refetch the shown week's prayer windows, e.g. after the week was linked to
 another template or a template's prayer times changed. The current tint

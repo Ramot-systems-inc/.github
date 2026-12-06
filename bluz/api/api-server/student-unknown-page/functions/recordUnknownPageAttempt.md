@@ -6,15 +6,21 @@
 
 # Function: recordUnknownPageAttempt()
 
-> **recordUnknownPageAttempt**(): `Promise`\<`void`\>
+> **recordUnknownPageAttempt**(`path`): `Promise`\<`void`\>
 
-Defined in: [ui/src/api-server/student-unknown-page.ts:18](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/student-unknown-page.ts#L18)
+Defined in: [ui/src/api-server/student-unknown-page.ts:13](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/student-unknown-page.ts#L13)
 
 Logs a Hanich request for a non-API page that does not exist (#1085).
-Called from `not-found.tsx`; `/api/*` misses are logged by the API
-catch-all, so they are skipped here and never counted twice.
+Called from the root `[...unknown]` page, which only real misses reach;
+`/api/*` misses are logged by the API catch-all.
 
 Never throws: the student must see the same 404 either way.
+
+## Parameters
+
+### path
+
+`string`
 
 ## Returns
 

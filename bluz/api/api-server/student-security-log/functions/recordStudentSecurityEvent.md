@@ -8,7 +8,7 @@
 
 > **recordStudentSecurityEvent**(`userId`, `action`, `detail`, `ip?`, `userAgent?`): `void`
 
-Defined in: [ui/src/api-server/student-security-log.ts:145](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/student-security-log.ts#L145)
+Defined in: [ui/src/api-server/student-security-log.ts:145](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/student-security-log.ts#L145)
 
 Records a suspected malicious attempt by a student (or an unattributable
 caller) on that day's student time record.

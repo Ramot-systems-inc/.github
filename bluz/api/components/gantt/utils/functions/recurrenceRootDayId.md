@@ -8,7 +8,7 @@
 
 > **recurrenceRootDayId**(`eventId`, `mappings`, `linearDays`): `string` \| `undefined`
 
-Defined in: [ui/src/components/gantt/utils.tsx:64](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/utils.tsx#L64)
+Defined in: [ui/src/components/gantt/utils.tsx:64](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/gantt/utils.tsx#L64)
 
 The day a recurrence echoes from: the event's earliest mapped day on the
 timeline, as the cut and the student-load view root it. Map order is not

@@ -914,6 +914,34 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#parameters" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parameters
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Parameters">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#path" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        path
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#returns" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -949,13 +977,16 @@
 <p><a href="../../../../">TypeDoc API</a> / <a href="../../">api-server/student-unknown-page</a> / recordUnknownPageAttempt</p>
 <h1 id="function-recordunknownpageattempt">Function: recordUnknownPageAttempt()<a class="headerlink" href="#function-recordunknownpageattempt" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p><strong>recordUnknownPageAttempt</strong>(): <code>Promise</code>\&lt;<code>void</code>&gt;</p>
+<p><strong>recordUnknownPageAttempt</strong>(<code>path</code>): <code>Promise</code>\&lt;<code>void</code>&gt;</p>
 </blockquote>
-<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/student-unknown-page.ts#L18">ui/src/api-server/student-unknown-page.ts:18</a></p>
+<p>Defined in: <a href="https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/student-unknown-page.ts#L13">ui/src/api-server/student-unknown-page.ts:13</a></p>
 <p>Logs a Hanich request for a non-API page that does not exist (#1085).
-Called from <code>not-found.tsx</code>; <code>/api/*</code> misses are logged by the API
-catch-all, so they are skipped here and never counted twice.</p>
+Called from the root <code>[...unknown]</code> page, which only real misses reach;
+<code>/api/*</code> misses are logged by the API catch-all.</p>
 <p>Never throws: the student must see the same 404 either way.</p>
+<h2 id="parameters">Parameters<a class="headerlink" href="#parameters" title="Permanent link">&para;</a></h2>
+<h3 id="path">path<a class="headerlink" href="#path" title="Permanent link">&para;</a></h3>
+<p><code>string</code></p>
 <h2 id="returns">Returns<a class="headerlink" href="#returns" title="Permanent link">&para;</a></h2>
 <p><code>Promise</code>\&lt;<code>void</code>&gt;</p>
 

@@ -8,7 +8,7 @@
 
 > **snapshotRangeOf**(`snapshot`, `events`): \{ `rangeEnd`: `Date`; `rangeStart`: `Date`; \} \| `undefined`
 
-Defined in: [ui/src/api-shared/snapshot-range.ts:34](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/snapshot-range.ts#L34)
+Defined in: [ui/src/api-shared/snapshot-range.ts:34](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/snapshot-range.ts#L34)
 
 The range a snapshot covers: the one stored at capture time, else (for
 snapshots taken before ranges were stored) the span of its own events.

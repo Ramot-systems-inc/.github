@@ -8,7 +8,7 @@
 
 > **tlsTrustErrorCode**(`error`): `string` \| `null`
 
-Defined in: [ui/src/api-server/ai/tls.ts:37](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/ai/tls.ts#L37)
+Defined in: [ui/src/api-server/ai/tls.ts:37](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/ai/tls.ts#L37)
 
 The TLS trust code behind a failed fetch, if that is what it was. `fetch`
 wraps the socket error in `TypeError: fetch failed` with the real one in

@@ -8,7 +8,7 @@
 
 > **ApiWeekTemplateSavePayload** = `object`
 
-Defined in: [ui/src/api-shared/types/week-template.ts:91](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/week-template.ts#L91)
+Defined in: [ui/src/api-shared/types/week-template.ts:91](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/week-template.ts#L91)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/api-shared/types/week-template.ts:91](https://github.com/Ram
 
 > `optional` **applyToCutWeeks?**: `boolean`
 
-Defined in: [ui/src/api-shared/types/week-template.ts:94](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/week-template.ts#L94)
+Defined in: [ui/src/api-shared/types/week-template.ts:94](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/week-template.ts#L94)
 
 Retime the untouched events of weeks already cut from this template.
 
@@ -26,4 +26,4 @@ Retime the untouched events of weeks already cut from this template.
 
 > **events**: [`DbEventDocument`](../../event/type-aliases/DbEventDocument.md)[]
 
-Defined in: [ui/src/api-shared/types/week-template.ts:92](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/week-template.ts#L92)
+Defined in: [ui/src/api-shared/types/week-template.ts:92](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/week-template.ts#L92)

@@ -8,7 +8,7 @@
 
 > **eventMappingWeeks**(`eventId`, `mappings`, `days`, `weekNumbers`): [`EventMappingWeek`](../type-aliases/EventMappingWeek.md)[]
 
-Defined in: [ui/src/components/gantt/module-dialog/EventMappingBadge.tsx:93](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/module-dialog/EventMappingBadge.tsx#L93)
+Defined in: [ui/src/components/gantt/module-dialog/EventMappingBadge.tsx:93](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/gantt/module-dialog/EventMappingBadge.tsx#L93)
 
 Where an event is allotted gantt time (#1065), by week. A mapping with 0
 minutes keeps the event documented but out of the cut, so it does not count.

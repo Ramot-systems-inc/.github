@@ -8,7 +8,7 @@
 
 > **apiGetMultipleEvents**(`eventIds`, `iterationId?`): `Promise`\<`Partial`\<`Record`\<`string`, [`Event`](../../../api-shared/types/event/type-aliases/Event.md)\>\>\>
 
-Defined in: [ui/src/api-client/calendar.ts:58](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-client/calendar.ts#L58)
+Defined in: [ui/src/api-client/calendar.ts:58](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-client/calendar.ts#L58)
 
 Fetches several events by id in one round-trip. The route
 (`app/api/event/route.ts`) filters out malformed ids and silently omits

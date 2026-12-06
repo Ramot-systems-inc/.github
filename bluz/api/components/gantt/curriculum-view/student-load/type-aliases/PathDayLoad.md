@@ -8,7 +8,7 @@
 
 > **PathDayLoad** = `object`
 
-Defined in: [ui/src/components/gantt/curriculum-view/student-load.ts:56](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/curriculum-view/student-load.ts#L56)
+Defined in: [ui/src/components/gantt/curriculum-view/student-load.ts:56](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/gantt/curriculum-view/student-load.ts#L56)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/components/gantt/curriculum-view/student-load.ts:56](https:/
 
 > **breakMinutes**: `number`
 
-Defined in: [ui/src/components/gantt/curriculum-view/student-load.ts:60](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/curriculum-view/student-load.ts#L60)
+Defined in: [ui/src/components/gantt/curriculum-view/student-load.ts:60](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/gantt/curriculum-view/student-load.ts#L60)
 
 Of `minutes`, the time in break events (meals…).
 
@@ -26,7 +26,7 @@ Of `minutes`, the time in break events (meals…).
 
 > **bySyllabus**: `object`[]
 
-Defined in: [ui/src/components/gantt/curriculum-view/student-load.ts:62](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/curriculum-view/student-load.ts#L62)
+Defined in: [ui/src/components/gantt/curriculum-view/student-load.ts:62](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/gantt/curriculum-view/student-load.ts#L62)
 
 Minutes per syllabus on this path, largest first.
 
@@ -44,7 +44,7 @@ Minutes per syllabus on this path, largest first.
 
 > **minutes**: `number`
 
-Defined in: [ui/src/components/gantt/curriculum-view/student-load.ts:58](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/curriculum-view/student-load.ts#L58)
+Defined in: [ui/src/components/gantt/curriculum-view/student-load.ts:58](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/gantt/curriculum-view/student-load.ts#L58)
 
 ***
 
@@ -52,4 +52,4 @@ Defined in: [ui/src/components/gantt/curriculum-view/student-load.ts:58](https:/
 
 > **pathId**: `string`
 
-Defined in: [ui/src/components/gantt/curriculum-view/student-load.ts:57](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/curriculum-view/student-load.ts#L57)
+Defined in: [ui/src/components/gantt/curriculum-view/student-load.ts:57](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/gantt/curriculum-view/student-load.ts#L57)

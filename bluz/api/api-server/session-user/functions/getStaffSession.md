@@ -8,7 +8,7 @@
 
 > **getStaffSession**(): `Promise`\<`AuthSessionUser` & `object` \| `null`\>
 
-Defined in: [ui/src/api-server/session-user.ts:189](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/session-user.ts#L189)
+Defined in: [ui/src/api-server/session-user.ts:189](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/session-user.ts#L189)
 
 Non-throwing clearance check for *page* (RSC) code, where a throw becomes a
 500 rather than a 403. Callers redirect on `false`. Route handlers must use

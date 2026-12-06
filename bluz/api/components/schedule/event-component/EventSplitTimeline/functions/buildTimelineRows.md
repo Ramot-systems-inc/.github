@@ -8,7 +8,7 @@
 
 > **buildTimelineRows**(`pieces`): `TimelineRow`[]
 
-Defined in: [ui/src/components/schedule/event-component/EventSplitTimeline.tsx:31](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/event-component/EventSplitTimeline.tsx#L31)
+Defined in: [ui/src/components/schedule/event-component/EventSplitTimeline.tsx:31](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/schedule/event-component/EventSplitTimeline.tsx#L31)
 
 Flattens the pieces into an itinerary: every piece is a stop, a working
 stretch and a stop; consecutive pieces are joined by a break stretch.

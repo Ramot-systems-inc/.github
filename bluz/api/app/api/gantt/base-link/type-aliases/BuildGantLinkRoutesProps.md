@@ -8,7 +8,7 @@
 
 > **BuildGantLinkRoutesProps**\<`TEntity`\> = `object`
 
-Defined in: [ui/src/app/api/gantt/base-link.ts:17](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/app/api/gantt/base-link.ts#L17)
+Defined in: [ui/src/app/api/gantt/base-link.ts:17](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/app/api/gantt/base-link.ts#L17)
 
 ## Type Parameters
 
@@ -22,4 +22,4 @@ Defined in: [ui/src/app/api/gantt/base-link.ts:17](https://github.com/Ramot-syst
 
 > **dbSet**: [`BasicGantLinkOperations`](BasicGantLinkOperations.md)\<`TEntity`\>
 
-Defined in: [ui/src/app/api/gantt/base-link.ts:18](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/app/api/gantt/base-link.ts#L18)
+Defined in: [ui/src/app/api/gantt/base-link.ts:18](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/app/api/gantt/base-link.ts#L18)

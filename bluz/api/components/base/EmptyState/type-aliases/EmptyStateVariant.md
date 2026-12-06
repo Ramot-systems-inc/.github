@@ -8,7 +8,7 @@
 
 > **EmptyStateVariant** = `"empty"` \| `"filtered"`
 
-Defined in: [ui/src/components/base/EmptyState.tsx:13](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/EmptyState.tsx#L13)
+Defined in: [ui/src/components/base/EmptyState.tsx:13](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/base/EmptyState.tsx#L13)
 
 "Nothing here yet" and "your filters excluded everything" are different
 problems with different fixes, so they get different icons and different

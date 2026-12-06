@@ -8,7 +8,7 @@
 
 > **useTemplateUrl**(): `void`
 
-Defined in: [ui/src/components/week-templates/use-load-template.ts:81](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/week-templates/use-load-template.ts#L81)
+Defined in: [ui/src/components/week-templates/use-load-template.ts:81](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/week-templates/use-load-template.ts#L81)
 
 Every template has its own editing URL, `/?template=<id>`. Opening that URL
 opens the template once the first fetch lands. While a template is open,

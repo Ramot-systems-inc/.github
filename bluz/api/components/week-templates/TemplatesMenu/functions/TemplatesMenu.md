@@ -8,7 +8,7 @@
 
 > **TemplatesMenu**(): `Element`
 
-Defined in: [ui/src/components/week-templates/TemplatesMenu.tsx:46](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/week-templates/TemplatesMenu.tsx#L46)
+Defined in: [ui/src/components/week-templates/TemplatesMenu.tsx:46](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/week-templates/TemplatesMenu.tsx#L46)
 
 Toolbar entry to week templates (#997): see which template the shown week
 is linked to and relink it without a re-cut, open one for editing in the

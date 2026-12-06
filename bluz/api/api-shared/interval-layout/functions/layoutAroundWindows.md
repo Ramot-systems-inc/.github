@@ -8,7 +8,7 @@
 
 > **layoutAroundWindows**(`start`, `workingMs`, `windows`, `options?`): [`Interval`](../type-aliases/Interval.md)[]
 
-Defined in: [ui/src/api-shared/interval-layout.ts:77](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/interval-layout.ts#L77)
+Defined in: [ui/src/api-shared/interval-layout.ts:77](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/interval-layout.ts#L77)
 
 Lays `workingMs` of continuous work starting at `start`, stepping over every
 window in its path.

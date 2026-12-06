@@ -8,7 +8,7 @@
 
 > **emptyRunAround**(`at`, `obstacles`, `window`): [`Interval`](../../../../../../api-shared/interval-layout/type-aliases/Interval.md) \| `null`
 
-Defined in: [ui/src/components/schedule/calendar/calendar/bucket-fill.ts:14](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/calendar/calendar/bucket-fill.ts#L14)
+Defined in: [ui/src/components/schedule/calendar/calendar/bucket-fill.ts:14](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/schedule/calendar/calendar/bucket-fill.ts#L14)
 
 The empty run of time around `at`, like a paint-bucket fill: it spreads up
 to the nearest obstacle ending before `at` (or the window's start) and down

@@ -8,7 +8,7 @@
 
 > **POST**: (`request`, `context?`) => `Promise`\<`Response`\>
 
-Defined in: [ui/src/app/api/gantt/modules/route.ts:6](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/app/api/gantt/modules/route.ts#L6)
+Defined in: [ui/src/app/api/gantt/modules/route.ts:6](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/app/api/gantt/modules/route.ts#L6)
 
 ## Parameters
 

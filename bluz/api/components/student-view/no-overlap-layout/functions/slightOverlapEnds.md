@@ -8,7 +8,7 @@
 
 > **slightOverlapEnds**\<`TEvent`\>(`events`, `accessors`): `Map`\<`TEvent`, `Date`\>
 
-Defined in: [ui/src/components/student-view/no-overlap-layout.ts:38](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/student-view/no-overlap-layout.ts#L38)
+Defined in: [ui/src/components/student-view/no-overlap-layout.ts:38](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/student-view/no-overlap-layout.ts#L38)
 
 For each event that runs at most [SLIGHT\_OVERLAP\_MS](../variables/SLIGHT_OVERLAP_MS.md) into a later
 one, the later event's start: where the layout should consider it ended.

@@ -6,7 +6,7 @@
 
 # Enumeration: RoomSource
 
-Defined in: [ui/src/api-shared/types/room.ts:6](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/room.ts#L6)
+Defined in: [ui/src/api-shared/types/room.ts:6](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/room.ts#L6)
 
 ## Enumeration Members
 
@@ -14,7 +14,7 @@ Defined in: [ui/src/api-shared/types/room.ts:6](https://github.com/Ramot-systems
 
 > **Custom**: `0`
 
-Defined in: [ui/src/api-shared/types/room.ts:7](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/room.ts#L7)
+Defined in: [ui/src/api-shared/types/room.ts:7](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/room.ts#L7)
 
 ***
 
@@ -22,4 +22,4 @@ Defined in: [ui/src/api-shared/types/room.ts:7](https://github.com/Ramot-systems
 
 > **Hive**: `1`
 
-Defined in: [ui/src/api-shared/types/room.ts:8](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/room.ts#L8)
+Defined in: [ui/src/api-shared/types/room.ts:8](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/room.ts#L8)

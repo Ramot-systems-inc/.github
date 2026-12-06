@@ -8,7 +8,7 @@
 
 > `const` **recurrenceExceptionApi**: `object`
 
-Defined in: [ui/src/api-client/gantt/recurrence-exceptions.ts:93](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-client/gantt/recurrence-exceptions.ts#L93)
+Defined in: [ui/src/api-client/gantt/recurrence-exceptions.ts:93](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-client/gantt/recurrence-exceptions.ts#L93)
 
 ## Type Declaration
 

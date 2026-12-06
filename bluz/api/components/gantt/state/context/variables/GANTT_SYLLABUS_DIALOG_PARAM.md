@@ -8,6 +8,6 @@
 
 > `const` **GANTT\_SYLLABUS\_DIALOG\_PARAM**: `"gs"` = `"gs"`
 
-Defined in: [ui/src/components/gantt/state/context.ts:44](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/state/context.ts#L44)
+Defined in: [ui/src/components/gantt/state/context.ts:44](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/gantt/state/context.ts#L44)
 
 Query param persisting the open syllabus dialog's syllabus id across refresh.

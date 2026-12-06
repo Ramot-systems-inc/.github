@@ -8,7 +8,7 @@
 
 > **FilterRoom**(`__namedParameters`): `Element`
 
-Defined in: [ui/src/components/header/FilterRoom.tsx:19](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/header/FilterRoom.tsx#L19)
+Defined in: [ui/src/components/header/FilterRoom.tsx:19](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/header/FilterRoom.tsx#L19)
 
 Narrows the calendar to a set of rooms (#1018): their events only, and in
 the day view their columns only, so a schedule with many rooms stays legible.

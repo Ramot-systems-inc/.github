@@ -8,7 +8,7 @@
 
 > **buildGantLinkRoutes**\<`TEntity`\>(`__namedParameters`): `object`
 
-Defined in: [ui/src/app/api/gantt/base-link.ts:63](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/app/api/gantt/base-link.ts#L63)
+Defined in: [ui/src/app/api/gantt/base-link.ts:63](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/app/api/gantt/base-link.ts#L63)
 
 ## Type Parameters
 

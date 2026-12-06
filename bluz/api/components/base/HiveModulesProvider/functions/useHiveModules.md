@@ -8,7 +8,7 @@
 
 > **useHiveModules**(): [`HiveModulesContextState`](../type-aliases/HiveModulesContextState.md)
 
-Defined in: [ui/src/components/base/HiveModulesProvider.tsx:95](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/HiveModulesProvider.tsx#L95)
+Defined in: [ui/src/components/base/HiveModulesProvider.tsx:95](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/base/HiveModulesProvider.tsx#L95)
 
 ## Returns
 

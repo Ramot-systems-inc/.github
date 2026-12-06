@@ -8,7 +8,7 @@
 
 > `const` **ACCESS\_TOKEN\_PREFIX**: `"bluz_pat_"` = `"bluz_pat_"`
 
-Defined in: [ui/src/api-shared/types/access-token.ts:14](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/access-token.ts#L14)
+Defined in: [ui/src/api-shared/types/access-token.ts:14](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/access-token.ts#L14)
 
 Every token starts with this, so secret scanners (and people) can spot a
 leaked one. The CLI keys its header choice off it too.

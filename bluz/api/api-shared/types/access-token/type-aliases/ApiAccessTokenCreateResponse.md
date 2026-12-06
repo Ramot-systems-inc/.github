@@ -8,7 +8,7 @@
 
 > **ApiAccessTokenCreateResponse** = `object`
 
-Defined in: [ui/src/api-shared/types/access-token.ts:63](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/access-token.ts#L63)
+Defined in: [ui/src/api-shared/types/access-token.ts:63](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/access-token.ts#L63)
 
 `token` is the plaintext secret. Shown once — the server keeps only its hash.
 
@@ -18,7 +18,7 @@ Defined in: [ui/src/api-shared/types/access-token.ts:63](https://github.com/Ramo
 
 > **accessToken**: [`AccessTokenSummary`](AccessTokenSummary.md)
 
-Defined in: [ui/src/api-shared/types/access-token.ts:65](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/access-token.ts#L65)
+Defined in: [ui/src/api-shared/types/access-token.ts:65](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/access-token.ts#L65)
 
 ***
 
@@ -26,4 +26,4 @@ Defined in: [ui/src/api-shared/types/access-token.ts:65](https://github.com/Ramo
 
 > **token**: `string`
 
-Defined in: [ui/src/api-shared/types/access-token.ts:64](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/access-token.ts#L64)
+Defined in: [ui/src/api-shared/types/access-token.ts:64](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/access-token.ts#L64)

@@ -8,7 +8,7 @@
 
 > `const` **POST**: (`request`, `context?`) => `Promise`\<`Response`\>
 
-Defined in: [ui/src/app/api/gantt/curriculums/\[id\]/cut/route.ts:62](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/app/api/gantt/curriculums/[id]/cut/route.ts#L62)
+Defined in: [ui/src/app/api/gantt/curriculums/\[id\]/cut/route.ts:62](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/app/api/gantt/curriculums/[id]/cut/route.ts#L62)
 
 POST: materialize a published, linked curriculum into schedule events in the
 linked iteration's database. All inputs are derived server-side from the id.

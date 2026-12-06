@@ -8,7 +8,7 @@
 
 > **ParentJunctionConfig** = `object`
 
-Defined in: [ui/src/api-server/gantt/db-base.ts:176](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/gantt/db-base.ts#L176)
+Defined in: [ui/src/api-server/gantt/db-base.ts:176](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/gantt/db-base.ts#L176)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/api-server/gantt/db-base.ts:176](https://github.com/Ramot-sy
 
 > **cardinality**: `"many"` \| `"one"`
 
-Defined in: [ui/src/api-server/gantt/db-base.ts:203](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/gantt/db-base.ts#L203)
+Defined in: [ui/src/api-server/gantt/db-base.ts:203](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/gantt/db-base.ts#L203)
 
 How many parents a child may have. Every junction table has a composite
 `(parent, child)` primary key, so the schema permits many everywhere;
@@ -34,7 +34,7 @@ this records the *domain* rule the schema doesn't express.
 
 > `optional` **nextSortOrder?**: (`parentId`) => `SQL`
 
-Defined in: [ui/src/api-server/gantt/db-base.ts:209](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/gantt/db-base.ts#L209)
+Defined in: [ui/src/api-server/gantt/db-base.ts:209](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/gantt/db-base.ts#L209)
 
 `sort_order` expression for a child appended under `parentId`. Set on
 ordered junctions so a new child lands last instead of on the column
@@ -56,7 +56,7 @@ default (0), which put it first after a reload (#761).
 
 > `optional` **outputKey?**: `string`
 
-Defined in: [ui/src/api-server/gantt/db-base.ts:191](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/gantt/db-base.ts#L191)
+Defined in: [ui/src/api-server/gantt/db-base.ts:191](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/gantt/db-base.ts#L191)
 
 Field name the parent is surfaced under on read. Defaults to
 `parentKey`; set it when the read shape differs, e.g. a `"many"`
@@ -68,7 +68,7 @@ junction that wants a plural name for its array.
 
 > **parentKey**: `string`
 
-Defined in: [ui/src/api-server/gantt/db-base.ts:184](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/gantt/db-base.ts#L184)
+Defined in: [ui/src/api-server/gantt/db-base.ts:184](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/gantt/db-base.ts#L184)
 
 Column on the junction table holding the parent id. Doubles as the key
 `createNewItem` reads the parent out of the create payload, so it must
@@ -81,7 +81,7 @@ different name.
 
 > **selfKey**: `string`
 
-Defined in: [ui/src/api-server/gantt/db-base.ts:185](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/gantt/db-base.ts#L185)
+Defined in: [ui/src/api-server/gantt/db-base.ts:185](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/gantt/db-base.ts#L185)
 
 ***
 
@@ -89,4 +89,4 @@ Defined in: [ui/src/api-server/gantt/db-base.ts:185](https://github.com/Ramot-sy
 
 > **table**: `PgTableWithColumns`\<`any`\>
 
-Defined in: [ui/src/api-server/gantt/db-base.ts:177](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/gantt/db-base.ts#L177)
+Defined in: [ui/src/api-server/gantt/db-base.ts:177](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/gantt/db-base.ts#L177)

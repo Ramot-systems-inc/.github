@@ -8,7 +8,7 @@
 
 > **courseDndAccessibility**(`courses`, `instructors`): `object`
 
-Defined in: [ui/src/components/settings-dialog/tabs/global/course-settings/course-dnd-announcements.ts:15](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/settings-dialog/tabs/global/course-settings/course-dnd-announcements.ts#L15)
+Defined in: [ui/src/components/settings-dialog/tabs/global/course-settings/course-dnd-announcements.ts:15](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/settings-dialog/tabs/global/course-settings/course-dnd-announcements.ts#L15)
 
 Hebrew screen-reader text for the course builder's drag and drop (#885).
 dnd-kit's defaults are English and name items by their internal ids.

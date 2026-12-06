@@ -8,7 +8,7 @@
 
 > **templateSlotOf**(`event`): `object`
 
-Defined in: [ui/src/api-shared/types/week-template.ts:223](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/week-template.ts#L223)
+Defined in: [ui/src/api-shared/types/week-template.ts:223](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/week-template.ts#L223)
 
 Where a template event sits in its week: weekday 0–6 and minutes of day.
 

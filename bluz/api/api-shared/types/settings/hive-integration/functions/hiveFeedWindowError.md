@@ -8,7 +8,7 @@
 
 > **hiveFeedWindowError**(`value`): `string` \| `null`
 
-Defined in: [ui/src/api-shared/types/settings/hive-integration.ts:101](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/settings/hive-integration.ts#L101)
+Defined in: [ui/src/api-shared/types/settings/hive-integration.ts:101](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/settings/hive-integration.ts#L101)
 
 Why a feed window cannot be used, in Hebrew, or null when it can.
 

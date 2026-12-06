@@ -8,7 +8,7 @@
 
 > **diffEventFields**(`before`, `after`): [`EventFieldChange`](../../types/event-history/type-aliases/EventFieldChange.md)[]
 
-Defined in: [ui/src/api-shared/event-history.ts:65](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/event-history.ts#L65)
+Defined in: [ui/src/api-shared/event-history.ts:65](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/event-history.ts#L65)
 
 Field-level diff between two versions of an event document.
 

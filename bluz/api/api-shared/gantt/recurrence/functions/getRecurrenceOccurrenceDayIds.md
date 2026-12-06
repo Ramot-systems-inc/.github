@@ -8,7 +8,7 @@
 
 > **getRecurrenceOccurrenceDayIds**(`__namedParameters`): `Set`\<`string`\>
 
-Defined in: [ui/src/api-shared/gantt/recurrence.ts:71](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/gantt/recurrence.ts#L71)
+Defined in: [ui/src/api-shared/gantt/recurrence.ts:71](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/gantt/recurrence.ts#L71)
 
 The day ids a recurring event echoes onto, excluding its start day and any
 excepted days (deleted occurrences or occurrences materialized into their

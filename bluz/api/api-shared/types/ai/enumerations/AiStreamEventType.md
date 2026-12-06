@@ -6,7 +6,7 @@
 
 # Enumeration: AiStreamEventType
 
-Defined in: [ui/src/api-shared/types/ai.ts:136](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/ai.ts#L136)
+Defined in: [ui/src/api-shared/types/ai.ts:136](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/ai.ts#L136)
 
 ## Enumeration Members
 
@@ -14,7 +14,7 @@ Defined in: [ui/src/api-shared/types/ai.ts:136](https://github.com/Ramot-systems
 
 > **Choice**: `"choice"`
 
-Defined in: [ui/src/api-shared/types/ai.ts:150](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/ai.ts#L150)
+Defined in: [ui/src/api-shared/types/ai.ts:150](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/ai.ts#L150)
 
 The model is asking the human to pick between options.
 
@@ -24,7 +24,7 @@ The model is asking the human to pick between options.
 
 > **Delta**: `"delta"`
 
-Defined in: [ui/src/api-shared/types/ai.ts:138](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/ai.ts#L138)
+Defined in: [ui/src/api-shared/types/ai.ts:138](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/ai.ts#L138)
 
 A fragment of the assistant's visible answer.
 
@@ -34,7 +34,7 @@ A fragment of the assistant's visible answer.
 
 > **Done**: `"done"`
 
-Defined in: [ui/src/api-shared/types/ai.ts:158](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/ai.ts#L158)
+Defined in: [ui/src/api-shared/types/ai.ts:158](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/ai.ts#L158)
 
 Terminal success frame.
 
@@ -44,7 +44,7 @@ Terminal success frame.
 
 > **Error**: `"error"`
 
-Defined in: [ui/src/api-shared/types/ai.ts:160](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/ai.ts#L160)
+Defined in: [ui/src/api-shared/types/ai.ts:160](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/ai.ts#L160)
 
 Terminal failure frame.
 
@@ -54,7 +54,7 @@ Terminal failure frame.
 
 > **Reasoning**: `"reasoning"`
 
-Defined in: [ui/src/api-shared/types/ai.ts:143](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/ai.ts#L143)
+Defined in: [ui/src/api-shared/types/ai.ts:143](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/ai.ts#L143)
 
 A fragment of the model's private reasoning. Rendered collapsed: it is
 what makes an answer trustworthy, and noise the rest of the time.
@@ -65,7 +65,7 @@ what makes an answer trustworthy, and noise the rest of the time.
 
 > **ReasoningDelta**: `"reasoning_delta"`
 
-Defined in: [ui/src/api-shared/types/ai.ts:148](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/ai.ts#L148)
+Defined in: [ui/src/api-shared/types/ai.ts:148](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/ai.ts#L148)
 
 A fragment of a reasoning model's chain-of-thought, sent on a wire
 channel separate from the visible answer. Shown collapsed by default.
@@ -76,7 +76,7 @@ channel separate from the visible answer. Shown collapsed by default.
 
 > **ToolProposal**: `"tool_proposal"`
 
-Defined in: [ui/src/api-shared/types/ai.ts:156](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/ai.ts#L156)
+Defined in: [ui/src/api-shared/types/ai.ts:156](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/ai.ts#L156)
 
 A write tool needs the human to approve it before it runs.
 
@@ -86,7 +86,7 @@ A write tool needs the human to approve it before it runs.
 
 > **ToolResult**: `"tool_result"`
 
-Defined in: [ui/src/api-shared/types/ai.ts:154](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/ai.ts#L154)
+Defined in: [ui/src/api-shared/types/ai.ts:154](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/ai.ts#L154)
 
 A read tool finished; carries a short human-readable summary.
 
@@ -96,6 +96,6 @@ A read tool finished; carries a short human-readable summary.
 
 > **ToolStart**: `"tool_start"`
 
-Defined in: [ui/src/api-shared/types/ai.ts:152](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/ai.ts#L152)
+Defined in: [ui/src/api-shared/types/ai.ts:152](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/ai.ts#L152)
 
 A read tool started running.

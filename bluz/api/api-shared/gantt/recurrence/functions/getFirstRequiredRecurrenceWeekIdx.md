@@ -8,7 +8,7 @@
 
 > **getFirstRequiredRecurrenceWeekIdx**(`recurrenceStartDate`, `weeks`, `dateOf`): `number`
 
-Defined in: [ui/src/api-shared/gantt/recurrence.ts:165](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/gantt/recurrence.ts#L165)
+Defined in: [ui/src/api-shared/gantt/recurrence.ts:165](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/gantt/recurrence.ts#L165)
 
 Index of the first timeline week the recurrence must cover, given its
 configured start date (#468). Returns 0 when there is no start date or it

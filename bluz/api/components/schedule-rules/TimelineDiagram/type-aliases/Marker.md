@@ -8,7 +8,7 @@
 
 > **Marker** = `object`
 
-Defined in: [ui/src/components/schedule-rules/TimelineDiagram.tsx:38](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule-rules/TimelineDiagram.tsx#L38)
+Defined in: [ui/src/components/schedule-rules/TimelineDiagram.tsx:38](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/schedule-rules/TimelineDiagram.tsx#L38)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/components/schedule-rules/TimelineDiagram.tsx:38](https://gi
 
 > **at**: `string`
 
-Defined in: [ui/src/components/schedule-rules/TimelineDiagram.tsx:38](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule-rules/TimelineDiagram.tsx#L38)
+Defined in: [ui/src/components/schedule-rules/TimelineDiagram.tsx:38](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/schedule-rules/TimelineDiagram.tsx#L38)
 
 ***
 
@@ -24,4 +24,4 @@ Defined in: [ui/src/components/schedule-rules/TimelineDiagram.tsx:38](https://gi
 
 > `optional` **label?**: `string`
 
-Defined in: [ui/src/components/schedule-rules/TimelineDiagram.tsx:38](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule-rules/TimelineDiagram.tsx#L38)
+Defined in: [ui/src/components/schedule-rules/TimelineDiagram.tsx:38](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/schedule-rules/TimelineDiagram.tsx#L38)

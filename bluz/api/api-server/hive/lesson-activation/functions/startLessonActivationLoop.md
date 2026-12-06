@@ -8,7 +8,7 @@
 
 > **startLessonActivationLoop**(): `void`
 
-Defined in: [ui/src/api-server/hive/lesson-activation.ts:260](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/hive/lesson-activation.ts#L260)
+Defined in: [ui/src/api-server/hive/lesson-activation.ts:260](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/hive/lesson-activation.ts#L260)
 
 Starts the activation timer. Idempotent, and a no-op without service
 credentials so dev machines and unit runs stay quiet.

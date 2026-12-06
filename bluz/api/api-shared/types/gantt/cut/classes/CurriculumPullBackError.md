@@ -6,7 +6,7 @@
 
 # Class: CurriculumPullBackError
 
-Defined in: [ui/src/api-shared/types/gantt/cut.ts:336](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/gantt/cut.ts#L336)
+Defined in: [ui/src/api-shared/types/gantt/cut.ts:336](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/gantt/cut.ts#L336)
 
 Thrown by the client wrapper when a pull-back is rejected. Carries the coded
 reason (no linked iteration / nothing to pull back) so the dialog can render
@@ -26,7 +26,7 @@ a specific Hebrew message instead of a generic network error.
 
 > **new CurriculumPullBackError**(`payload`): `CurriculumPullBackError`
 
-Defined in: [ui/src/api-shared/types/gantt/cut.ts:342](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/gantt/cut.ts#L342)
+Defined in: [ui/src/api-shared/types/gantt/cut.ts:342](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/gantt/cut.ts#L342)
 
 #### Parameters
 
@@ -48,7 +48,7 @@ Defined in: [ui/src/api-shared/types/gantt/cut.ts:342](https://github.com/Ramot-
 
 > `readonly` **code**: [`CurriculumPullBackErrorCode`](../type-aliases/CurriculumPullBackErrorCode.md)
 
-Defined in: [ui/src/api-shared/types/gantt/cut.ts:340](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/gantt/cut.ts#L340)
+Defined in: [ui/src/api-shared/types/gantt/cut.ts:340](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/gantt/cut.ts#L340)
 
 #### Implementation of
 

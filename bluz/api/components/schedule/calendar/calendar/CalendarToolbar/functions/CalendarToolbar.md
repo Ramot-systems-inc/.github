@@ -8,7 +8,7 @@
 
 > **CalendarToolbar**(`props`): `Element`
 
-Defined in: [ui/src/components/schedule/calendar/calendar/CalendarToolbar.tsx:54](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/calendar/calendar/CalendarToolbar.tsx#L54)
+Defined in: [ui/src/components/schedule/calendar/calendar/CalendarToolbar.tsx:54](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/schedule/calendar/calendar/CalendarToolbar.tsx#L54)
 
 Custom header toolbar for the calendar containing navigation controls, a date picker, and view selectors.
 

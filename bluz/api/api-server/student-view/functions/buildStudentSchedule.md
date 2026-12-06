@@ -8,7 +8,7 @@
 
 > **buildStudentSchedule**(`date`, `controller`, `ownGroups?`): `Promise`\<[`ApiStudentScheduleGetResponse`](../../../api-shared/types/student-view/type-aliases/ApiStudentScheduleGetResponse.md)\>
 
-Defined in: [ui/src/api-server/student-view.ts:231](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/student-view.ts#L231)
+Defined in: [ui/src/api-server/student-view.ts:231](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/student-view.ts#L231)
 
 Builds the student projection of a single day's schedule.
 

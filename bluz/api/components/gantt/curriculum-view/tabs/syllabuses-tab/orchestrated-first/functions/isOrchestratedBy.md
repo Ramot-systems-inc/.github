@@ -8,7 +8,7 @@
 
 > **isOrchestratedBy**(`syllabusId`, `userId`, `state`): `boolean`
 
-Defined in: [ui/src/components/gantt/curriculum-view/tabs/syllabuses-tab/orchestrated-first.ts:8](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/curriculum-view/tabs/syllabuses-tab/orchestrated-first.ts#L8)
+Defined in: [ui/src/components/gantt/curriculum-view/tabs/syllabuses-tab/orchestrated-first.ts:8](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/gantt/curriculum-view/tabs/syllabuses-tab/orchestrated-first.ts#L8)
 
 True when `userId` orchestrates any module (by default) or event of the syllabus.
 

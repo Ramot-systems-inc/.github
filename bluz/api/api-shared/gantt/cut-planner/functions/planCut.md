@@ -8,7 +8,7 @@
 
 > **planCut**(`input`, `options?`): [`CutPlan`](../type-aliases/CutPlan.md)
 
-Defined in: [ui/src/api-shared/gantt/cut-planner.ts:388](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/gantt/cut-planner.ts#L388)
+Defined in: [ui/src/api-shared/gantt/cut-planner.ts:388](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/gantt/cut-planner.ts#L388)
 
 ## Parameters
 

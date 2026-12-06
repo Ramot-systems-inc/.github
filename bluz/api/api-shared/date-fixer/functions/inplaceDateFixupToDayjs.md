@@ -8,7 +8,7 @@
 
 > **inplaceDateFixupToDayjs**\<`T`\>(`item`, `fieldName`): `T`
 
-Defined in: [ui/src/api-shared/date-fixer.ts:44](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/date-fixer.ts#L44)
+Defined in: [ui/src/api-shared/date-fixer.ts:44](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/date-fixer.ts#L44)
 
 Client-side: mutates `item[fieldName]` into a `Dayjs` in place.
 

@@ -8,7 +8,7 @@
 
 > **purgeGoogleEvents**(`userId`, `scope`): `Promise`\<[`ApiGoogleCalendarPurgeResponse`](../../../../api-shared/types/google-calendar/type-aliases/ApiGoogleCalendarPurgeResponse.md)\>
 
-Defined in: [ui/src/api-server/google/google-calendar-service.ts:1164](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/google/google-calendar-service.ts#L1164)
+Defined in: [ui/src/api-server/google/google-calendar-service.ts:1164](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/google/google-calendar-service.ts#L1164)
 
 Removes Bluz-tagged events from the user's linked Google calendar — the
 orphaned ones, or all of them. Never touches events created by hand in

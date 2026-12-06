@@ -8,7 +8,7 @@
 
 > **ApiWeekTemplateApplyResult** = `object`
 
-Defined in: [ui/src/api-shared/types/week-template.ts:103](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/week-template.ts#L103)
+Defined in: [ui/src/api-shared/types/week-template.ts:103](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/week-template.ts#L103)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/api-shared/types/week-template.ts:103](https://github.com/Ra
 
 > **skippedConflicts**: `number`
 
-Defined in: [ui/src/api-shared/types/week-template.ts:108](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/week-template.ts#L108)
+Defined in: [ui/src/api-shared/types/week-template.ts:108](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/week-template.ts#L108)
 
 Events left alone because a person edited them after the cut.
 
@@ -26,7 +26,7 @@ Events left alone because a person edited them after the cut.
 
 > **updatedEvents**: `number`
 
-Defined in: [ui/src/api-shared/types/week-template.ts:106](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/week-template.ts#L106)
+Defined in: [ui/src/api-shared/types/week-template.ts:106](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/week-template.ts#L106)
 
 ***
 
@@ -34,6 +34,6 @@ Defined in: [ui/src/api-shared/types/week-template.ts:106](https://github.com/Ra
 
 > **weeks**: `number`
 
-Defined in: [ui/src/api-shared/types/week-template.ts:105](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/week-template.ts#L105)
+Defined in: [ui/src/api-shared/types/week-template.ts:105](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/week-template.ts#L105)
 
 Cut weeks the template was re-applied to.

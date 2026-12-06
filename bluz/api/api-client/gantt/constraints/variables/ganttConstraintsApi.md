@@ -8,7 +8,7 @@
 
 > `const` **ganttConstraintsApi**: `object`
 
-Defined in: [ui/src/api-client/gantt/constraints.ts:210](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-client/gantt/constraints.ts#L210)
+Defined in: [ui/src/api-client/gantt/constraints.ts:210](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-client/gantt/constraints.ts#L210)
 
 Client-side API client wrapper for managing Gantt constraints.
 Provides endpoints for retrieving, creating, updating, and deleting constraints.

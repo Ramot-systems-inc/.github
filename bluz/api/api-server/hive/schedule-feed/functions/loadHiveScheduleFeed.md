@@ -8,7 +8,7 @@
 
 > **loadHiveScheduleFeed**(`now?`): `Promise`\<[`HiveScheduleFeed`](../type-aliases/HiveScheduleFeed.md) \| `null`\>
 
-Defined in: [ui/src/api-server/hive/schedule-feed.ts:448](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/hive/schedule-feed.ts#L448)
+Defined in: [ui/src/api-server/hive/schedule-feed.ts:448](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/hive/schedule-feed.ts#L448)
 
 The current iteration's schedule as a Hive feed, resolved with the Bluz
 service account (the feed is fetched by a machine, never a browser).

@@ -8,7 +8,7 @@
 
 > **pickNextDay**(`dayNameSet`): [`GanttDayIndex`](../../../../../../../api-shared/types/gantt/models/day/enumerations/GanttDayIndex.md) \| `null`
 
-Defined in: [ui/src/components/gantt/curriculum-view/components/WorkTimePanel/utils.ts:19](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/curriculum-view/components/WorkTimePanel/utils.ts#L19)
+Defined in: [ui/src/components/gantt/curriculum-view/components/WorkTimePanel/utils.ts:19](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/gantt/curriculum-view/components/WorkTimePanel/utils.ts#L19)
 
 ## Parameters
 

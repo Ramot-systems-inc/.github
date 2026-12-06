@@ -8,7 +8,7 @@
 
 > **CutWeekSelectProps** = `object`
 
-Defined in: [ui/src/components/gantt/cut-dialog/CutWeekSelect.tsx:13](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/cut-dialog/CutWeekSelect.tsx#L13)
+Defined in: [ui/src/components/gantt/cut-dialog/CutWeekSelect.tsx:13](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/gantt/cut-dialog/CutWeekSelect.tsx#L13)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/components/gantt/cut-dialog/CutWeekSelect.tsx:13](https://gi
 
 > `optional` **emptyLabel?**: `string`
 
-Defined in: [ui/src/components/gantt/cut-dialog/CutWeekSelect.tsx:20](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/cut-dialog/CutWeekSelect.tsx#L20)
+Defined in: [ui/src/components/gantt/cut-dialog/CutWeekSelect.tsx:20](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/gantt/cut-dialog/CutWeekSelect.tsx#L20)
 
 The `""` option's label; the whole gantt by default.
 
@@ -26,7 +26,7 @@ The `""` option's label; the whole gantt by default.
 
 > **label**: `string`
 
-Defined in: [ui/src/components/gantt/cut-dialog/CutWeekSelect.tsx:14](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/cut-dialog/CutWeekSelect.tsx#L14)
+Defined in: [ui/src/components/gantt/cut-dialog/CutWeekSelect.tsx:14](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/gantt/cut-dialog/CutWeekSelect.tsx#L14)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [ui/src/components/gantt/cut-dialog/CutWeekSelect.tsx:14](https://gi
 
 > **onChange**: (`weekId`) => `void`
 
-Defined in: [ui/src/components/gantt/cut-dialog/CutWeekSelect.tsx:18](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/cut-dialog/CutWeekSelect.tsx#L18)
+Defined in: [ui/src/components/gantt/cut-dialog/CutWeekSelect.tsx:18](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/gantt/cut-dialog/CutWeekSelect.tsx#L18)
 
 #### Parameters
 
@@ -52,7 +52,7 @@ Defined in: [ui/src/components/gantt/cut-dialog/CutWeekSelect.tsx:18](https://gi
 
 > **value**: `string`
 
-Defined in: [ui/src/components/gantt/cut-dialog/CutWeekSelect.tsx:17](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/cut-dialog/CutWeekSelect.tsx#L17)
+Defined in: [ui/src/components/gantt/cut-dialog/CutWeekSelect.tsx:17](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/gantt/cut-dialog/CutWeekSelect.tsx#L17)
 
 Selected week id; `""` ⇒ the empty option.
 
@@ -62,4 +62,4 @@ Selected week id; `""` ⇒ the empty option.
 
 > **weeks**: [`ApiCutWeek`](../../../../../api-shared/types/gantt/cut/type-aliases/ApiCutWeek.md)[]
 
-Defined in: [ui/src/components/gantt/cut-dialog/CutWeekSelect.tsx:15](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/cut-dialog/CutWeekSelect.tsx#L15)
+Defined in: [ui/src/components/gantt/cut-dialog/CutWeekSelect.tsx:15](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/gantt/cut-dialog/CutWeekSelect.tsx#L15)

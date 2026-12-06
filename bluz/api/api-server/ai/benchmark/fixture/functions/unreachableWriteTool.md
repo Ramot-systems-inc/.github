@@ -8,7 +8,7 @@
 
 > **unreachableWriteTool**(`name`, `title`, `description`, `danger`, `parameters`): [`AiTool`](../../../tools/types/type-aliases/AiTool.md)\<`Record`\<`string`, `unknown`\>\>
 
-Defined in: [ui/src/api-server/ai/benchmark/fixture.ts:388](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/ai/benchmark/fixture.ts#L388)
+Defined in: [ui/src/api-server/ai/benchmark/fixture.ts:388](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/ai/benchmark/fixture.ts#L388)
 
 Builds a write tool that cannot write.
 

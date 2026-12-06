@@ -8,7 +8,7 @@
 
 > **OpenModuleDialog** = (`syllabusId`, `moduleId`, `eventId?`) => `void`
 
-Defined in: [ui/src/components/gantt/state/context.ts:18](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/state/context.ts#L18)
+Defined in: [ui/src/components/gantt/state/context.ts:18](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/gantt/state/context.ts#L18)
 
 ## Parameters
 

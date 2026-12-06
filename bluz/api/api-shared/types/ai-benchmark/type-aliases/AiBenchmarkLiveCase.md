@@ -8,7 +8,7 @@
 
 > **AiBenchmarkLiveCase** = `object`
 
-Defined in: [ui/src/api-shared/types/ai-benchmark.ts:73](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/ai-benchmark.ts#L73)
+Defined in: [ui/src/api-shared/types/ai-benchmark.ts:73](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/ai-benchmark.ts#L73)
 
 One case as the run progresses, for the live view.
 
@@ -18,7 +18,7 @@ One case as the run progresses, for the live view.
 
 > **id**: `string`
 
-Defined in: [ui/src/api-shared/types/ai-benchmark.ts:74](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/ai-benchmark.ts#L74)
+Defined in: [ui/src/api-shared/types/ai-benchmark.ts:74](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/ai-benchmark.ts#L74)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [ui/src/api-shared/types/ai-benchmark.ts:74](https://github.com/Ramo
 
 > **prompt**: `string`
 
-Defined in: [ui/src/api-shared/types/ai-benchmark.ts:76](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/ai-benchmark.ts#L76)
+Defined in: [ui/src/api-shared/types/ai-benchmark.ts:76](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/ai-benchmark.ts#L76)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [ui/src/api-shared/types/ai-benchmark.ts:76](https://github.com/Ramo
 
 > `optional` **result?**: [`AiBenchmarkCase`](AiBenchmarkCase.md)
 
-Defined in: [ui/src/api-shared/types/ai-benchmark.ts:81](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/ai-benchmark.ts#L81)
+Defined in: [ui/src/api-shared/types/ai-benchmark.ts:81](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/ai-benchmark.ts#L81)
 
 Set once the case is done.
 
@@ -44,7 +44,7 @@ Set once the case is done.
 
 > **state**: [`AiBenchmarkCaseState`](../enumerations/AiBenchmarkCaseState.md)
 
-Defined in: [ui/src/api-shared/types/ai-benchmark.ts:77](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/ai-benchmark.ts#L77)
+Defined in: [ui/src/api-shared/types/ai-benchmark.ts:77](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/ai-benchmark.ts#L77)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [ui/src/api-shared/types/ai-benchmark.ts:77](https://github.com/Ramo
 
 > **title**: `string`
 
-Defined in: [ui/src/api-shared/types/ai-benchmark.ts:75](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/ai-benchmark.ts#L75)
+Defined in: [ui/src/api-shared/types/ai-benchmark.ts:75](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/ai-benchmark.ts#L75)
 
 ***
 
@@ -60,6 +60,6 @@ Defined in: [ui/src/api-shared/types/ai-benchmark.ts:75](https://github.com/Ramo
 
 > **toolCalls**: `string`[]
 
-Defined in: [ui/src/api-shared/types/ai-benchmark.ts:79](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/ai-benchmark.ts#L79)
+Defined in: [ui/src/api-shared/types/ai-benchmark.ts:79](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/ai-benchmark.ts#L79)
 
 Tools called so far; grows while the case runs.

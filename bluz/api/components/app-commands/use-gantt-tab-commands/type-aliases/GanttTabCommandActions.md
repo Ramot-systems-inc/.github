@@ -8,7 +8,7 @@
 
 > **GanttTabCommandActions** = `object`
 
-Defined in: [ui/src/components/app-commands/use-gantt-tab-commands.tsx:55](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/app-commands/use-gantt-tab-commands.tsx#L55)
+Defined in: [ui/src/components/app-commands/use-gantt-tab-commands.tsx:55](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/app-commands/use-gantt-tab-commands.tsx#L55)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/components/app-commands/use-gantt-tab-commands.tsx:55](https
 
 > **selectedTabIndex**: `number`
 
-Defined in: [ui/src/components/app-commands/use-gantt-tab-commands.tsx:56](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/app-commands/use-gantt-tab-commands.tsx#L56)
+Defined in: [ui/src/components/app-commands/use-gantt-tab-commands.tsx:56](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/app-commands/use-gantt-tab-commands.tsx#L56)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [ui/src/components/app-commands/use-gantt-tab-commands.tsx:56](https
 
 > **setSelectedTabIndex**: (`index`) => `void`
 
-Defined in: [ui/src/components/app-commands/use-gantt-tab-commands.tsx:57](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/app-commands/use-gantt-tab-commands.tsx#L57)
+Defined in: [ui/src/components/app-commands/use-gantt-tab-commands.tsx:57](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/app-commands/use-gantt-tab-commands.tsx#L57)
 
 #### Parameters
 

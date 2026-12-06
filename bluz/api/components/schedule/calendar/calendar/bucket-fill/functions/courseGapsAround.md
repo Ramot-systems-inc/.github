@@ -8,7 +8,7 @@
 
 > **courseGapsAround**(`at`, `obstacles`, `window`, `filteredCourses`, `courses`): [`SlotGap`](../type-aliases/SlotGap.md)[]
 
-Defined in: [ui/src/components/schedule/calendar/calendar/bucket-fill.ts:52](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/calendar/calendar/bucket-fill.ts#L52)
+Defined in: [ui/src/components/schedule/calendar/calendar/bucket-fill.ts:52](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/schedule/calendar/calendar/bucket-fill.ts#L52)
 
 The gap fill under the calendar's course filter (#1063). With no course
 filtered, one course-less run, as before. With courses filtered, one run

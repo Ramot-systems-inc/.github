@@ -8,7 +8,7 @@
 
 > **TargetOption** = `object`
 
-Defined in: [ui/src/components/gantt/module-dialog/constraints/types.ts:4](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/module-dialog/constraints/types.ts#L4)
+Defined in: [ui/src/components/gantt/module-dialog/constraints/types.ts:4](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/gantt/module-dialog/constraints/types.ts#L4)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/components/gantt/module-dialog/constraints/types.ts:4](https
 
 > **id**: `string`
 
-Defined in: [ui/src/components/gantt/module-dialog/constraints/types.ts:5](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/module-dialog/constraints/types.ts#L5)
+Defined in: [ui/src/components/gantt/module-dialog/constraints/types.ts:5](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/gantt/module-dialog/constraints/types.ts#L5)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [ui/src/components/gantt/module-dialog/constraints/types.ts:5](https
 
 > **label**: `string`
 
-Defined in: [ui/src/components/gantt/module-dialog/constraints/types.ts:6](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/module-dialog/constraints/types.ts#L6)
+Defined in: [ui/src/components/gantt/module-dialog/constraints/types.ts:6](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/gantt/module-dialog/constraints/types.ts#L6)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [ui/src/components/gantt/module-dialog/constraints/types.ts:6](https
 
 > **syllabusId**: `string`
 
-Defined in: [ui/src/components/gantt/module-dialog/constraints/types.ts:9](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/module-dialog/constraints/types.ts#L9)
+Defined in: [ui/src/components/gantt/module-dialog/constraints/types.ts:9](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/gantt/module-dialog/constraints/types.ts#L9)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [ui/src/components/gantt/module-dialog/constraints/types.ts:9](https
 
 > **title**: `string`
 
-Defined in: [ui/src/components/gantt/module-dialog/constraints/types.ts:7](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/module-dialog/constraints/types.ts#L7)
+Defined in: [ui/src/components/gantt/module-dialog/constraints/types.ts:7](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/gantt/module-dialog/constraints/types.ts#L7)
 
 ***
 
@@ -48,4 +48,4 @@ Defined in: [ui/src/components/gantt/module-dialog/constraints/types.ts:7](https
 
 > **type**: `"event"` \| `"module"`
 
-Defined in: [ui/src/components/gantt/module-dialog/constraints/types.ts:8](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/module-dialog/constraints/types.ts#L8)
+Defined in: [ui/src/components/gantt/module-dialog/constraints/types.ts:8](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/gantt/module-dialog/constraints/types.ts#L8)

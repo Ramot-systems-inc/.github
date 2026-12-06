@@ -8,7 +8,7 @@
 
 > **AiChoiceOption** = `object`
 
-Defined in: [ui/src/api-shared/types/ai.ts:86](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/ai.ts#L86)
+Defined in: [ui/src/api-shared/types/ai.ts:86](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/ai.ts#L86)
 
 One selectable answer in an [AiStreamEventType.Choice](../enumerations/AiStreamEventType.md#choice) prompt.
 
@@ -18,7 +18,7 @@ One selectable answer in an [AiStreamEventType.Choice](../enumerations/AiStreamE
 
 > `optional` **description?**: `string`
 
-Defined in: [ui/src/api-shared/types/ai.ts:92](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/ai.ts#L92)
+Defined in: [ui/src/api-shared/types/ai.ts:92](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/ai.ts#L92)
 
 Optional one-line clarification under the label.
 
@@ -28,7 +28,7 @@ Optional one-line clarification under the label.
 
 > **label**: `string`
 
-Defined in: [ui/src/api-shared/types/ai.ts:90](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/ai.ts#L90)
+Defined in: [ui/src/api-shared/types/ai.ts:90](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/ai.ts#L90)
 
 Hebrew label on the button.
 
@@ -38,6 +38,6 @@ Hebrew label on the button.
 
 > **value**: `string`
 
-Defined in: [ui/src/api-shared/types/ai.ts:88](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/ai.ts#L88)
+Defined in: [ui/src/api-shared/types/ai.ts:88](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/ai.ts#L88)
 
 Sent back to the model verbatim.

@@ -8,7 +8,7 @@
 
 > `const` **authenticate**: (`token`) => `Promise`\<[`AccessTokenDocument`](../../../type-aliases/AccessTokenDocument.md) \| `null`\> = `authenticateToken`
 
-Defined in: [ui/src/api-server/db-access-tokens.ts:179](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/db-access-tokens.ts#L179)
+Defined in: [ui/src/api-server/db-access-tokens.ts:179](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/db-access-tokens.ts#L179)
 
 Resolve a presented token to its document, or null when it is malformed,
 unknown, revoked or expired. Expiry is checked here rather than left to the

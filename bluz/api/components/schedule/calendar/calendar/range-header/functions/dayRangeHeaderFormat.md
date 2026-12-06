@@ -8,7 +8,7 @@
 
 > **dayRangeHeaderFormat**(`__namedParameters`): `string`
 
-Defined in: [ui/src/components/schedule/calendar/calendar/range-header.ts:11](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/calendar/calendar/range-header.ts#L11)
+Defined in: [ui/src/components/schedule/calendar/calendar/range-header.ts:11](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/schedule/calendar/calendar/range-header.ts#L11)
 
 The calendar's week/day range header, e.g. `05 - 11 בספטמבר 2026`.
 

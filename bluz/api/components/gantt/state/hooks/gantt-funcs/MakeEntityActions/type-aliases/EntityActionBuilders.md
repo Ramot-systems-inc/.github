@@ -8,7 +8,7 @@
 
 > **EntityActionBuilders**\<`TEntity`, `TContainerId`\> = `object`
 
-Defined in: [ui/src/components/gantt/state/hooks/gantt-funcs/MakeEntityActions.tsx:14](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/state/hooks/gantt-funcs/MakeEntityActions.tsx#L14)
+Defined in: [ui/src/components/gantt/state/hooks/gantt-funcs/MakeEntityActions.tsx:14](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/gantt/state/hooks/gantt-funcs/MakeEntityActions.tsx#L14)
 
 Per-entity dispatch builders. Payload key names differ per entity
 (e.g. ADD_MODULE carries `{ module, syllabusId }` while ADD_EVENT carries
@@ -31,7 +31,7 @@ reducer action here.
 
 > **add**: (`entity`, `containerId`) => [`Action`](../../../../reducers/actions/type-aliases/Action.md)
 
-Defined in: [ui/src/components/gantt/state/hooks/gantt-funcs/MakeEntityActions.tsx:18](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/state/hooks/gantt-funcs/MakeEntityActions.tsx#L18)
+Defined in: [ui/src/components/gantt/state/hooks/gantt-funcs/MakeEntityActions.tsx:18](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/gantt/state/hooks/gantt-funcs/MakeEntityActions.tsx#L18)
 
 #### Parameters
 
@@ -53,7 +53,7 @@ Defined in: [ui/src/components/gantt/state/hooks/gantt-funcs/MakeEntityActions.t
 
 > `optional` **discard?**: (`id`) => [`Action`](../../../../reducers/actions/type-aliases/Action.md)
 
-Defined in: [ui/src/components/gantt/state/hooks/gantt-funcs/MakeEntityActions.tsx:26](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/state/hooks/gantt-funcs/MakeEntityActions.tsx#L26)
+Defined in: [ui/src/components/gantt/state/hooks/gantt-funcs/MakeEntityActions.tsx:26](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/gantt/state/hooks/gantt-funcs/MakeEntityActions.tsx#L26)
 
 Deletes a doc outright rather than unlinking it from `containerId`
 (unlike `remove`). Used to undo an optimistic `create` by discarding
@@ -75,7 +75,7 @@ its temp entity — see `create`'s `buildOptimistic` parameter (#381).
 
 > **remove**: (`containerId`, `id`) => [`Action`](../../../../reducers/actions/type-aliases/Action.md)
 
-Defined in: [ui/src/components/gantt/state/hooks/gantt-funcs/MakeEntityActions.tsx:20](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/state/hooks/gantt-funcs/MakeEntityActions.tsx#L20)
+Defined in: [ui/src/components/gantt/state/hooks/gantt-funcs/MakeEntityActions.tsx:20](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/gantt/state/hooks/gantt-funcs/MakeEntityActions.tsx#L20)
 
 #### Parameters
 
@@ -97,7 +97,7 @@ Defined in: [ui/src/components/gantt/state/hooks/gantt-funcs/MakeEntityActions.t
 
 > **update**: (`id`, `updates`) => [`Action`](../../../../reducers/actions/type-aliases/Action.md)
 
-Defined in: [ui/src/components/gantt/state/hooks/gantt-funcs/MakeEntityActions.tsx:19](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/state/hooks/gantt-funcs/MakeEntityActions.tsx#L19)
+Defined in: [ui/src/components/gantt/state/hooks/gantt-funcs/MakeEntityActions.tsx:19](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/gantt/state/hooks/gantt-funcs/MakeEntityActions.tsx#L19)
 
 #### Parameters
 

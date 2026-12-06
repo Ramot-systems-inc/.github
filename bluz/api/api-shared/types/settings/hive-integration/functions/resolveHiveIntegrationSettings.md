@@ -8,7 +8,7 @@
 
 > **resolveHiveIntegrationSettings**(`value`): [`HiveIntegrationSettings`](../type-aliases/HiveIntegrationSettings.md)
 
-Defined in: [ui/src/api-shared/types/settings/hive-integration.ts:124](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/settings/hive-integration.ts#L124)
+Defined in: [ui/src/api-shared/types/settings/hive-integration.ts:124](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/settings/hive-integration.ts#L124)
 
 A stored setting made safe to act on: a missing or corrupt driver falls
 back to the activator (behaviour before the setting), an unusable

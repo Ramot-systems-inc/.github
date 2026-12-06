@@ -8,7 +8,7 @@
 
 > **AiBenchmarkCaseSpec** = `object`
 
-Defined in: [ui/src/api-server/ai/benchmark/cases.ts:50](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/ai/benchmark/cases.ts#L50)
+Defined in: [ui/src/api-server/ai/benchmark/cases.ts:50](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/ai/benchmark/cases.ts#L50)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/api-server/ai/benchmark/cases.ts:50](https://github.com/Ramo
 
 > **checks**: `object`[]
 
-Defined in: [ui/src/api-server/ai/benchmark/cases.ts:54](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/ai/benchmark/cases.ts#L54)
+Defined in: [ui/src/api-server/ai/benchmark/cases.ts:54](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/ai/benchmark/cases.ts#L54)
 
 #### detail
 
@@ -48,7 +48,7 @@ Shown when the check fails, to explain what was expected.
 
 > **id**: `string`
 
-Defined in: [ui/src/api-server/ai/benchmark/cases.ts:51](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/ai/benchmark/cases.ts#L51)
+Defined in: [ui/src/api-server/ai/benchmark/cases.ts:51](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/ai/benchmark/cases.ts#L51)
 
 ***
 
@@ -56,7 +56,7 @@ Defined in: [ui/src/api-server/ai/benchmark/cases.ts:51](https://github.com/Ramo
 
 > **prompt**: `string`
 
-Defined in: [ui/src/api-server/ai/benchmark/cases.ts:53](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/ai/benchmark/cases.ts#L53)
+Defined in: [ui/src/api-server/ai/benchmark/cases.ts:53](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/ai/benchmark/cases.ts#L53)
 
 ***
 
@@ -64,4 +64,4 @@ Defined in: [ui/src/api-server/ai/benchmark/cases.ts:53](https://github.com/Ramo
 
 > **title**: `string`
 
-Defined in: [ui/src/api-server/ai/benchmark/cases.ts:52](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/ai/benchmark/cases.ts#L52)
+Defined in: [ui/src/api-server/ai/benchmark/cases.ts:52](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/ai/benchmark/cases.ts#L52)

@@ -8,7 +8,7 @@
 
 > **instructorBusyIntervals**(`instructor`, `events`): [`BusyInterval`](../type-aliases/BusyInterval.md)[]
 
-Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:203](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/CalendarFilterProvider.tsx#L203)
+Defined in: [ui/src/components/base/CalendarFilterProvider.tsx:203](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/base/CalendarFilterProvider.tsx#L203)
 
 The spans `instructor` instructs or lectures in. Parked events are off the
 grid and keep no one busy.

@@ -8,7 +8,7 @@
 
 > **MessageHandlerType** = `SharedMessageHandlerType`\<[`MessageTypes`](../../../settings/enumerations/MessageTypes.md)\>
 
-Defined in: [ui/src/components/SessionWs.tsx:28](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/SessionWs.tsx#L28)
+Defined in: [ui/src/components/SessionWs.tsx:28](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/SessionWs.tsx#L28)
 
 Handler callback for processing incoming WebSocket messages on the client.
 

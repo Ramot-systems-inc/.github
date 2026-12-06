@@ -8,7 +8,7 @@
 
 > **StudentSecurityEvent** = `object`
 
-Defined in: [ui/src/api-shared/types/student-view.ts:220](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/student-view.ts#L220)
+Defined in: [ui/src/api-shared/types/student-view.ts:220](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/student-view.ts#L220)
 
 One recorded attempt.
 
@@ -18,7 +18,7 @@ One recorded attempt.
 
 > **action**: [`StudentSecurityAction`](../enumerations/StudentSecurityAction.md)
 
-Defined in: [ui/src/api-shared/types/student-view.ts:221](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/student-view.ts#L221)
+Defined in: [ui/src/api-shared/types/student-view.ts:221](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/student-view.ts#L221)
 
 ***
 
@@ -26,7 +26,7 @@ Defined in: [ui/src/api-shared/types/student-view.ts:221](https://github.com/Ram
 
 > **at**: `Date`
 
-Defined in: [ui/src/api-shared/types/student-view.ts:223](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/student-view.ts#L223)
+Defined in: [ui/src/api-shared/types/student-view.ts:223](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/student-view.ts#L223)
 
 When it happened (server clock).
 
@@ -36,7 +36,7 @@ When it happened (server clock).
 
 > **detail**: `string`
 
-Defined in: [ui/src/api-shared/types/student-view.ts:225](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/student-view.ts#L225)
+Defined in: [ui/src/api-shared/types/student-view.ts:225](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/student-view.ts#L225)
 
 Method + path, the offending parameter, the bad value — whatever applies.
 
@@ -46,7 +46,7 @@ Method + path, the offending parameter, the bad value — whatever applies.
 
 > `optional` **ip?**: `string`
 
-Defined in: [ui/src/api-shared/types/student-view.ts:227](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/student-view.ts#L227)
+Defined in: [ui/src/api-shared/types/student-view.ts:227](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/student-view.ts#L227)
 
 As forwarded by nginx; absent outside a request.
 
@@ -56,6 +56,6 @@ As forwarded by nginx; absent outside a request.
 
 > `optional` **userAgent?**: `string`
 
-Defined in: [ui/src/api-shared/types/student-view.ts:229](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/student-view.ts#L229)
+Defined in: [ui/src/api-shared/types/student-view.ts:229](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/student-view.ts#L229)
 
 The sender's User-Agent header; absent outside a request or when not sent.

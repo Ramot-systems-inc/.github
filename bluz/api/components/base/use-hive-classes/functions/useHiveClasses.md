@@ -8,7 +8,7 @@
 
 > **useHiveClasses**(): `Class`[] \| `null` \| `undefined`
 
-Defined in: [ui/src/components/base/use-hive-classes.ts:18](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/use-hive-classes.ts#L18)
+Defined in: [ui/src/components/base/use-hive-classes.ts:18](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/base/use-hive-classes.ts#L18)
 
 The active iteration's Hive student groups, from the shared cache:
 `undefined` while loading, `null` when Hive could not be reached. Fetches

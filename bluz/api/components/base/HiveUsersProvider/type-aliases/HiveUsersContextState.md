@@ -8,7 +8,7 @@
 
 > **HiveUsersContextState** = `object`
 
-Defined in: [ui/src/components/base/HiveUsersProvider.tsx:15](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/HiveUsersProvider.tsx#L15)
+Defined in: [ui/src/components/base/HiveUsersProvider.tsx:15](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/base/HiveUsersProvider.tsx#L15)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/components/base/HiveUsersProvider.tsx:15](https://github.com
 
 > **default**: `boolean`
 
-Defined in: [ui/src/components/base/HiveUsersProvider.tsx:16](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/HiveUsersProvider.tsx#L16)
+Defined in: [ui/src/components/base/HiveUsersProvider.tsx:16](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/base/HiveUsersProvider.tsx#L16)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [ui/src/components/base/HiveUsersProvider.tsx:16](https://github.com
 
 > **getInstructor**: (`id`) => `CourseUser` \| `undefined`
 
-Defined in: [ui/src/components/base/HiveUsersProvider.tsx:19](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/HiveUsersProvider.tsx#L19)
+Defined in: [ui/src/components/base/HiveUsersProvider.tsx:19](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/base/HiveUsersProvider.tsx#L19)
 
 #### Parameters
 
@@ -42,7 +42,7 @@ Defined in: [ui/src/components/base/HiveUsersProvider.tsx:19](https://github.com
 
 > **instructors**: `CourseUser`[]
 
-Defined in: [ui/src/components/base/HiveUsersProvider.tsx:18](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/HiveUsersProvider.tsx#L18)
+Defined in: [ui/src/components/base/HiveUsersProvider.tsx:18](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/base/HiveUsersProvider.tsx#L18)
 
 ***
 
@@ -50,4 +50,4 @@ Defined in: [ui/src/components/base/HiveUsersProvider.tsx:18](https://github.com
 
 > **users**: `Record`\<`number`, `CourseUser`\>
 
-Defined in: [ui/src/components/base/HiveUsersProvider.tsx:17](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/HiveUsersProvider.tsx#L17)
+Defined in: [ui/src/components/base/HiveUsersProvider.tsx:17](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/base/HiveUsersProvider.tsx#L17)

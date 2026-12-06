@@ -6,7 +6,7 @@
 
 # Class: DatabaseController
 
-Defined in: [ui/src/api-server/mongo-db-controller.ts:130](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/mongo-db-controller.ts#L130)
+Defined in: [ui/src/api-server/mongo-db-controller.ts:130](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/mongo-db-controller.ts#L130)
 
 ## Constructors
 
@@ -14,7 +14,7 @@ Defined in: [ui/src/api-server/mongo-db-controller.ts:130](https://github.com/Ra
 
 > **new DatabaseController**(`dbName?`): `DatabaseController`
 
-Defined in: [ui/src/api-server/mongo-db-controller.ts:134](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/mongo-db-controller.ts#L134)
+Defined in: [ui/src/api-server/mongo-db-controller.ts:134](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/mongo-db-controller.ts#L134)
 
 #### Parameters
 
@@ -32,7 +32,7 @@ Defined in: [ui/src/api-server/mongo-db-controller.ts:134](https://github.com/Ra
 
 > `readonly` **dbName**: `string`
 
-Defined in: [ui/src/api-server/mongo-db-controller.ts:132](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/mongo-db-controller.ts#L132)
+Defined in: [ui/src/api-server/mongo-db-controller.ts:132](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/mongo-db-controller.ts#L132)
 
 ## Accessors
 
@@ -42,7 +42,7 @@ Defined in: [ui/src/api-server/mongo-db-controller.ts:132](https://github.com/Ra
 
 > **get** **calendarDrafts**(): `Collection`\<[`CalendarDraft`](../../../api-shared/types/type-aliases/CalendarDraft.md)\>
 
-Defined in: [ui/src/api-server/mongo-db-controller.ts:204](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/mongo-db-controller.ts#L204)
+Defined in: [ui/src/api-server/mongo-db-controller.ts:204](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/mongo-db-controller.ts#L204)
 
 ##### Returns
 
@@ -56,7 +56,7 @@ Defined in: [ui/src/api-server/mongo-db-controller.ts:204](https://github.com/Ra
 
 > **get** **calendarSnapshots**(): `Collection`\<[`CalendarSnapshot`](../../../api-shared/types/type-aliases/CalendarSnapshot.md)\>
 
-Defined in: [ui/src/api-server/mongo-db-controller.ts:200](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/mongo-db-controller.ts#L200)
+Defined in: [ui/src/api-server/mongo-db-controller.ts:200](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/mongo-db-controller.ts#L200)
 
 ##### Returns
 
@@ -70,7 +70,7 @@ Defined in: [ui/src/api-server/mongo-db-controller.ts:200](https://github.com/Ra
 
 > **get** **client**(): `MongoClient`
 
-Defined in: [ui/src/api-server/mongo-db-controller.ts:228](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/mongo-db-controller.ts#L228)
+Defined in: [ui/src/api-server/mongo-db-controller.ts:228](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/mongo-db-controller.ts#L228)
 
 ##### Returns
 
@@ -84,7 +84,7 @@ Defined in: [ui/src/api-server/mongo-db-controller.ts:228](https://github.com/Ra
 
 > **get** **courses**(): `Collection`\<[`Course`](../../../api-shared/types/course/type-aliases/Course.md)\>
 
-Defined in: [ui/src/api-server/mongo-db-controller.ts:164](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/mongo-db-controller.ts#L164)
+Defined in: [ui/src/api-server/mongo-db-controller.ts:164](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/mongo-db-controller.ts#L164)
 
 ##### Returns
 
@@ -98,7 +98,7 @@ Defined in: [ui/src/api-server/mongo-db-controller.ts:164](https://github.com/Ra
 
 > **get** **curriculumCuts**(): `Collection`\<[`CurriculumCutClaim`](../../../api-shared/types/curriculum-cut/type-aliases/CurriculumCutClaim.md)\>
 
-Defined in: [ui/src/api-server/mongo-db-controller.ts:224](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/mongo-db-controller.ts#L224)
+Defined in: [ui/src/api-server/mongo-db-controller.ts:224](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/mongo-db-controller.ts#L224)
 
 Claims of the one-shot curriculum cut. Like the activation ledger above,
 the unique index is the concurrency control — an unlocked
@@ -117,7 +117,7 @@ insert the whole schedule (#515).
 
 > **get** **curriculums**(): `Collection`\<`object` & [`BaseGantItem`](../../../api-shared/types/gantt/models/shared/type-aliases/BaseGantItem.md) & [`BaseDbDocument`](../../gantt/db-base/type-aliases/BaseDbDocument.md)\>
 
-Defined in: [ui/src/api-server/mongo-db-controller.ts:172](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/mongo-db-controller.ts#L172)
+Defined in: [ui/src/api-server/mongo-db-controller.ts:172](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/mongo-db-controller.ts#L172)
 
 ##### Returns
 
@@ -131,7 +131,7 @@ Defined in: [ui/src/api-server/mongo-db-controller.ts:172](https://github.com/Ra
 
 > **get** **eventHistory**(): `Collection`\<[`EventHistoryEntry`](../../../api-shared/types/event-history/type-aliases/EventHistoryEntry.md)\>
 
-Defined in: [ui/src/api-server/mongo-db-controller.ts:156](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/mongo-db-controller.ts#L156)
+Defined in: [ui/src/api-server/mongo-db-controller.ts:156](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/mongo-db-controller.ts#L156)
 
 Append-only change log for events. Rows reference events by id and never
 copy event state, so the events collection stays free of audit columns.
@@ -148,7 +148,7 @@ copy event state, so the events collection stays free of audit columns.
 
 > **get** **events**(): `Collection`\<[`DbEventDocument`](../../../api-shared/types/event/type-aliases/DbEventDocument.md)\>
 
-Defined in: [ui/src/api-server/mongo-db-controller.ts:148](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/mongo-db-controller.ts#L148)
+Defined in: [ui/src/api-server/mongo-db-controller.ts:148](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/mongo-db-controller.ts#L148)
 
 ##### Returns
 
@@ -162,7 +162,7 @@ Defined in: [ui/src/api-server/mongo-db-controller.ts:148](https://github.com/Ra
 
 > **get** **hiveLessonActivations**(): `Collection`\<[`HiveLessonActivation`](../../../api-shared/types/hive-activation/type-aliases/HiveLessonActivation.md)\>
 
-Defined in: [ui/src/api-server/mongo-db-controller.ts:214](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/mongo-db-controller.ts#L214)
+Defined in: [ui/src/api-server/mongo-db-controller.ts:214](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/mongo-db-controller.ts#L214)
 
 Ledger of Hive lesson assignments: one row per (event, occurrence, student
 group) that the activator has already pushed to Hive. Its unique index
@@ -181,7 +181,7 @@ replica — the insert, not a lock, decides who acts.
 
 > **get** **moduleEvents**(): `Collection`\<`object` & [`BaseGantItem`](../../../api-shared/types/gantt/models/shared/type-aliases/BaseGantItem.md) & [`BaseDbDocument`](../../gantt/db-base/type-aliases/BaseDbDocument.md)\>
 
-Defined in: [ui/src/api-server/mongo-db-controller.ts:184](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/mongo-db-controller.ts#L184)
+Defined in: [ui/src/api-server/mongo-db-controller.ts:184](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/mongo-db-controller.ts#L184)
 
 ##### Returns
 
@@ -195,7 +195,7 @@ Defined in: [ui/src/api-server/mongo-db-controller.ts:184](https://github.com/Ra
 
 > **get** **modules**(): `Collection`\<`object` & [`BaseGantItem`](../../../api-shared/types/gantt/models/shared/type-aliases/BaseGantItem.md) & [`BaseDbDocument`](../../gantt/db-base/type-aliases/BaseDbDocument.md)\>
 
-Defined in: [ui/src/api-server/mongo-db-controller.ts:180](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/mongo-db-controller.ts#L180)
+Defined in: [ui/src/api-server/mongo-db-controller.ts:180](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/mongo-db-controller.ts#L180)
 
 ##### Returns
 
@@ -209,7 +209,7 @@ Defined in: [ui/src/api-server/mongo-db-controller.ts:180](https://github.com/Ra
 
 > **get** **outsiders**(): `Collection`\<[`Outsider`](../../../api-shared/types/outsider/type-aliases/Outsider.md)\>
 
-Defined in: [ui/src/api-server/mongo-db-controller.ts:192](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/mongo-db-controller.ts#L192)
+Defined in: [ui/src/api-server/mongo-db-controller.ts:192](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/mongo-db-controller.ts#L192)
 
 ##### Returns
 
@@ -223,7 +223,7 @@ Defined in: [ui/src/api-server/mongo-db-controller.ts:192](https://github.com/Ra
 
 > **get** **reservations**(): `Collection`\<[`DbReservation`](../../../api-shared/types/reservation/type-aliases/DbReservation.md)\>
 
-Defined in: [ui/src/api-server/mongo-db-controller.ts:196](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/mongo-db-controller.ts#L196)
+Defined in: [ui/src/api-server/mongo-db-controller.ts:196](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/mongo-db-controller.ts#L196)
 
 ##### Returns
 
@@ -237,7 +237,7 @@ Defined in: [ui/src/api-server/mongo-db-controller.ts:196](https://github.com/Ra
 
 > **get** **roomExtendedInfo**(): `Collection`\<[`RoomExtendedInfoDocument`](../type-aliases/RoomExtendedInfoDocument.md)\>
 
-Defined in: [ui/src/api-server/mongo-db-controller.ts:188](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/mongo-db-controller.ts#L188)
+Defined in: [ui/src/api-server/mongo-db-controller.ts:188](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/mongo-db-controller.ts#L188)
 
 ##### Returns
 
@@ -251,7 +251,7 @@ Defined in: [ui/src/api-server/mongo-db-controller.ts:188](https://github.com/Ra
 
 > **get** **rooms**(): `Collection`\<[`CustomRoom`](../../../api-shared/types/room/type-aliases/CustomRoom.md)\>
 
-Defined in: [ui/src/api-server/mongo-db-controller.ts:168](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/mongo-db-controller.ts#L168)
+Defined in: [ui/src/api-server/mongo-db-controller.ts:168](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/mongo-db-controller.ts#L168)
 
 ##### Returns
 
@@ -265,7 +265,7 @@ Defined in: [ui/src/api-server/mongo-db-controller.ts:168](https://github.com/Ra
 
 > **get** **settings**(): `Collection`\<[`Setting`](../../../api-shared/types/settings/settings/type-aliases/Setting.md)\>
 
-Defined in: [ui/src/api-server/mongo-db-controller.ts:160](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/mongo-db-controller.ts#L160)
+Defined in: [ui/src/api-server/mongo-db-controller.ts:160](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/mongo-db-controller.ts#L160)
 
 ##### Returns
 
@@ -279,7 +279,7 @@ Defined in: [ui/src/api-server/mongo-db-controller.ts:160](https://github.com/Ra
 
 > **get** **syllabuses**(): `Collection`\<`object` & [`BaseGantItem`](../../../api-shared/types/gantt/models/shared/type-aliases/BaseGantItem.md) & [`BaseDbDocument`](../../gantt/db-base/type-aliases/BaseDbDocument.md)\>
 
-Defined in: [ui/src/api-server/mongo-db-controller.ts:176](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/mongo-db-controller.ts#L176)
+Defined in: [ui/src/api-server/mongo-db-controller.ts:176](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/mongo-db-controller.ts#L176)
 
 ##### Returns
 

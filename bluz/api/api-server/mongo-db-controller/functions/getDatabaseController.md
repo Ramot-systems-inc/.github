@@ -8,7 +8,7 @@
 
 > **getDatabaseController**(`dbName?`): [`DatabaseController`](../classes/DatabaseController.md)
 
-Defined in: [ui/src/api-server/mongo-db-controller.ts:342](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/mongo-db-controller.ts#L342)
+Defined in: [ui/src/api-server/mongo-db-controller.ts:342](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/mongo-db-controller.ts#L342)
 
 Resolve (and cache) the controller for a specific iteration database.
 

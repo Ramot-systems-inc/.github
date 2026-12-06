@@ -8,7 +8,7 @@
 
 > **DropTargetCourseData** = `object`
 
-Defined in: [ui/src/components/settings-dialog/tabs/global/course-settings/dnd-types.ts:15](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/settings-dialog/tabs/global/course-settings/dnd-types.ts#L15)
+Defined in: [ui/src/components/settings-dialog/tabs/global/course-settings/dnd-types.ts:15](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/settings-dialog/tabs/global/course-settings/dnd-types.ts#L15)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/components/settings-dialog/tabs/global/course-settings/dnd-t
 
 > **targetCourseId**: [`CourseId`](../../../../../../../api-shared/types/course/type-aliases/CourseId.md)
 
-Defined in: [ui/src/components/settings-dialog/tabs/global/course-settings/dnd-types.ts:17](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/settings-dialog/tabs/global/course-settings/dnd-types.ts#L17)
+Defined in: [ui/src/components/settings-dialog/tabs/global/course-settings/dnd-types.ts:17](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/settings-dialog/tabs/global/course-settings/dnd-types.ts#L17)
 
 ***
 
@@ -24,4 +24,4 @@ Defined in: [ui/src/components/settings-dialog/tabs/global/course-settings/dnd-t
 
 > **type**: `"COURSE_DROP"`
 
-Defined in: [ui/src/components/settings-dialog/tabs/global/course-settings/dnd-types.ts:16](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/settings-dialog/tabs/global/course-settings/dnd-types.ts#L16)
+Defined in: [ui/src/components/settings-dialog/tabs/global/course-settings/dnd-types.ts:16](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/settings-dialog/tabs/global/course-settings/dnd-types.ts#L16)

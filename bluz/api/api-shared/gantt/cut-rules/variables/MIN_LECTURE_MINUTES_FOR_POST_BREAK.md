@@ -8,7 +8,7 @@
 
 > `const` **MIN\_LECTURE\_MINUTES\_FOR\_POST\_BREAK**: `45` = `45`
 
-Defined in: [ui/src/api-shared/gantt/cut-rules.ts:291](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/gantt/cut-rules.ts#L291)
+Defined in: [ui/src/api-shared/gantt/cut-rules.ts:291](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/gantt/cut-rules.ts#L291)
 
 Cumulative minutes of consecutive lecture/ע"ע at or above this many minutes
 earns a post-lecture break — one short lecture alone need not, but a run of

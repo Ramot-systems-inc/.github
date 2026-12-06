@@ -8,7 +8,7 @@
 
 > **IterationUsage** = `object`
 
-Defined in: [ui/src/api-shared/types/iteration.ts:86](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/iteration.ts#L86)
+Defined in: [ui/src/api-shared/types/iteration.ts:86](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/iteration.ts#L86)
 
 What an iteration still owns, as reported by `GET /api/iterations/[id]/usage`.
 Drives the delete affordance (#473) — only an orphaned iteration is deletable.
@@ -19,7 +19,7 @@ Drives the delete affordance (#473) — only an orphaned iteration is deletable.
 
 > **curriculums**: `number`
 
-Defined in: [ui/src/api-shared/types/iteration.ts:88](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/iteration.ts#L88)
+Defined in: [ui/src/api-shared/types/iteration.ts:88](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/iteration.ts#L88)
 
 1 when a Gantt curriculum is linked, 0 otherwise.
 
@@ -29,7 +29,7 @@ Defined in: [ui/src/api-shared/types/iteration.ts:88](https://github.com/Ramot-s
 
 > **events**: `number`
 
-Defined in: [ui/src/api-shared/types/iteration.ts:90](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/iteration.ts#L90)
+Defined in: [ui/src/api-shared/types/iteration.ts:90](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/iteration.ts#L90)
 
 Capped existence probe over the iteration's events (0 or 1).
 
@@ -39,7 +39,7 @@ Capped existence probe over the iteration's events (0 or 1).
 
 > **isCurrent**: `boolean`
 
-Defined in: [ui/src/api-shared/types/iteration.ts:91](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/iteration.ts#L91)
+Defined in: [ui/src/api-shared/types/iteration.ts:91](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/iteration.ts#L91)
 
 ***
 
@@ -47,4 +47,4 @@ Defined in: [ui/src/api-shared/types/iteration.ts:91](https://github.com/Ramot-s
 
 > **orphaned**: `boolean`
 
-Defined in: [ui/src/api-shared/types/iteration.ts:92](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types/iteration.ts#L92)
+Defined in: [ui/src/api-shared/types/iteration.ts:92](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types/iteration.ts#L92)

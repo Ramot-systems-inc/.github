@@ -8,7 +8,7 @@
 
 > **HiveLogoProps** = `object`
 
-Defined in: [ui/src/components/base/HiveLogo.tsx:5](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/HiveLogo.tsx#L5)
+Defined in: [ui/src/components/base/HiveLogo.tsx:5](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/base/HiveLogo.tsx#L5)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/components/base/HiveLogo.tsx:5](https://github.com/Ramot-sys
 
 > `optional` **className?**: `string`
 
-Defined in: [ui/src/components/base/HiveLogo.tsx:7](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/HiveLogo.tsx#L7)
+Defined in: [ui/src/components/base/HiveLogo.tsx:7](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/base/HiveLogo.tsx#L7)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [ui/src/components/base/HiveLogo.tsx:7](https://github.com/Ramot-sys
 
 > `optional` **color?**: `string`
 
-Defined in: [ui/src/components/base/HiveLogo.tsx:8](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/HiveLogo.tsx#L8)
+Defined in: [ui/src/components/base/HiveLogo.tsx:8](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/base/HiveLogo.tsx#L8)
 
 ***
 
@@ -32,4 +32,4 @@ Defined in: [ui/src/components/base/HiveLogo.tsx:8](https://github.com/Ramot-sys
 
 > `optional` **size?**: `number`
 
-Defined in: [ui/src/components/base/HiveLogo.tsx:6](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/HiveLogo.tsx#L6)
+Defined in: [ui/src/components/base/HiveLogo.tsx:6](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/base/HiveLogo.tsx#L6)

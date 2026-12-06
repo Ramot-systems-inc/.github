@@ -6,7 +6,7 @@
 
 # Enumeration: PotentialPA
 
-Defined in: [ui/src/api-shared/types.ts:26](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types.ts#L26)
+Defined in: [ui/src/api-shared/types.ts:26](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types.ts#L26)
 
 ## Enumeration Members
 
@@ -14,7 +14,7 @@ Defined in: [ui/src/api-shared/types.ts:26](https://github.com/Ramot-systems-inc
 
 > **No**: `2`
 
-Defined in: [ui/src/api-shared/types.ts:29](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types.ts#L29)
+Defined in: [ui/src/api-shared/types.ts:29](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types.ts#L29)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [ui/src/api-shared/types.ts:29](https://github.com/Ramot-systems-inc
 
 > **NoRecommendedButBusy**: `3`
 
-Defined in: [ui/src/api-shared/types.ts:30](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types.ts#L30)
+Defined in: [ui/src/api-shared/types.ts:30](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types.ts#L30)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [ui/src/api-shared/types.ts:30](https://github.com/Ramot-systems-inc
 
 > **YesNotRecommended**: `1`
 
-Defined in: [ui/src/api-shared/types.ts:28](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types.ts#L28)
+Defined in: [ui/src/api-shared/types.ts:28](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types.ts#L28)
 
 ***
 
@@ -38,4 +38,4 @@ Defined in: [ui/src/api-shared/types.ts:28](https://github.com/Ramot-systems-inc
 
 > **YesRecommended**: `0`
 
-Defined in: [ui/src/api-shared/types.ts:27](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/types.ts#L27)
+Defined in: [ui/src/api-shared/types.ts:27](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/types.ts#L27)

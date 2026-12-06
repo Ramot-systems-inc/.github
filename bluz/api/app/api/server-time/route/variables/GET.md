@@ -8,7 +8,7 @@
 
 > `const` **GET**: `ServerApiServerTimeGet`
 
-Defined in: [ui/src/app/api/server-time/route.ts:22](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/app/api/server-time/route.ts#L22)
+Defined in: [ui/src/app/api/server-time/route.ts:22](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/app/api/server-time/route.ts#L22)
 
 GET /api/server-time — the server's clock. The student board's only source
 of "now" (the day on screen, the midnight rollover, the time line), and the

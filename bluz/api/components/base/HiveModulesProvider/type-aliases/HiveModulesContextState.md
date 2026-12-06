@@ -8,7 +8,7 @@
 
 > **HiveModulesContextState** = `object`
 
-Defined in: [ui/src/components/base/HiveModulesProvider.tsx:15](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/HiveModulesProvider.tsx#L15)
+Defined in: [ui/src/components/base/HiveModulesProvider.tsx:15](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/base/HiveModulesProvider.tsx#L15)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/components/base/HiveModulesProvider.tsx:15](https://github.c
 
 > **default**: `boolean`
 
-Defined in: [ui/src/components/base/HiveModulesProvider.tsx:16](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/HiveModulesProvider.tsx#L16)
+Defined in: [ui/src/components/base/HiveModulesProvider.tsx:16](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/base/HiveModulesProvider.tsx#L16)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [ui/src/components/base/HiveModulesProvider.tsx:16](https://github.c
 
 > **getModule**: (`id`) => [`Module`](../../../../api-shared/types/module/type-aliases/Module.md) \| `undefined`
 
-Defined in: [ui/src/components/base/HiveModulesProvider.tsx:18](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/HiveModulesProvider.tsx#L18)
+Defined in: [ui/src/components/base/HiveModulesProvider.tsx:18](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/base/HiveModulesProvider.tsx#L18)
 
 #### Parameters
 
@@ -42,7 +42,7 @@ Defined in: [ui/src/components/base/HiveModulesProvider.tsx:18](https://github.c
 
 > **getModulesOfSubject**: (`subject`) => [`Module`](../../../../api-shared/types/module/type-aliases/Module.md)[]
 
-Defined in: [ui/src/components/base/HiveModulesProvider.tsx:19](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/HiveModulesProvider.tsx#L19)
+Defined in: [ui/src/components/base/HiveModulesProvider.tsx:19](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/base/HiveModulesProvider.tsx#L19)
 
 #### Parameters
 
@@ -60,4 +60,4 @@ Defined in: [ui/src/components/base/HiveModulesProvider.tsx:19](https://github.c
 
 > **modules**: [`Module`](../../../../api-shared/types/module/type-aliases/Module.md)[]
 
-Defined in: [ui/src/components/base/HiveModulesProvider.tsx:17](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/base/HiveModulesProvider.tsx#L17)
+Defined in: [ui/src/components/base/HiveModulesProvider.tsx:17](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/base/HiveModulesProvider.tsx#L17)

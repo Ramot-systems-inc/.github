@@ -8,7 +8,7 @@
 
 > **saveReservationForm**(`event`, `reserver`, `__namedParameters?`): `Promise`\<`void`\>
 
-Defined in: [ui/src/components/schedule/event-dialog/room-reservation.ts:113](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/event-dialog/room-reservation.ts#L113)
+Defined in: [ui/src/components/schedule/event-dialog/room-reservation.ts:113](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/schedule/event-dialog/room-reservation.ts#L113)
 
 Saves a reservation form. New: one reservation per picked room. Editing
 (`editingId`): the reservation is moved to the first picked room, and any

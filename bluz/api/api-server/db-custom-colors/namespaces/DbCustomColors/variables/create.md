@@ -8,7 +8,7 @@
 
 > `const` **create**: (`customColor`) => `Promise`\<[`CustomColor`](../../../../../api-shared/types/custom-color/type-aliases/CustomColor.md)\> = `createDbCustomColor`
 
-Defined in: [ui/src/api-server/db-custom-colors.ts:57](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-server/db-custom-colors.ts#L57)
+Defined in: [ui/src/api-server/db-custom-colors.ts:57](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-server/db-custom-colors.ts#L57)
 
 ## Parameters
 

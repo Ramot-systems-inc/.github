@@ -8,7 +8,7 @@
 
 > **Insight** = `object`
 
-Defined in: [ui/src/components/gantt/curriculum-view/components/insights/types.ts:59](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/curriculum-view/components/insights/types.ts#L59)
+Defined in: [ui/src/components/gantt/curriculum-view/components/insights/types.ts:59](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/gantt/curriculum-view/components/insights/types.ts#L59)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [ui/src/components/gantt/curriculum-view/components/insights/types.t
 
 > **body**: `string`
 
-Defined in: [ui/src/components/gantt/curriculum-view/components/insights/types.ts:64](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/curriculum-view/components/insights/types.ts#L64)
+Defined in: [ui/src/components/gantt/curriculum-view/components/insights/types.ts:64](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/gantt/curriculum-view/components/insights/types.ts#L64)
 
 ***
 
@@ -24,7 +24,7 @@ Defined in: [ui/src/components/gantt/curriculum-view/components/insights/types.t
 
 > **category**: [`InsightCategory`](InsightCategory.md)
 
-Defined in: [ui/src/components/gantt/curriculum-view/components/insights/types.ts:61](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/curriculum-view/components/insights/types.ts#L61)
+Defined in: [ui/src/components/gantt/curriculum-view/components/insights/types.ts:61](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/gantt/curriculum-view/components/insights/types.ts#L61)
 
 ***
 
@@ -32,7 +32,7 @@ Defined in: [ui/src/components/gantt/curriculum-view/components/insights/types.t
 
 > **id**: `string`
 
-Defined in: [ui/src/components/gantt/curriculum-view/components/insights/types.ts:60](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/curriculum-view/components/insights/types.ts#L60)
+Defined in: [ui/src/components/gantt/curriculum-view/components/insights/types.ts:60](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/gantt/curriculum-view/components/insights/types.ts#L60)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [ui/src/components/gantt/curriculum-view/components/insights/types.t
 
 > **severity**: [`InsightSeverity`](InsightSeverity.md)
 
-Defined in: [ui/src/components/gantt/curriculum-view/components/insights/types.ts:62](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/curriculum-view/components/insights/types.ts#L62)
+Defined in: [ui/src/components/gantt/curriculum-view/components/insights/types.ts:62](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/gantt/curriculum-view/components/insights/types.ts#L62)
 
 ***
 
@@ -48,7 +48,7 @@ Defined in: [ui/src/components/gantt/curriculum-view/components/insights/types.t
 
 > **title**: `string`
 
-Defined in: [ui/src/components/gantt/curriculum-view/components/insights/types.ts:63](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/curriculum-view/components/insights/types.ts#L63)
+Defined in: [ui/src/components/gantt/curriculum-view/components/insights/types.ts:63](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/gantt/curriculum-view/components/insights/types.ts#L63)
 
 ***
 
@@ -56,4 +56,4 @@ Defined in: [ui/src/components/gantt/curriculum-view/components/insights/types.t
 
 > `optional` **visual?**: [`InsightVisual`](InsightVisual.md)
 
-Defined in: [ui/src/components/gantt/curriculum-view/components/insights/types.ts:65](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/gantt/curriculum-view/components/insights/types.ts#L65)
+Defined in: [ui/src/components/gantt/curriculum-view/components/insights/types.ts:65](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/gantt/curriculum-view/components/insights/types.ts#L65)

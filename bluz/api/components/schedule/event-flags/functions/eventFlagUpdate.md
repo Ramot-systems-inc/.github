@@ -8,7 +8,7 @@
 
 > **eventFlagUpdate**(`key`, `value`): `Partial`\<[`Event`](../../../../api-shared/types/event/type-aliases/Event.md)\>
 
-Defined in: [ui/src/components/schedule/event-flags.ts:61](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/components/schedule/event-flags.ts#L61)
+Defined in: [ui/src/components/schedule/event-flags.ts:61](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/components/schedule/event-flags.ts#L61)
 
 The patch that setting `key` to `value` implies. Turning "פיקטיבי" on also
 detaches the event from Hive (#102): a fake event carries no subject,

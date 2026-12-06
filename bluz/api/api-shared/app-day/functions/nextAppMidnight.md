@@ -8,7 +8,7 @@
 
 > **nextAppMidnight**(`instant`): `Date`
 
-Defined in: [ui/src/api-shared/app-day.ts:34](https://github.com/Ramot-systems-inc/Bluz/blob/a42e09613a592a44f64e725b03db997b5441cc54/ui/src/api-shared/app-day.ts#L34)
+Defined in: [ui/src/api-shared/app-day.ts:34](https://github.com/Ramot-systems-inc/Bluz/blob/dec51316c7096013cbb2c39bec3d45ad88ebd7ad/ui/src/api-shared/app-day.ts#L34)
 
 The instant the app-timezone day containing `instant` ends — the next
 Jerusalem midnight. Stepped by civil date, not by adding 24h, so a DST
