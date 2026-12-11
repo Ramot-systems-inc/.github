@@ -22,6 +22,13 @@ description: >-
   `permissions: actions: write` on the job for that cancellation.
 
 inputs:
+  hive-version:
+    description: >-
+      Which Hive to hand over: "v7" (7.2.0-7.5.0, frozen) or "v8" (8.0.6 and
+      later). Defaults to the one matching the tag this action is used at. The
+      host keeps one instance of each and runs one at a time.
+    required: false
+    default: v8
   max-minutes:
     description: Budget, in minutes, from acquiring the lock. The run is cancelled when it is exceeded.
     required: false
@@ -36,17 +43,17 @@ inputs:
     default: ${{ github.token }}
   stack-token:
     description: >-
-      Token able to read pyhive-repo and the org's GHCR packages. Used when the
+      Token able to read stack-repo and the Hive GHCR packages. Used when the
       instance is missing (first run on a host, or after `rebuild: true`) to
-      fetch pyhive's hive-stack config and bootstrap it, and to re-fetch a
+      fetch the stack config and bootstrap it, and to re-fetch a
       pinned hive-shared/* image that was pruned from the daemon. Without it
       either case fails the step.
     required: false
     default: ""
-  pyhive-repo:
-    description: Repository carrying the published hive-stack/ config.
+  stack-repo:
+    description: Repository holding stacks/<hive-version>/.
     required: false
-    default: Ramot-systems-inc/pyhive
+    default: Ramot-systems-inc/hive-specs
   rebuild:
     description: '"true" discards the instance and bootstraps it again (new Hive images, broken baseline).'
     required: false
@@ -71,7 +78,15 @@ runs:
   steps:
     - name: Check this runner hosts the shared Hive
       shell: bash
+      env:
+        VERSION: ${{ inputs.hive-version }}
       run: |
+        case "$VERSION" in
+          v7 | v8) ;;
+          *) echo "::error::hive-version must be v7 or v8, not '$VERSION'."; exit 1 ;;
+        esac
+        # hive-shared.sh reads it, here and in shared-hive-release.
+        echo "SHARED_HIVE_VERSION=$VERSION" >> "$GITHUB_ENV"
         # ahosts goes through getaddrinfo, like curl and Node. `getent hosts`
         # asks for IPv6 first, and public DNS answers hive.org's real AAAA
         # record before /etc/hosts' IPv4 line is consulted.
@@ -131,7 +146,7 @@ runs:
           sleep 3
         done
 
-    - name: Fetch hive-stack config (bootstrap only)
+    - name: Check whether the instance needs bootstrapping
       id: stack
       shell: bash
       env:
@@ -148,14 +163,14 @@ runs:
           echo "needed=false" >> "$GITHUB_OUTPUT"
         fi
 
-    - name: Checkout pyhive hive-stack
+    - name: Checkout the stack config
       if: steps.stack.outputs.needed == 'true' && inputs.stack-token != ''
       uses: actions/checkout@v7
       with:
-        repository: ${{ inputs.pyhive-repo }}
+        repository: ${{ inputs.stack-repo }}
         token: ${{ inputs.stack-token }}
         path: .shared-hive-stack
-        sparse-checkout: hive-stack
+        sparse-checkout: stacks/${{ inputs.hive-version }}
         persist-credentials: false
 
     - name: Bootstrap the shared Hive
@@ -165,17 +180,18 @@ runs:
         HIVE_SHARED: ${{ github.action_path }}/../shared-hive/hive-shared.sh
         STACK_TOKEN: ${{ inputs.stack-token }}
       run: |
-        if [ ! -f .shared-hive-stack/hive-stack/docker-compose.yaml ]; then
-          echo "::error::The shared Hive needs bootstrapping but no stack-token was given to fetch its config. Pass stack-token (read access to pyhive), or bootstrap on the host: hive-shared.sh bootstrap <hive-stack-dir>."
+        stack=".shared-hive-stack/stacks/$SHARED_HIVE_VERSION"
+        if [ ! -f "$stack/docker-compose.yaml" ]; then
+          echo "::error::The shared Hive needs bootstrapping but no stack-token was given to fetch its config. Pass stack-token (read access to hive-specs), or bootstrap on the host: SHARED_HIVE_VERSION=$SHARED_HIVE_VERSION hive-shared.sh bootstrap <stack-dir>."
           exit 1
         fi
         # Images come from the same registry setup-hive's registry mode uses.
-        stack=.shared-hive-stack/hive-stack
         tag=$(cat "$stack/HIVE_SHA")
+        registry=$(cat "$stack/REGISTRY")
         echo "$STACK_TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
         for img in $(docker compose -f "$stack/docker-compose.yaml" config --images | grep '^hive/' | sort -u); do
           name="${img#hive/}"; name="${name%%:*}"
-          docker pull -q "ghcr.io/ramot-systems-inc/hive/${name}:${tag}" && docker tag "ghcr.io/ramot-systems-inc/hive/${name}:${tag}" "$img"
+          docker pull -q "${registry}/${name}:${tag}" && docker tag "${registry}/${name}:${tag}" "$img"
         done
         bash "$HIVE_SHARED" bootstrap "$stack"
         rm -rf .shared-hive-stack

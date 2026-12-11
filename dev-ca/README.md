@@ -94,7 +94,7 @@ Output: `<name>.key`, `<name>.crt`, `<name>.fullchain.crt` (leaf + root). Point 
 | madash | `madash.dev` | `madash.dev`, `*.madash.dev`, `madash.localhost`, `localhost`, `127.0.0.1`, `127.0.0.8`, `::1` | `nginx/ssl-default/` |
 | peek-a-boo | `peekaboo.dev` | `peekaboo.dev`, `*.peekaboo.dev`, `peekaboo.test`, `peekaboo.localhost`, `localhost`, `127.0.0.1`, `127.0.0.4`, `127.0.0.5`, `::1` | `nginx/ssl-default/` |
 
-Hive (`pyhive/hive-stack`) keeps its own self-signed cert.
+Hive (the stacks in `hive-specs`) keeps its own self-signed cert.
 
 ## Where the CA key lives
 

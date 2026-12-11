@@ -1,0 +1,30 @@
+name: Stop Mock Hive
+description: >-
+  Removes the Mock Hive started by actions/mock-hive. Call with `if: always()`.
+  Never fails the job.
+
+inputs:
+  address:
+    description: Must match mock-hive's input.
+    required: false
+    default: 127.0.0.9
+  path:
+    description: Must match mock-hive's input.
+    required: false
+    default: hive-mock
+
+runs:
+  using: composite
+  steps:
+    - name: Stop the Mock Hive
+      if: always()
+      shell: bash
+      env:
+        ADDRESS: ${{ inputs.address }}
+        STACK: ${{ inputs.path }}/stacks/v8
+      run: |
+        set +e
+        [ -f "$STACK/docker-compose.mock.yaml" ] || exit 0
+        cd "$STACK" || exit 0
+        docker compose -p "hive-mock-${ADDRESS//./-}" -f docker-compose.mock.yaml down -v --remove-orphans
+        exit 0

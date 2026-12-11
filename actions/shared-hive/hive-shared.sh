@@ -3,7 +3,7 @@
 # mks90-laptop-wsl runners. Called by actions/shared-hive-acquire and
 # actions/shared-hive-release; also usable by hand on the host.
 #
-#   hive-shared.sh bootstrap <hive-stack-dir>   (re)create the instance + baseline
+#   hive-shared.sh bootstrap <stack-dir>        (re)create the instance + baseline
 #   hive-shared.sh check                        exit 0 if the instance is usable, 1 if it
 #                                               needs a bootstrap (no state, pins or baseline)
 #   hive-shared.sh ensure                       start it if stopped, fail if absent
@@ -17,13 +17,22 @@
 # database (CREATE DATABASE ... TEMPLATE), so a reset is a file copy inside the
 # cluster and takes seconds, not a dump/restore.
 #
+# There is one instance per Hive major, picked by SHARED_HIVE_VERSION (v8 by
+# default, or v7), and only one of them runs at a time.
+#
 # Media and course-dir bind mounts are NOT reset — consumers must only run
 # non-destructive tests against this instance.
 set -euo pipefail
 
 HIVE_SHARED_HOME="${HIVE_SHARED_HOME:-$HOME/hive-shared}"
-STACK="$HIVE_SHARED_HOME/stack"
-STATE="$HIVE_SHARED_HOME/state"
+# v8 keeps the paths the single instance always had.
+case "${SHARED_HIVE_VERSION:-v8}" in
+  v8) INSTANCE="$HIVE_SHARED_HOME" ;;
+  v7) INSTANCE="$HIVE_SHARED_HOME/v7" ;;
+  *) echo "SHARED_HIVE_VERSION must be v7 or v8, not '$SHARED_HIVE_VERSION'" >&2; exit 2 ;;
+esac
+STACK="$INSTANCE/stack"
+STATE="$INSTANCE/state"
 # Project name "hive" keeps the network at hive_hive-net, which is what
 # consumers (e.g. peek-a-boo's ui container) join to reach hive.org.
 PROJECT=hive
@@ -31,7 +40,7 @@ BASELINE_DB=hive_ci_baseline
 
 # Private image tags the instance runs from (see pin_images). The stack's own
 # hive/*:$HIVE_VERSION tags are shared with setup-hive on the same Docker daemon,
-# which re-points them whenever pyhive's hive-stack moves to a newer Hive.
+# which re-points them whenever the published stack moves to a newer Hive.
 PIN_FILE=docker-compose.pin.yaml
 
 compose() {
@@ -53,6 +62,25 @@ helper_image() {
 }
 as_root() { docker run --rm -v "$1" --entrypoint sh "$(helper_image)" -c "$2"; }
 log() { echo "[hive-shared] $*"; }
+
+# Both instances are compose project "hive" (consumers join hive_hive-net) with
+# the same container names, so the other one has to go before this one starts.
+# Its database is a bind mount and survives; the named volumes are shared by
+# project name, so they are dropped and this instance's static files redone.
+evict_other() {
+  local dir
+  dir=$(docker ps -a --filter "label=com.docker.compose.project=$PROJECT" \
+    --format '{{.Label "com.docker.compose.project.working_dir"}}' | awk 'NR == 1')
+  case "$dir" in
+    "$STACK" | "") return 0 ;;
+    "$HIVE_SHARED_HOME/stack" | "$HIVE_SHARED_HOME/v7/stack") ;;
+    *) return 0 ;;
+  esac
+  log "Stopping the other instance ($dir)"
+  docker compose -p "$PROJECT" down -v --remove-orphans
+  mkdir -p "$STATE"
+  touch "$STATE/needs_static"
+}
 
 wait_db() {
   local cid
@@ -105,10 +133,12 @@ pin_images() {
 # `docker image prune -a` on this daemon reaps it (Ramot-systems-inc/.github#45).
 # Compose then tries hive-shared/* on Docker Hub and falls back to building
 # images/<svc>, which the published hive-stack doesn't ship. The pins are copies
-# of ghcr.io/ramot-systems-inc/hive/<name>:<sha>, so fetch that exact image back.
+# of <the stack's REGISTRY>/<name>:<sha>, so fetch that exact image back.
 # GHCR_TOKEN (read:packages) logs in through a throwaway docker config.
 restore_pins() {
-  local pinned name tag src cfg="" rc=0
+  local pinned name tag src registry cfg="" rc=0
+  # Instances bootstrapped before stacks named their registry have no file.
+  registry=$(cat "$STACK/REGISTRY" 2>/dev/null || echo ghcr.io/ramot-systems-inc/hive)
   local -a missing=()
   while read -r pinned; do
     docker image inspect "$pinned" >/dev/null 2>&1 || missing+=("$pinned")
@@ -126,7 +156,7 @@ restore_pins() {
   if [ "$rc" -eq 0 ]; then
     for pinned in "${missing[@]}"; do
       name="${pinned#hive-shared/}"; tag="${name##*:}"; name="${name%%:*}"
-      src="ghcr.io/ramot-systems-inc/hive/${name}:${tag}"
+      src="${registry}/${name}:${tag}"
       if docker "${docker_cfg[@]}" pull -q "$src" >/dev/null && docker tag "$src" "$pinned"; then
         log "Restored $pinned from $src"
       else
@@ -148,15 +178,16 @@ app_services() {
 }
 
 cmd_bootstrap() {
-  local src="${1:?usage: bootstrap <hive-stack-dir>}"
+  local src="${1:?usage: bootstrap <stack-dir>}"
   [ -f "$src/docker-compose.yaml" ] || { log "$src has no docker-compose.yaml"; exit 1; }
+  evict_other
 
   log "Tearing down any previous instance"
   if [ -f "$STACK/docker-compose.yaml" ]; then compose down -v --remove-orphans || true; fi
   # Bind-mounted data (db/, media/) is owned by container uids; remove it as root
   # through Docker since the runner user has no passwordless sudo.
-  if [ -d "$HIVE_SHARED_HOME" ]; then
-    as_root "$HIVE_SHARED_HOME:/w" 'rm -rf /w/stack /w/state'
+  if [ -d "$INSTANCE" ]; then
+    as_root "$INSTANCE:/w" 'rm -rf /w/stack /w/state'
   fi
   mkdir -p "$STACK" "$STATE"
   cp -a "$src/." "$STACK/"
@@ -226,12 +257,17 @@ cmd_ensure() {
     log "Instance has no pinned images; it needs a rebuild"; exit 3
   fi
   restore_pins
+  evict_other
   compose up -d database redis
   wait_db
   if [ -z "$(psql_admin "SELECT 1 FROM pg_database WHERE datname='$BASELINE_DB'")" ]; then
     log "Baseline database '$BASELINE_DB' is missing"; exit 3
   fi
   compose up -d
+  if [ -f "$STATE/needs_static" ]; then
+    compose exec -T core python manage.py collectstatic --noinput
+    rm -f "$STATE/needs_static"
+  fi
 }
 
 # Whether ensure can bring the instance up, or it has to be bootstrapped again.
@@ -242,6 +278,7 @@ cmd_ensure() {
 cmd_check() {
   [ -s "$STATE/dbname" ] && [ -f "$STACK/docker-compose.yaml" ] && [ -f "$STACK/$PIN_FILE" ] || return 1
   restore_pins
+  evict_other
   compose up -d database redis
   wait_db || return 1
   [ -n "$(psql_admin "SELECT 1 FROM pg_database WHERE datname='$BASELINE_DB'")" ] || {
