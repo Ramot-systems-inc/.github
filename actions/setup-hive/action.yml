@@ -13,7 +13,7 @@ inputs:
       Which Hive to boot: "v7" (7.2.0-7.5.0, frozen) or "v8" (8.0.6 and later).
       Defaults to the one matching the tag this action is used at (@v7 / @v8).
     required: false
-    default: v8
+    default: v7
   hive-token:
     description: >-
       PAT with read access to org repos. Required for image-source: build
@@ -67,7 +67,7 @@ inputs:
       pulls prebuilt images and reads the matching docker-compose.yaml/.env
       from stacks/<hive-version>/ in stack-repo.
     required: false
-    default: build
+    default: registry
   stack-repo:
     description: Repository (owner/name) holding stacks/<hive-version>/ (registry mode only).
     required: false

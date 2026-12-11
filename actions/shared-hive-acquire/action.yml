@@ -28,7 +28,7 @@ inputs:
       later). Defaults to the one matching the tag this action is used at. The
       host keeps one instance of each and runs one at a time.
     required: false
-    default: v8
+    default: v7
   max-minutes:
     description: Budget, in minutes, from acquiring the lock. The run is cancelled when it is exceeded.
     required: false
