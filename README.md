@@ -1,7 +1,7 @@
 # Ramot Systems Inc. — shared CI
 
 Composite actions shared by the org's CI, plus the pip index (`pypi/`), docs site and Claude Code plugin marketplace
-served over GitHub Pages at <https://ramot-systems-inc.github.io/.github/>. Org conventions are in [CLAUDE.md](CLAUDE.md).
+served over GitHub Pages at <https://ramot-systems-inc.github.io/.github/>.
 
 ## Actions
 

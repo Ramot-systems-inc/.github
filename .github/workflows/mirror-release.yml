@@ -24,7 +24,7 @@ permissions:
 
 jobs:
     # Builds an image and resolves wheels for 8 platform/Python targets, so it
-    # runs self-hosted (org CLAUDE.md, Runners). Only dispatched from main, so
+    # runs self-hosted (org runner rules). Only dispatched from main, so
     # no fork code reaches the pool.
     release:
         name: Build and release the mirror

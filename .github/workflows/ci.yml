@@ -24,8 +24,8 @@ jobs:
     # org's own box. Hosted minutes are free for public repos, and the whole job
     # is seconds long. Pushes to main and manual dispatches run code already
     # merged, so they keep the self-hosted default and its `runner` toggle.
-    # One job with sequential steps rather than a lint/test split, per the org
-    # CLAUDE.md: the split would multiply checkout and install I/O for no
+    # One job with sequential steps rather than a lint/test split, per the org's
+    # runner rules: the split would multiply checkout and install I/O for no
     # parallelism worth having at this size.
     check:
         name: Lint and test
