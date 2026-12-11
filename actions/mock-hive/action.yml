@@ -1,0 +1,138 @@
+name: Mock Hive
+description: >-
+  Starts a throwaway Mock Hive (Hive 8's mock mode: the real API, login page and
+  SSO, an in-memory database, fixed seed data) for e2e tests. It runs on its own
+  address and compose project, so it needs no shared-Hive lock and can run beside
+  the shared Hive. admin and api have the password Password1. Control endpoints
+  (reset, seed, faults, SSO clients) are under <url>/api/core/__mock/; see
+  Hive's docs, "Mock Hive". Pair with actions/mock-hive-stop. Hive 7 has no mock
+  mode.
+
+inputs:
+  stack-token:
+    description: >-
+      PAT with read access to stack-repo, which is private. Pass the repo's
+      secret, e.g. secrets.RAMOT_CI_TOKEN.
+    required: false
+    default: ""
+  stack-repo:
+    description: Repository (owner/name) holding stacks/v8/.
+    required: false
+    default: Ramot-systems-inc/hive-specs
+  registry-token:
+    description: >-
+      Token used to `docker login` before pulling. The default GITHUB_TOKEN works
+      when the Hive packages grant this repo access (package settings → Manage
+      Actions access); otherwise pass a PAT with read:packages.
+    required: false
+    default: ${{ github.token }}
+  address:
+    description: >-
+      Loopback address the mock publishes 80/443 on. Two mocks on one host need
+      different addresses.
+    required: false
+    default: 127.0.0.9
+  hostname:
+    description: >-
+      Hostname the mock answers as. Defaults to the address. If you set one, map
+      it to the address yourself (/etc/hosts, or the consumer's extra_hosts).
+    required: false
+    default: ""
+  fixtures:
+    description: Fixtures to seed on top of "base", e.g. "school".
+    required: false
+    default: ""
+  path:
+    description: Directory (relative to the workspace) to check the stack out into.
+    required: false
+    default: hive-mock
+  wait-timeout:
+    description: Seconds to wait for the mock to become healthy.
+    required: false
+    default: "600"
+
+outputs:
+  url:
+    description: Base URL of the mock, e.g. https://127.0.0.9.
+    value: ${{ steps.start.outputs.url }}
+  project:
+    description: Compose project name, for `docker compose -p <project> logs`.
+    value: ${{ steps.start.outputs.project }}
+
+runs:
+  using: composite
+  steps:
+    - name: Check out the Hive 8 stack
+      uses: actions/checkout@v7
+      with:
+        repository: ${{ inputs.stack-repo }}
+        path: ${{ inputs.path }}
+        sparse-checkout: stacks/v8
+        token: ${{ inputs.stack-token || github.token }}
+        persist-credentials: false
+
+    - name: Pull the Mock Hive images
+      shell: bash
+      working-directory: ${{ inputs.path }}/stacks/v8
+      env:
+        REGISTRY_TOKEN: ${{ inputs.registry-token }}
+      run: |
+        if [ ! -f docker-compose.mock.yaml ]; then
+          echo "::error::stacks/v8 has no docker-compose.mock.yaml: it was published from a Hive without mock mode."
+          exit 1
+        fi
+        registry="$(cat REGISTRY)"
+        sha="$(cat HIVE_SHA)"
+        # Tagged by commit, not by HIVE_VERSION: a self-hosted runner's
+        # hive/*:<version> tags belong to the shared Hive, and builds from
+        # between two releases carry the same version.
+        export HIVE_VERSION="$sha"
+        if [ -n "$REGISTRY_TOKEN" ]; then
+          echo "$REGISTRY_TOKEN" | docker login "${registry%%/*}" -u "$GITHUB_ACTOR" --password-stdin
+        fi
+        for img in $(docker compose -f docker-compose.mock.yaml config --images | sort -u); do
+          name="${img#hive/}"
+          remote="${registry}/${name%%:*}:${sha}"
+          pulled=""
+          for attempt in 1 2 3; do
+            if docker pull "$remote"; then
+              pulled=1
+              break
+            fi
+            echo "Pull attempt ${attempt}/3 for ${remote} failed; retrying in $((attempt * 10))s"
+            sleep $((attempt * 10))
+          done
+          if [ -z "$pulled" ]; then
+            echo "::error::Failed to pull ${remote}. Check that this repo can read the package (package settings → Manage Actions access), or pass registry-token."
+            exit 1
+          fi
+          docker tag "$remote" "$img"
+        done
+
+    - name: Start the Mock Hive
+      id: start
+      shell: bash
+      working-directory: ${{ inputs.path }}/stacks/v8
+      env:
+        ADDRESS: ${{ inputs.address }}
+        HOST: ${{ inputs.hostname || inputs.address }}
+        FIXTURES: ${{ inputs.fixtures }}
+        WAIT_TIMEOUT: ${{ inputs.wait-timeout }}
+      run: |
+        project="hive-mock-${ADDRESS//./-}"
+        echo "project=$project" >> "$GITHUB_OUTPUT"
+        echo "url=https://$HOST" >> "$GITHUB_OUTPUT"
+        # Shell variables outrank the stack's .env.
+        export HIVE_BIND_ADDRESS="$ADDRESS" HIVE_HOSTNAME_PLAIN="$HOST" HIVE_HOSTNAME="https://$HOST"
+        export HIVE_MOCK_FIXTURES="$FIXTURES"
+        HIVE_VERSION="$(cat HIVE_SHA)"
+        export HIVE_VERSION
+        compose=(docker compose -p "$project" -f docker-compose.mock.yaml)
+        # A cancelled run can leave one behind on a self-hosted runner.
+        "${compose[@]}" down -v --remove-orphans || true
+        if ! "${compose[@]}" up -d --wait --wait-timeout "$WAIT_TIMEOUT"; then
+          "${compose[@]}" ps -a
+          "${compose[@]}" logs --no-color --tail 100
+          exit 1
+        fi
+        curl -fsSk --resolve "$HOST:443:$ADDRESS" "https://$HOST/api/core/__mock/"

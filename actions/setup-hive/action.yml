@@ -8,24 +8,28 @@ description: >-
   sequence lives in exactly one place.
 
 inputs:
+  hive-version:
+    description: >-
+      Which Hive to boot: "v7" (7.2.0-7.5.0, frozen) or "v8" (8.0.6 and later).
+      Defaults to the one matching the tag this action is used at (@v7 / @v8).
+    required: false
+    default: v8
   hive-token:
     description: >-
       PAT with read access to org repos. Required for image-source: build
       (clones Hive's private source). Also used for image-source: registry's
-      checkout of pyhive-repo's hive-stack/ directory, since pyhive-repo is
-      private and the default GITHUB_TOKEN can't read across repos even
-      within the same org — falls back to github.token if omitted, which
-      only works if pyhive-repo is public or this repo has been granted
-      explicit read access to it.
+      checkout of stack-repo, since it is private and the default
+      GITHUB_TOKEN can't read across repos even within the same org — falls
+      back to github.token if omitted.
       Pass the repo's secret, e.g. secrets.RAMOT_CI_TOKEN.
     required: false
     default: ""
   hive-repo:
-    description: Hive repository (owner/name). Build mode only.
+    description: Hive repository (owner/name). Build mode only, which is v8 only.
     required: false
     default: Ramot-systems-inc/Hive
   hive-ref:
-    description: Hive branch to check out. Build mode only; registry mode uses whatever pyhive's hive-stack/ was published from.
+    description: Hive branch to check out. Build mode only; registry mode uses whatever the stack was published from.
     required: false
     default: master
   hive-path:
@@ -39,8 +43,8 @@ inputs:
   hive-host-ip:
     description: >-
       Loopback address Hive's nginx publishes on, and therefore what
-      hive-hostname must resolve to on the runner. Matches HIVE_BIND_ADDRESS in
-      pyhive's hive-stack/.env (build mode writes it into Hive's .env); Hive keeps its own alias so a
+      hive-hostname must resolve to on the runner. Matches the published
+      stacks (build mode writes it into Hive's .env); Hive keeps its own alias so a
       co-located consumer (Bluz on 127.0.0.3) does not collide with it on
       :80/:443.
     required: false
@@ -59,28 +63,21 @@ inputs:
     description: >-
       Where Hive runtime images come from. "build" clones hive-repo
       (private, needs hive-token) and builds from source, caching the built
-      images keyed on the Hive commit SHA. "registry" (recommended) pulls
-      prebuilt images published by pyhive-repo's "Publish Hive Images"
-      workflow, and reads the matching docker-compose.yaml/.env from that
-      same repo's hive-stack/ directory.
+      images keyed on the Hive commit SHA (v8 only). "registry" (recommended)
+      pulls prebuilt images and reads the matching docker-compose.yaml/.env
+      from stacks/<hive-version>/ in stack-repo.
     required: false
     default: build
-  pyhive-repo:
-    description: >-
-      Repository (owner/name) whose hive-stack/ directory and published
-      images registry mode reads. Must be a public repo (or one the
-      default GITHUB_TOKEN can read) — this checkout uses github.token,
-      not a dedicated hive-token, since it only reads two config files.
+  stack-repo:
+    description: Repository (owner/name) holding stacks/<hive-version>/ (registry mode only).
     required: false
-    default: Ramot-systems-inc/pyhive
+    default: Ramot-systems-inc/hive-specs
   registry-prefix:
     description: >-
-      Registry namespace holding published Hive images (registry mode only).
-      Images are expected at "<prefix>/<service>:<tag>" where <service> is the
-      compose image name with the "hive/" prefix stripped. The default is
-      populated by pyhive-repo's "Publish Hive Images" workflow.
+      Registry namespace holding the Hive images (registry mode only), expected
+      at "<prefix>/<service>:<tag>". Defaults to the stack's REGISTRY file.
     required: false
-    default: ghcr.io/ramot-systems-inc/hive
+    default: ""
   registry-token:
     description: >-
       Token used to `docker login` before pulling (registry mode only). The
@@ -92,7 +89,7 @@ inputs:
   registry-tag:
     description: >-
       Image tag to pull in registry mode. Defaults to the HIVE_SHA recorded
-      in pyhive-repo's hive-stack/ directory at publish time.
+      in the stack.
     required: false
     default: ""
   cache-version:
@@ -142,7 +139,7 @@ inputs:
 
 outputs:
   hive-sha:
-    description: The Hive commit SHA that was checked out (build mode) or recorded in hive-stack/HIVE_SHA (registry mode).
+    description: The Hive commit SHA that was checked out (build mode) or recorded in the stack's HIVE_SHA (registry mode).
     value: ${{ steps.hive_sha.outputs.sha || steps.hive_sha_registry.outputs.sha }}
   cache-hit:
     description: Whether the built-image cache was hit (build mode only).
@@ -154,10 +151,25 @@ runs:
     # The shared-hive runners talk to the host's Docker daemon, where the
     # persistent Hive lives under the same hive-* container names. The cleanup
     # below would delete it. Jobs there use actions/shared-hive-acquire instead.
+    - name: Check the requested Hive version
+      shell: bash
+      env:
+        VERSION: ${{ inputs.hive-version }}
+        IMAGE_SOURCE: ${{ inputs.image-source }}
+      run: |
+        case "$VERSION" in
+          v7 | v8) ;;
+          *) echo "::error::hive-version must be v7 or v8, not '$VERSION'."; exit 1 ;;
+        esac
+        if [ "$VERSION" = "v7" ] && [ "$IMAGE_SOURCE" != "registry" ]; then
+          echo "::error::Hive 7 is frozen and cannot be built from source here. Use image-source: registry."
+          exit 1
+        fi
+
     - name: Refuse to run beside the persistent shared Hive
       shell: bash
       run: |
-        if [ -f "$HOME/hive-shared/state/dbname" ]; then
+        if [ -f "$HOME/hive-shared/state/dbname" ] || [ -f "$HOME/hive-shared/v7/state/dbname" ]; then
           echo "::error::${RUNNER_NAME} hosts the persistent shared Hive; setup-hive would destroy it. Use actions/shared-hive-acquire/-release instead (the dind runners are retired)."
           exit 1
         fi
@@ -323,18 +335,18 @@ runs:
 
     # ── Registry mode: no Hive checkout, no hive-token needed for Hive
     # itself ─────────────────────────────────────────────────────────────
-    # Reads docker-compose.yaml/.env/HIVE_SHA from pyhive-repo's hive-stack/
-    # directory instead of checking out private Hive source. pyhive-repo is
-    # itself private, and GITHUB_TOKEN is always scoped to the triggering
-    # repo only — it can't clone another org repo even with the org's
-    # Actions "access" setting turned on (that setting only covers reusable
-    # workflows/artifacts, not checkout). So this still needs a token with
-    # cross-repo read; hive-token doubles as that token here.
+    # Reads the compose files, .env and HIVE_SHA from stack-repo instead of
+    # checking out private Hive source. stack-repo is itself private, and
+    # GITHUB_TOKEN is always scoped to the triggering repo only — it can't
+    # clone another org repo even with the org's Actions "access" setting
+    # turned on (that setting only covers reusable workflows/artifacts, not
+    # checkout). So this still needs a token with cross-repo read; hive-token
+    # doubles as that token here.
     # The self-hosted runner reuses its workspace, and a `hive/` left behind by
     # an earlier sparse-checkout run keeps skip-worktree bits in its index. A
     # fresh `checkout` then finds the index already matching HEAD and writes no
     # files, leaving an empty tree that looks exactly like "the repo doesn't
-    # have hive-stack". Removing the directory makes each run start clean.
+    # have the stack". Removing the directory makes each run start clean.
     - name: Reset Hive stack workspace (registry mode)
       if: inputs.image-source == 'registry'
       shell: bash
@@ -348,36 +360,33 @@ runs:
       if: inputs.image-source == 'registry'
       uses: actions/checkout@v7
       with:
-        repository: ${{ inputs.pyhive-repo }}
+        repository: ${{ inputs.stack-repo }}
         path: ${{ inputs.hive-path }}
-        # No sparse-checkout. The non-cone `hive-stack` pattern resolved to an
-        # empty working tree on the self-hosted runner (git 2.43), so the
-        # flatten step below failed with "docker-compose.yaml not found" on
-        # every run even though the file was present at the checked-out sha.
-        # pyhive is ~1.2 MB — sparse was saving nothing worth this failure mode.
+        # No sparse-checkout: a non-cone pattern resolved to an empty working
+        # tree on the self-hosted runner (git 2.43).
         token: ${{ inputs.hive-token || github.token }}
         persist-credentials: false
 
-    - name: Flatten hive-stack config (registry mode)
+    - name: Flatten the stack config (registry mode)
       if: inputs.image-source == 'registry'
       shell: bash
       working-directory: ${{ inputs.hive-path }}
+      env:
+        STACK: stacks/${{ inputs.hive-version }}
+        STACK_REPO: ${{ inputs.stack-repo }}
       run: |
-        if [ ! -f hive-stack/docker-compose.yaml ]; then
-          echo "::error::${{ inputs.pyhive-repo }}#hive-stack/docker-compose.yaml not found. Has 'Publish Hive Images' run there yet?"
+        if [ ! -f "$STACK/docker-compose.yaml" ]; then
+          echo "::error::${STACK_REPO}#${STACK}/docker-compose.yaml not found."
           # What actually landed, so the next failure is diagnosable from the
           # log instead of needing another run to find out.
           echo "pwd: $(pwd)"
-          ls -la . || true
-          ls -la hive-stack || true
+          ls -la . "$STACK" || true
           git -C . log -1 --format='checked out %H' || true
           exit 1
         fi
-        # Bash's * glob skips dotfiles (hive-stack/.env) by default, which
-        # left it behind and made rmdir fail on a non-empty directory.
-        cp -a hive-stack/. .
-        rm -rf hive-stack
-
+        # "$STACK/." rather than a * glob, which would leave .env behind.
+        cp -a "$STACK/." .
+        rm -rf stacks specs
 
     - name: Resolve Hive commit (registry mode)
       id: hive_sha_registry
@@ -451,8 +460,8 @@ runs:
       run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 
     # Hive keeps no .env in git; compose needs one. Write it the way Hive's own
-    # CI does (stock values, fresh secrets), as pyhive's "Publish Hive Images"
-    # does for registry mode's hive-stack/.env.
+    # CI does (stock values, fresh secrets), as hive-specs' "Publish Hive
+    # Images" does for registry mode's stacks/v8/.env.
     - name: Write Hive .env (build mode)
       if: inputs.image-source == 'build'
       shell: bash
@@ -542,8 +551,7 @@ runs:
 
     # Registry mode: pull each runtime image the compose file declares from
     # the published namespace and retag it to the local name the compose file
-    # expects ("hive/<service>:<tag>"). Images are published by pyhive-repo's
-    # "Publish Hive Images" workflow as "<registry-prefix>/<service>:<sha>".
+    # expects ("hive/<service>:<tag>"), from "<registry-prefix>/<service>:<sha>".
     - name: Pull Hive images from registry
       if: inputs.image-source == 'registry'
       shell: bash
@@ -554,6 +562,7 @@ runs:
         REGISTRY_TOKEN: ${{ inputs.registry-token }}
         HIVE_SHA: ${{ steps.hive_sha_registry.outputs.sha }}
       run: |
+        REGISTRY_PREFIX="${REGISTRY_PREFIX:-$(cat REGISTRY)}"
         registry_host="${REGISTRY_PREFIX%%/*}"
         if [ -n "$REGISTRY_TOKEN" ]; then
           echo "$REGISTRY_TOKEN" | docker login "$registry_host" -u "$GITHUB_ACTOR" --password-stdin
@@ -583,7 +592,7 @@ runs:
             sleep $((attempt * 10))
           done
           if [ -z "$pulled" ]; then
-            echo "::error::Failed to pull ${remote}. Check: pyhive-repo's 'Publish Hive Images' workflow has run for this Hive commit; this repo has read access to the packages (package settings → Manage Actions access) or registry-token is a PAT with read:packages; registry-prefix/registry-tag inputs are correct. Fall back to image-source: build if needed."
+            echo "::error::Failed to pull ${remote}. Check: the images exist for this Hive commit (v8: hive-specs' 'Publish Hive Images' workflow); this repo has read access to the packages (package settings → Manage Actions access) or registry-token is a PAT with read:packages; registry-prefix/registry-tag inputs are correct. Fall back to image-source: build if needed."
             exit 1
           fi
           docker tag "$remote" "$img"
@@ -622,6 +631,12 @@ runs:
         HIVE_CORE_THREADS=2
         HIVE_NGINX_WORKERS=1
         EOF
+        # The v7 stack's .env leaves the OIDC signing key empty, and without one
+        # SSO token requests fail. Generate a throwaway key when it has none.
+        if grep -qE '^HIVE_OIDC_RSA_PRIVATE_KEY=("")?\s*$' .env; then
+          printf 'HIVE_OIDC_RSA_PRIVATE_KEY="%s"\n' \
+            "$(openssl genrsa 2048 2>/dev/null | awk '{printf "%s\\n", $0}')" >> .env.override
+        fi
         # Postgres 18 refuses to start on a data directory it does not own:
         #   FATAL: data directory "/var/lib/postgresql/18/docker" has wrong ownership
         # HIVE_DATABASE_PATH is a bind mount, and Docker creates a missing bind
