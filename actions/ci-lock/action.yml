@@ -20,8 +20,8 @@ description: >-
 inputs:
   token:
     description: >-
-      PAT with contents:write on lock-repo. Must be able to WRITE — the
-      read-scoped SYSTEM_B90_READ is not sufficient. Leave empty to disable
+      PAT with contents:write on lock-repo. Must be able to WRITE; a
+      read-only token is not sufficient. Leave empty to disable
       locking entirely (the action warns and continues).
     required: false
     default: ""
