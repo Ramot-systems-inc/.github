@@ -56,10 +56,11 @@ The runner host keeps one persistent Hive under `/home/runner/hive-shared` (comp
 - **Python**: the PEP 503 index in `pypi/`, served by GitHub Pages at `https://ramot-systems-inc.github.io/.github/pypi/`
   (no auth). Release workflows copy wheels into `pypi/<name>/` and run `pypi/generate_index.py`. Pages is CDN-cached
   for a few minutes. `raw.githubusercontent.com` does not work as an index (no directory listing).
-- **Private npm**: `@ramot-systems-inc/*` on GitHub Packages
+- **npm**: `@ramot-systems-inc/*` on GitHub Packages
   (`.npmrc`: `@ramot-systems-inc:registry=https://npm.pkg.github.com`, token with `read:packages`).
   Versions published before the move stay under `@system-b90/*` on GitHub Packages until consumers switch.
-- **Public packages** publish to npmjs.org and PyPI (trusted publishing), never GitHub Packages.
+- **Public registries**: `vault-handoff` publishes to npmjs.org and PyPI, and `pyhivelms` is also on PyPI. The other
+  public npm libraries are on GitHub Packages.
 - **Images**: `ghcr.io/ramot-systems-inc/<repo>/<service>`. Hive images are private: grant each consumer repo read
   access under the package's settings → Manage Actions access.
 
@@ -82,10 +83,9 @@ rewrites `https://ramot-systems-inc.github.io/.github` in served text, so keep t
 
 ## Secrets
 
-Names are not uniform. Check `gh secret list -R Ramot-systems-inc/<repo>` before relying on one.
+Not every repo has every secret. Check `gh secret list -R Ramot-systems-inc/<repo>` before relying on one.
 
-- `SYSTEM_B90_READ`: read-scoped PAT present in most private repos (name kept from before the move).
-- `ACCESS_TOKEN` / `CLASSIC_ACCESS_TOKEN`: PATs for cross-repo pushes (e.g. wheels into `pypi/`). Which one exists
-  differs per repo.
-- `HIVE_REPO_TOKEN`: Hive checkout. `GITHUB_TOKEN`: current repo only.
+- `RAMOT_CI_TOKEN`: one classic PAT (`repo` + `read:packages`) for GitHub Packages reads, cross-repo checkouts and
+  pushes (e.g. wheels into `pypi/`).
+- `GITHUB_TOKEN`: current repo only.
 - `CI_LOCK_TOKEN`: does not exist yet. Until it does, `actions/ci-lock` warns and no-ops.
