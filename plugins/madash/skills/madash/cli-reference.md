@@ -18,12 +18,12 @@ installs this same CLI version when it is missing. `madash plugin uninstall` rem
 
 The same commands work in every Ramot CLI (`bluz`, `madash`, `peekaboo`, `dapi`, `pyhive`):
 
-| Command                                   | What it does                                                                                                                           |
-| ----------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| Command                                   | What it does                                                                                                                          |
+| ----------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
 | `madash login [--url U] [--wait SECONDS]` | Opens the browser and stores its session. With a live Hive login there it finishes by itself. Exit 1 and nothing saved if it doesn't. |
-| `madash auth status`                      | Asks the server whether the login works. Exit 0 if it does, 1 if not.                                                                  |
-| `madash whoami`                           | Who the login belongs to.                                                                                                              |
-| `madash logout`                           | Forgets the login, keeps the server's address.                                                                                         |
+| `madash auth status`                      | Asks the server whether the login works. Exit 0 if it does, 1 if not.                                                                 |
+| `madash whoami`                           | Who the login belongs to.                                                                                                             |
+| `madash logout`                           | Forgets the login, keeps the server's address.                                                                                        |
 
 `madash login` asks for the server only in a terminal. From a script, a coding agent
 or with `--json` it never prompts: it uses `--url`, else `MADASH_URL`, else the saved
@@ -35,7 +35,7 @@ and `detail` (why not, when it isn't signed in).
 
 | Command                                                                                                                                                                                | UI equivalent                                                                                                                                                                                                        |
 | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `madash login` / `logout` / `whoami` / `auth status` / `auth config` / `auth ws-ticket`                                                                                                           | Log in with Hive (browser hand-off)                                                                                                                                                                                  |
+| `madash login` / `logout` / `whoami` / `auth status` / `auth config` / `auth ws-ticket`                                                                                                | Log in with Hive (browser hand-off)                                                                                                                                                                                  |
 | `madash madrat get [--plain]`                                                                                                                                                          | Madrat message box                                                                                                                                                                                                   |
 | `madash madrat watch [-n SECONDS] [--plain]`                                                                                                                                           | The message box, live — redraws in place on every change (`--json`: one line per change)                                                                                                                             |
 | `madash madrat set "text"` / `set --file msg.md` (`-` = stdin) / `clear`                                                                                                               | Editing the madrat message                                                                                                                                                                                           |

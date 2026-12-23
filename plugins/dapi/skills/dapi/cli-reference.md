@@ -26,12 +26,12 @@ removes it.
 
 The same commands work in every Ramot CLI (`bluz`, `madash`, `peekaboo`, `dapi`, `pyhive`):
 
-| Command                                   | What it does                                                                                                                           |
-| ----------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| Command                                 | What it does                                                                                                                          |
+| --------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
 | `dapi login [--url U] [--wait SECONDS]` | Opens the browser and stores its session. With a live Hive login there it finishes by itself. Exit 1 and nothing saved if it doesn't. |
-| `dapi auth status`                      | Asks the server whether the login works. Exit 0 if it does, 1 if not.                                                                  |
-| `dapi whoami`                           | Who the login belongs to.                                                                                                              |
-| `dapi logout`                           | Forgets the login, keeps the server's address.                                                                                         |
+| `dapi auth status`                      | Asks the server whether the login works. Exit 0 if it does, 1 if not.                                                                 |
+| `dapi whoami`                           | Who the login belongs to.                                                                                                             |
+| `dapi logout`                           | Forgets the login, keeps the server's address.                                                                                        |
 
 `dapi login` asks for the server only in a terminal. From a script, a coding agent
 or with `--json` it never prompts: it uses `--url`, else `DAPI_URL`, else the saved

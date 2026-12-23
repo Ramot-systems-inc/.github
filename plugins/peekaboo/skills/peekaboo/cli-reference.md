@@ -17,12 +17,12 @@ installs this same CLI version when it is missing. `peekaboo plugin uninstall` r
 
 The same commands work in every Ramot CLI (`bluz`, `madash`, `peekaboo`, `dapi`, `pyhive`):
 
-| Command                                   | What it does                                                                                                                           |
-| ----------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| Command                                     | What it does                                                                                                                          |
+| ------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
 | `peekaboo login [--url U] [--wait SECONDS]` | Opens the browser and stores its session. With a live Hive login there it finishes by itself. Exit 1 and nothing saved if it doesn't. |
-| `peekaboo auth status`                      | Asks the server whether the login works. Exit 0 if it does, 1 if not.                                                                  |
-| `peekaboo whoami`                           | Who the login belongs to.                                                                                                              |
-| `peekaboo logout`                           | Forgets the login, keeps the server's address.                                                                                         |
+| `peekaboo auth status`                      | Asks the server whether the login works. Exit 0 if it does, 1 if not.                                                                 |
+| `peekaboo whoami`                           | Who the login belongs to.                                                                                                             |
+| `peekaboo logout`                           | Forgets the login, keeps the server's address.                                                                                        |
 
 `peekaboo login` asks for the server only in a terminal. From a script, a coding agent
 or with `--json` it never prompts: it uses `--url`, else `PEEKABOO_URL`, else the saved
@@ -34,7 +34,7 @@ and `detail` (why not, when it isn't signed in).
 
 | Command                                                                                                     | UI equivalent                                                                             |
 | ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
-| `peekaboo login` / `logout` / `whoami` / `auth status` / `auth config`                                                 | Log in with Hive (browser hand-off)                                                       |
+| `peekaboo login` / `logout` / `whoami` / `auth status` / `auth config`                                      | Log in with Hive (browser hand-off)                                                       |
 | `peekaboo students list [--mine\|--mentor U] [--program P] [--status S] [--wide]`                           | Dashboard / mentees page                                                                  |
 | `peekaboo students get <username>`                                                                          | Student tile details                                                                      |
 | `peekaboo students avatar <hiveId> -o file`                                                                 | Student avatar                                                                            |
