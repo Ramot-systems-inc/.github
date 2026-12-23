@@ -1,21 +1,19 @@
 {
-  "name": "peekaboo",
-  "description": "Skill + auto-setup for the peekaboo CLI (Peek-a-boo student monitoring (VNC screens, roster, tweet bot, settings)) — installs the CLI if missing and teaches an agent to drive it without reading source.",
-  "author": {
-    "name": "Michael K. Steinberg"
-  },
-  "hooks": {
-    "SessionStart": [
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/ensure-peekaboo.js\"",
-            "timeout": 30,
-            "statusMessage": "Checking peekaboo CLI install..."
-          }
+    "name": "peekaboo",
+    "description": "The /peekaboo skill — drive Peek-a-boo (the student roster, VNC screens, screen recordings, the tweet channel and settings) through the peekaboo CLI. Installs the CLI on session start if missing.",
+    "author": { "name": "Michael K. Steinberg" },
+    "hooks": {
+        "SessionStart": [
+            {
+                "hooks": [
+                    {
+                        "type": "command",
+                        "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/ensure-peekaboo.js\"",
+                        "timeout": 30,
+                        "statusMessage": "Checking peekaboo CLI install..."
+                    }
+                ]
+            }
         ]
-      }
-    ]
-  }
+    }
 }

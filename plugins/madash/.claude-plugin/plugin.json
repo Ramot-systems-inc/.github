@@ -1,9 +1,7 @@
 {
   "name": "madash",
-  "description": "Skill + auto-setup for the madash CLI (Madash dashboard (madrat message, call-to-Hadas board, journal, status board)) — installs the CLI if missing and teaches an agent to drive it without reading source.",
-  "author": {
-    "name": "Michael K. Steinberg"
-  },
+  "description": "The /madash skill — drive madash (the school's duty day board, call-to-Hadas, madrat message, live timer and event-end alerts) through the madash CLI. Installs the CLI on session start if missing.",
+  "author": { "name": "Michael K. Steinberg" },
   "hooks": {
     "SessionStart": [
       {

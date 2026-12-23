@@ -14,19 +14,25 @@
     },
     {
       "name": "peekaboo",
-      "description": "Auto-installs the peekaboo CLI on session start and teaches the agent every command — students/mentees, VNC screens and install commands, tweet bot, settings — no source reading required.",
+      "description": "The /peekaboo skill — drive Peek-a-boo (student roster, VNC screens, screen recordings, tweet channel, settings) through the peekaboo CLI, signing in by itself through the user's browser. Auto-installs the CLI on session start.",
       "source": "./plugins/peekaboo",
       "category": "productivity"
     },
     {
       "name": "madash",
-      "description": "Auto-installs the madash CLI on session start and teaches the agent every command — madrat message (incl. live watch), call-to-Hadas board, journal, status board — no source reading required.",
+      "description": "The /madash skill — drive madash (duty day board, call-to-Hadas, madrat message, live timer, event-end alerts) through the madash CLI, signing in by itself through the user's browser. Auto-installs the CLI on session start.",
       "source": "./plugins/madash",
       "category": "productivity"
     },
     {
+      "name": "dapi",
+      "description": "The /dapi skill — drive Dapi through the dapi CLI, signing in by itself through the user's browser (the database password stays with the user). Auto-installs the CLI on session start.",
+      "source": "./plugins/dapi",
+      "category": "productivity"
+    },
+    {
       "name": "pyhive",
-      "description": "Auto-installs PyHive on session start and teaches the agent the pyhive CLI and Python SDK for Hive LMS — sign-in without a browser, every command, JSON shapes, SDK recipes, known quirks — no source reading required.",
+      "description": "Auto-installs PyHive on session start and teaches the agent the pyhive CLI and Python SDK for Hive LMS — signing in, every command, JSON shapes, SDK recipes, known quirks — no source reading required.",
       "source": "./plugins/pyhive",
       "category": "productivity"
     }

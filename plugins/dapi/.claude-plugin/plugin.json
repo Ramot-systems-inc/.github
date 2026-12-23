@@ -1,0 +1,21 @@
+{
+  "name": "dapi",
+  "description": "The /dapi skill — drive Dapi (the course's discipline app: violation reports, שימועים, disciplines, בקש\"צים, students and settings) through the dapi CLI. Installs the CLI on session start if missing.",
+  "author": {
+    "name": "Michael K. Steinberg"
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/ensure-dapi.js\"",
+            "timeout": 30,
+            "statusMessage": "Checking dapi CLI install..."
+          }
+        ]
+      }
+    ]
+  }
+}

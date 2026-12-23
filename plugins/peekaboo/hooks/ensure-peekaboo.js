@@ -1,50 +1,44 @@
 #!/usr/bin/env node
 "use strict";
 
-// SessionStart hook: makes `peekaboo` usable with zero manual setup, without
-// needing any Peek-a-boo source checkout. Checks whether the CLI is on PATH; if
-// not, installs it from the org's public pip index (Ramot-systems-inc/.github,
-// PEP 503 static index served over GitHub Pages — no auth required, same
-// pattern as pyhive). raw.githubusercontent.com does NOT work here: it has
-// no directory-index fallback, so pip's request for the bare package
-// directory 404s. Silent-fails on any error — must never block session
-// start.
-//
-// --extra-index-url, not --index-url: the org index hosts only org packages,
-// so the CLI's own dependencies (typer, httpx, rich, ...) come from PyPI.
+// SessionStart hook: makes `peekaboo` usable with zero manual setup. If the CLI
+// is not on PATH, installs the version this plugin came with (version.json,
+// written by `peekaboo plugin install`) from the org's pip index. Silent on any
+// error: it must never block session start.
 
 const { spawnSync } = require("child_process");
+const fs = require("fs");
+const path = require("path");
 
-const INDEX_URL = "https://ramot-systems-inc.github.io/.github/pypi/";
+const ORG_INDEX_URL = "https://ramot-systems-inc.github.io/.github/pypi/";
 
 function commandExists() {
-    const probe = spawnSync("peekaboo", ["--version"], { stdio: "ignore" });
-    return probe.status === 0;
+    return spawnSync("peekaboo", ["--version"], { stdio: "ignore", shell: process.platform === "win32" }).status === 0;
 }
 
 function findPip() {
     for (const candidate of ["pip", "pip3"]) {
-        const probe = spawnSync(candidate, ["--version"], { stdio: "ignore" });
-        if (probe.status === 0) return candidate;
+        if (spawnSync(candidate, ["--version"], { stdio: "ignore" }).status === 0) return candidate;
     }
     return null;
 }
 
-function main() {
+function pinned() {
     try {
-        if (commandExists()) return;
-
-        const pip = findPip();
-        if (!pip) return;
-
-        spawnSync(
-            pip,
-            ["install", "--quiet", "--extra-index-url", INDEX_URL, "peekaboo"],
-            { stdio: "ignore", timeout: 25000 },
-        );
+        const { version } = JSON.parse(fs.readFileSync(path.join(__dirname, "..", "version.json"), "utf8"));
+        return version ? `peekaboo==${version}` : "peekaboo";
     } catch {
-        // Never block session start over an install hiccup.
+        return "peekaboo";
     }
 }
 
-main();
+try {
+    if (!commandExists()) {
+        const pip = findPip();
+        if (pip) {
+            spawnSync(pip, ["install", "--quiet", "--extra-index-url", ORG_INDEX_URL, pinned()], { stdio: "ignore", timeout: 25000 });
+        }
+    }
+} catch {
+    // Never block session start over an install hiccup.
+}

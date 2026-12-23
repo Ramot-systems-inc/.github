@@ -152,13 +152,19 @@ Use those bounds directly. One request; no code to run.
 
 - **R-50** All shuffles of one syllabus share **block edges**: every block
   starts and ends at the same times across those shuffles. Events inside a
-  block may differ.
+  block may differ. Base-wide, multi-shuffle, course and room breaks cut
+  blocks; a break for a single shuffle does not (R-54).
 - **R-51** Daily syllabus minutes are identical across its shuffles, not
-  across courses.
+  across courses. Single-shuffle break minutes don't count.
 - **R-52** Events tied to some **courses** (not shuffles) need not align with
   other courses' events.
 - **R-53** Syllabuses of mutually exclusive courses don't constrain each other.
+  Syllabus membership takes precedence over the course tree: if Apollo and
+  Mivtzar share a syllabus, its shuffles are a mix of both and all align.
 - **R-54** Breaks of no more than 15 minutes may be added for specific shuffles if needed for alignment.
+  A break for a single shuffle does **not** break alignment: that shuffle's
+  block runs through it, and its minutes aren't counted for R-51 (so the other
+  shuffles spend that time on a different syllabus).
 
 ### §5.3 Splitting
 
