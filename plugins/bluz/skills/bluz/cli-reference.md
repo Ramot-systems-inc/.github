@@ -129,6 +129,8 @@ bluz events compare --start ISO --end ISO [--it-a ID --it-b ID]
 bluz settings list                  # static known keys only (no server enumeration route)
 bluz settings get <name>
 bluz settings set <name> --value '<json>'
+bluz settings export [--only staffing] [-o settings.json] [--it ID]   # every setting, or the named keys
+bluz settings import settings.json [--only staffing] [--it ID]        # replaces the settings in the file, all or nothing
 bluz settings get-schedule          # shortcut for key "schedule" (the calendar's visible hours)
 bluz settings set-schedule --value '<json>'
 ```
@@ -208,6 +210,15 @@ bluz --json prayers 2026-10-14 [--it <iteration>]   # any date in the week
 ```
 
 One row per day and prayer: `date`, `prayer` (shacharit/mincha/arvit), `start`, `end` (`HH:mm`, `"24:00"` past midnight), `reasons` (what lengthens it, e.g. ראש חודש). Uses the week template's prayer times. A schedule tint, not events. Resolved server-side.
+
+### `bluz madrat [date]` — who is מדר"ת
+
+```bash
+bluz --json madrat 2026-12-10                  # everyone on duty that day, in order; today when omitted
+bluz --json madrat 2026-12-10 --time 17:30     # only whoever is on duty then
+```
+
+Rows: `personId`, `name` (null when Hive is down), `start`, `end` (`HH:mm`, `"24:00"` = end of day), Israel local. Read from the lunch and dinner breaks' instructors, and Friday's breakfast; Thursday switches at the staffing settings' handover. Empty = nobody recorded. `--it <iteration>` works too.
 
 ### `bluz hive` — read-only Hive LMS reference data
 

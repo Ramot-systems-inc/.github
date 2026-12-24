@@ -20,13 +20,13 @@ Glossary:
 
 When rules conflict, the higher tier wins. Within a tier, lower ID wins.
 
-| Tier | Name           | Rules                                                                                                                                                     |
-| ---- | -------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| H    | Hard frames    | §1, §2, §2.1 (Thursday), §3, R-40 (meals), R-71 (fixed rooms), §4.2 (א"ג), R-46 (מתואם), R-47 (Gantt order), R-60 (one event per room), R-68 (instructor) |
-| A    | Alignment      | §5                                                                                                                                                        |
-| S    | Soft placement | rest of §4, R-61..R-65, R-69, §7                                                                                                                          |
-| B    | Breaks         | `cut-rules.ts` `BREAK_RULES` order                                                                                                                        |
-| C    | Constraints    | §8 — all soft, fixed last                                                                                                                                 |
+| Tier | Name           | Rules                                                                                                                                                                   |
+| ---- | -------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| H    | Hard frames    | §1, §2, §2.1 (Thursday), §3, R-40 (meals), R-71 (fixed rooms), §4.2 (א"ג), R-46 (מתואם), R-47 (Gantt order), R-60 (one event per room), R-68 (instructor), R-6B (מדר"ת) |
+| A    | Alignment      | §5                                                                                                                                                                      |
+| S    | Soft placement | rest of §4, R-61..R-65, R-69, §7                                                                                                                                        |
+| B    | Breaks         | `cut-rules.ts` `BREAK_RULES` order                                                                                                                                      |
+| C    | Constraints    | §8 — all soft, fixed last                                                                                                                                               |
 
 - **R-01** Tier H is never violated without explicit user approval.
 - **R-02** Prefer overlap over placing outside a day's window (`CUT_PRIORITY_LADDER`).
@@ -215,6 +215,11 @@ Use those bounds directly. One request; no code to run.
   Membership = the course's `instructorIds` (Hive ids), set in the Course
   Builder (`בניית מסלולים`), stored in MongoDB `courses`. Read with
   `bluz --json courses list`.
+- **R-6B** The `מדר"ת` instructs and lectures in **no other event** during their
+  shift. They are the instructor on the lunch and dinner breaks, and on Friday
+  on breakfast too. Thursday's `מדר"ת` changes at the staffing settings'
+  handover; a temporary replacement is recorded on the meal in their place.
+  Who and when: `bluz --json madrat <date> [--time HH:mm]`. Hard.
 
 ## §7. Breaks
 
