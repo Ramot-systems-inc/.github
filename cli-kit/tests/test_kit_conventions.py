@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -178,7 +179,8 @@ def test_a_mistyped_command_line_is_json_too(monkeypatch, capsys):
 
 def test_a_mistyped_command_line_without_json(monkeypatch, capsys):
     assert _run(monkeypatch, "fail", "--nope") == 2
-    assert "--nope" in capsys.readouterr().err
+    # Rich colours its output on GitHub Actions, inside the option's name too
+    assert "--nope" in re.sub(r"\x1b\[[\d;]*m", "", capsys.readouterr().err)
 
 
 def test_exit_status_of_a_command_survives_json(monkeypatch, tmp_path):
