@@ -21,7 +21,7 @@ The same commands work in every Ramot CLI (`bluz`, `madash`, `peekaboo`, `dapi`,
 | Command                                   | What it does                                                                                                                          |
 | ----------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
 | `madash login [--url U] [--wait SECONDS]` | Opens the browser and stores its session. With a live Hive login there it finishes by itself. Exit 1 and nothing saved if it doesn't. |
-| `madash auth status`                      | Asks the server whether the login works. Exit 0 if it does, 1 if not.                                                                 |
+| `madash status`                           | Asks the server whether the login works. Exit 0 if it does, 3 if not.                                                                 |
 | `madash whoami`                           | Who the login belongs to.                                                                                                             |
 | `madash logout`                           | Forgets the login, keeps the server's address.                                                                                        |
 
@@ -29,7 +29,39 @@ The same commands work in every Ramot CLI (`bluz`, `madash`, `peekaboo`, `dapi`,
 or with `--json` it never prompts: it uses `--url`, else `MADASH_URL`, else the saved
 server. `madash --json auth status` prints `app`, `url`, `authenticated`, `user`,
 `method` (`session`, `access-token`), `source` (`flag`, `env`, `saved`), `expires`
-and `detail` (why not, when it isn't signed in).
+and `detail` (why not, when it isn't signed in). Every one of these commands is also
+under `auth`, with `auth config` (the server and login in use, and where they are kept).
+
+With no browser (CI, a server), put a Hive personal access token in `MADASH_TOKEN` and
+the address in `MADASH_URL`. The token is made in Hive (account menu, Access Tokens) by
+a Segel or admin user; a read-only one can only read. It reaches the madrat message,
+call-to-Hadas, the timer, the status board and the Hive lists. The duty board, the
+event-end alerts and `madrat watch` need `madash login`, because they need the database
+password or a browser session. After it is revoked in Hive, a token can work for up to 30
+more seconds.
+
+## For scripts
+
+The same in every CLI:
+
+- `--json` prints one JSON document. An error is one line on stderr,
+  `{"error": {"code", "message", "name", "status", "details"}}`.
+- A command that deletes, cancels, resets or revokes asks first. `--yes` (`-y`) skips the
+  question. With `--json`, or no terminal to answer in, it changes nothing and exits 2
+  without `--yes`.
+- Lists take `--limit N` and `--offset N`.
+
+| Exit | `error.code`        | Meaning                                                   |
+| ---- | ------------------- | --------------------------------------------------------- |
+| 0    |                     | It worked                                                 |
+| 1    | `error`             | Anything not listed here                                  |
+| 2    | `usage`             | Wrong command line, or it needs `--yes`                   |
+| 3    | `not_authenticated` | Nobody is signed in, or the login expired: `madash login` |
+| 4    | `forbidden`         | Signed in, but not allowed                                |
+| 5    | `not_found`         | No such thing                                             |
+| 6    | `unreachable`       | The server could not be reached                           |
+| 7    | `locked`            | The database password is needed: `madash db unlock`       |
+| 130  |                     | Interrupted with Ctrl-C                                   |
 
 ## Commands
 
@@ -56,7 +88,8 @@ and `detail` (why not, when it isn't signed in).
 | `madash duty assign KEY [NAME...] [--always\|--reset]` / `duty staff`                                                                                                                  | Who does a task (today, or for good); today's tasks by staff member, like the PiP                                                                                                                                    |
 | `madash duty bizur list` / `add TEXT [--event NAME] [--at HH:MM]` / `edit ID TEXT ...` / `cancel ID`                                                                                   | הודעות סוף ביזור card: messages sent with an event end's Mattermost posts                                                                                                                                            |
 | `madash duty handover get` / `set TEXT` / `duty log [-d DATE]`                                                                                                                         | Handover card; the day log drawer                                                                                                                                                                                    |
-| `madash status services\|toilet-queue\|open-helps\|all`                                                                                                                                | System status board                                                                                                                                                                                                  |
+| `madash board services\|toilet-queue\|open-helps\|all`                                                                                                                                 | System status board                                                                                                                                                                                                  |
+| `madash db status` / `unlock` / `change-password`                                                                                                                                      | The DB password step of the login (prompted, never stored)                                                                                                                                                           |
 | `madash hive students [--room R] [--status S] [--raw]` / `classes` / `avatar ID -o FILE`                                                                                               | Hive data behind the board                                                                                                                                                                                           |
 | `madash hive status WHO [--set personal\|work\|present]`                                                                                                                               | A student's Hive status now, or set it to Personal/Work Talk                                                                                                                                                         |
 | `madash event-alerts show` / `set [--channel URL] [--mattermost-token T] [--bluz-token T] [--enable\|--disable]` / `clear` / `reconfigure-bot [-u ADMIN]`                              | Event-end alerts dialog (the bell in the sidebar). Tokens also read `MADASH_MATTERMOST_TOKEN` / `MADASH_BLUZ_TOKEN`                                                                                                  |

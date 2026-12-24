@@ -17,7 +17,7 @@ bluz plugin install        # this plugin, as Claude Code plugin "bluz"
 pip install ./cli          # once, from repo root
 
 bluz login                 # opens the browser and stores its session; asks nothing without a terminal
-bluz --json auth status    # app, url, authenticated, user, method, source, expires, detail; exit 1 if not signed in
+bluz --json auth status    # app, url, authenticated, user, method, source, expires, detail; exit 3 if not signed in
 bluz logout                # forgets the session, keeps the server's address
 ```
 
@@ -48,7 +48,8 @@ Global flags are accepted before _or_ after the subcommand — `bluz gantt curri
 - List commands return a JSON **array**. Every list command also accepts `--limit N` `--offset N` (client-side slicing — server has no pagination).
 - Single-item commands (`get`, `create`, `update`) return a JSON **object**.
 - Destructive commands (`delete`/`cancel`) print a `✓ ...` line to stdout on success (suppress with `--quiet`); exit code `0`.
-- Exit code non-zero (`1`) on API/auth/validation error, or on an unconfirmed `delete` — **always pass `--yes`/`-y` for delete/cancel in scripts/agents** or it blocks on a prompt.
+- Exit codes: `0` worked, `1` error, `2` wrong usage, `3` not signed in, `4` not allowed, `5` not found, `6` server unreachable. With `--json` the error is one line on stderr: `{"error": {"code", "message", "name", "status", "details"}}`.
+- An unconfirmed `delete`/`cancel` changes nothing and exits `2` — **pass `--yes`/`-y` for delete/cancel in scripts/agents**, once the user agreed.
 - Parse with `jq` (`bluz --json iterations list | jq -r '.[].id'`) or PowerShell `ConvertFrom-Json`.
 
 ## Command groups

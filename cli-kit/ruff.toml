@@ -1,0 +1,3 @@
+# The CLIs' own line length: the files are copied into them byte for byte.
+extend = "../ruff.toml"
+line-length = 88

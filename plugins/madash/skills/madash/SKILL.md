@@ -16,7 +16,8 @@ Do this yourself. The user's browser is usually already signed in to Hive, and
 then the login finishes without them.
 
 1. `madash --json auth status` asks the server. Exit 0 with
-   `"authenticated": true`: you're in. Exit 1: `detail` says why not.
+   `"authenticated": true`: you're in. Exit 3: nobody is
+   signed in; `detail` says why. Exit 6: the server can't be reached.
 2. Not signed in, or a command fails with "run `madash login`"? Run
    `madash login`. It opens the user's browser, stores the session and returns
    within 100 seconds. It uses the saved server; the first time, add
@@ -29,14 +30,20 @@ only if the user says the server has a self-signed certificate.
 
 ## Always
 
-- Use `madash --json …` for anything you parse.
+- Use `madash --json …` for anything you parse. An error is then one JSON line on
+  stderr: `{"error": {"code", "message", "name", "status", "details"}}`.
+- Exit codes: `0` worked, `1` error, `2` wrong usage, `3` not signed in (log in,
+  then retry), `4` not allowed, `5` not found, `6` server unreachable, `7` locked (database
+  password needed).
 - The duty board's data is in an encrypted store. "Locked" means no staff member
-  has logged in to the web app since the server restarted: ask the user to log in
-  there, then retry.
+  has given the database password since the server restarted: ask the user to run
+  `! madash db unlock` themselves, or to log in to the web app, then retry. Never
+  ask for, type or store that password.
 - Task keys look like `12@10:00` (`madash duty tasks` lists them); `done`, `skip`
   and `assign` take them.
 - Names, rooms and messages are Hebrew. Pass them as they are; don't translate.
 - Ask before deleting or cancelling anything, or before a change that posts to
-  Mattermost (call-to-Hadas tweets, ביזור messages).
+  Mattermost (call-to-Hadas tweets, ביזור messages). Deleting commands change
+  nothing and exit 2 unless you then pass `--yes`.
 - `madash` missing, or older than this skill ("No such command")? Run
   `pip install --upgrade madash --extra-index-url https://ramot-systems-inc.github.io/.github/pypi/`.

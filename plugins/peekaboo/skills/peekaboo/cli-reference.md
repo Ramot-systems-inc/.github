@@ -20,7 +20,7 @@ The same commands work in every Ramot CLI (`bluz`, `madash`, `peekaboo`, `dapi`,
 | Command                                     | What it does                                                                                                                          |
 | ------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
 | `peekaboo login [--url U] [--wait SECONDS]` | Opens the browser and stores its session. With a live Hive login there it finishes by itself. Exit 1 and nothing saved if it doesn't. |
-| `peekaboo auth status`                      | Asks the server whether the login works. Exit 0 if it does, 1 if not.                                                                 |
+| `peekaboo status`                           | Asks the server whether the login works. Exit 0 if it does, 3 if not.                                                                 |
 | `peekaboo whoami`                           | Who the login belongs to.                                                                                                             |
 | `peekaboo logout`                           | Forgets the login, keeps the server's address.                                                                                        |
 
@@ -28,7 +28,36 @@ The same commands work in every Ramot CLI (`bluz`, `madash`, `peekaboo`, `dapi`,
 or with `--json` it never prompts: it uses `--url`, else `PEEKABOO_URL`, else the saved
 server. `peekaboo --json auth status` prints `app`, `url`, `authenticated`, `user`,
 `method` (`session`, `access-token`), `source` (`flag`, `env`, `saved`), `expires`
-and `detail` (why not, when it isn't signed in).
+and `detail` (why not, when it isn't signed in). Every one of these commands is also
+under `auth`, with `auth config` (the server and login in use, and where they are kept).
+
+With no browser (CI, a server), put a Hive personal access token in `PEEKABOO_TOKEN` and
+the address in `PEEKABOO_URL`. The token is made in Hive (account menu, Access Tokens) by
+a Segel or admin user; a read-only one can only read. It reaches everything but the
+`settings` commands and `vnc info`, which need `peekaboo login`. After it is revoked in Hive, a token can
+work for up to 30 more seconds.
+
+## For scripts
+
+The same in every CLI:
+
+- `--json` prints one JSON document. An error is one line on stderr,
+  `{"error": {"code", "message", "name", "status", "details"}}`.
+- A command that deletes, cancels, resets or revokes asks first. `--yes` (`-y`) skips the
+  question. With `--json`, or no terminal to answer in, it changes nothing and exits 2
+  without `--yes`.
+- Lists take `--limit N` and `--offset N`.
+
+| Exit | `error.code`        | Meaning                                                     |
+| ---- | ------------------- | ----------------------------------------------------------- |
+| 0    |                     | It worked                                                   |
+| 1    | `error`             | Anything not listed here                                    |
+| 2    | `usage`             | Wrong command line, or it needs `--yes`                     |
+| 3    | `not_authenticated` | Nobody is signed in, or the login expired: `peekaboo login` |
+| 4    | `forbidden`         | Signed in, but not allowed                                  |
+| 5    | `not_found`         | No such thing                                               |
+| 6    | `unreachable`       | The server could not be reached                             |
+| 130  |                     | Interrupted with Ctrl-C                                     |
 
 ## Commands
 
