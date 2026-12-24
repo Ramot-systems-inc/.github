@@ -22,7 +22,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from typing import Any
 
 import httpx
-import tqdm  # type: ignore[import-untyped]
+import tqdm  # type: ignore[import-untyped, unused-ignore]
 import typer
 from InquirerPy.prompts.confirm import ConfirmPrompt
 from InquirerPy.prompts.input import InputPrompt
