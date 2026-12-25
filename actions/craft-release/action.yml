@@ -109,11 +109,13 @@ runs:
         for tag in $( { gh release list -R "$repo" --exclude-drafts --exclude-pre-releases -L 100 --json tagName -q '.[].tagName'; echo "$TAG"; } \
             | sort -uV | awk -v t="$TAG" '$0 == t { exit } { print }' | tail -n "$COUNT"); do
           asset="$dir-offline-$tag.tar.gz"
-          if gh release download "$tag" -R "$repo" -p "$asset" -D "$work"; then
-            bases+=(--base "$work/$asset")
-          else
-            echo "::warning::$tag has no $asset - not a delta base"
-          fi
+          # All at once: each is hundreds of MB.
+          gh release download "$tag" -R "$repo" -p "$asset" -D "$work" \
+            || { rm -f "$work/$asset"; echo "::warning::$tag has no $asset - not a delta base"; } &
+        done
+        wait
+        for asset in "$work"/*.tar.gz; do
+          if [ -f "$asset" ]; then bases+=(--base "$asset"); fi
         done
         if [ "${#bases[@]}" -eq 0 ]; then
           echo "::notice::No earlier offline bundle - no delta package"
