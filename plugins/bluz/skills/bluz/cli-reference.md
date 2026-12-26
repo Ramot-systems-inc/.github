@@ -16,15 +16,19 @@ bluz plugin install        # this plugin, as Claude Code plugin "bluz"
 # From a Bluz checkout instead:
 pip install ./cli          # once, from repo root
 
-bluz login                 # interactive: opens browser, or paste next-auth session token
+bluz login                 # opens the browser and stores its session; asks nothing without a terminal
+bluz --json auth status    # app, url, authenticated, user, method, source, expires, detail; exit 3 if not signed in
+bluz logout                # forgets the session, keeps the server's address
 ```
 
-Headless/agent use — skip the interactive prompt entirely:
+`bluz login [--url U] [--wait SECONDS]` works from an agent: see "Log in" in
+[SKILL.md](SKILL.md). With no browser at all (CI, a server), set `BLUZ_URL` and
+`BLUZ_TOKEN` (and `BLUZ_INSECURE`); a local `.env` is auto-loaded.
 
-```bash
-bluz --url https://bluz.example.com --token <session-token> iterations list
-# or env vars: BLUZ_URL, BLUZ_TOKEN, BLUZ_INSECURE (a local .env is auto-loaded)
-```
+`BLUZ_TOKEN` may be a personal access token (`bluz_pat_…`, sent as `Authorization: Bearer`).
+A `ReadOnly` token gets 403 on any non-GET call — ask the user for a `ReadWrite` one before writing.
+Manage tokens with `bluz auth tokens list|create|revoke|current`.
+Tokens cannot reach Hive: `hive …`, `rooms list` and the curriculum Excel export return 403 `HiveSessionRequiredError` — those need a `bluz login` session.
 
 Config precedence (first wins): CLI flag > env var > config file (`bluz auth config` shows the file path, URL, masked token).
 
@@ -44,7 +48,8 @@ Global flags are accepted before _or_ after the subcommand — `bluz gantt curri
 - List commands return a JSON **array**. Every list command also accepts `--limit N` `--offset N` (client-side slicing — server has no pagination).
 - Single-item commands (`get`, `create`, `update`) return a JSON **object**.
 - Destructive commands (`delete`/`cancel`) print a `✓ ...` line to stdout on success (suppress with `--quiet`); exit code `0`.
-- Exit code non-zero (`1`) on API/auth/validation error, or on an unconfirmed `delete` — **always pass `--yes`/`-y` for delete/cancel in scripts/agents** or it blocks on a prompt.
+- Exit codes: `0` worked, `1` error, `2` wrong usage, `3` not signed in, `4` not allowed, `5` not found, `6` server unreachable. With `--json` the error is one line on stderr: `{"error": {"code", "message", "name", "status", "details"}}`.
+- An unconfirmed `delete`/`cancel` changes nothing and exits `2` — **pass `--yes`/`-y` for delete/cancel in scripts/agents**, once the user agreed.
 - Parse with `jq` (`bluz --json iterations list | jq -r '.[].id'`) or PowerShell `ConvertFrom-Json`.
 
 ## Command groups
@@ -102,7 +107,7 @@ bluz reservations cancel <_id> --yes
 ```bash
 bluz outsiders list [--limit N --offset N]
 bluz outsiders get <id>
-bluz outsiders create --name "..." --phone "..." [--personal-number --id-number --release-date ISO --comment --id]
+bluz outsiders create --name "..." [--phone "..." --personal-number --id-number --release-date ISO --released/--not-released --comment --id]
 bluz outsiders update <id> [--name --phone --personal-number --id-number --release-date --comment]
 bluz outsiders delete <id> --yes
 ```
@@ -124,6 +129,8 @@ bluz events compare --start ISO --end ISO [--it-a ID --it-b ID]
 bluz settings list                  # static known keys only (no server enumeration route)
 bluz settings get <name>
 bluz settings set <name> --value '<json>'
+bluz settings export [--only staffing] [-o settings.json] [--it ID]   # every setting, or the named keys
+bluz settings import settings.json [--only staffing] [--it ID]        # replaces the settings in the file, all or nothing
 bluz settings get-schedule          # shortcut for key "schedule" (the calendar's visible hours)
 bluz settings set-schedule --value '<json>'
 ```
@@ -204,6 +211,15 @@ bluz --json prayers 2026-10-14 [--it <iteration>]   # any date in the week
 
 One row per day and prayer: `date`, `prayer` (shacharit/mincha/arvit), `start`, `end` (`HH:mm`, `"24:00"` past midnight), `reasons` (what lengthens it, e.g. ראש חודש). Uses the week template's prayer times. A schedule tint, not events. Resolved server-side.
 
+### `bluz madrat [date]` — who is מדר"ת
+
+```bash
+bluz --json madrat 2026-12-10                  # everyone on duty that day, in order; today when omitted
+bluz --json madrat 2026-12-10 --time 17:30     # only whoever is on duty then
+```
+
+Rows: `personId`, `name` (null when Hive is down), `start`, `end` (`HH:mm`, `"24:00"` = end of day), Israel local. Read from the lunch and dinner breaks' instructors, and Friday's breakfast; Thursday switches at the staffing settings' handover. Empty = nobody recorded. `--it <iteration>` works too.
+
 ### `bluz hive` — read-only Hive LMS reference data
 
 ```bash
@@ -283,13 +299,13 @@ bluz gantt curriculums recurrence-exceptions <id>
 ```bash
 bluz gantt curriculums cut-preview <id> [--template <id>] [--park-non-template]   # dry run: dated occurrences, no gating, no writes
 bluz gantt curriculums cut <id> [--force] [--template <id>] [--week <weekId>] [--park-non-template] --yes   # default week template when omitted
-bluz gantt curriculums reload <id> [--week <weekId>] [--template <id>] [--placement auto|park] [--override e1,e2] [--dry-run] --yes   # update an already-cut schedule
+bluz gantt curriculums reload <id> [--week <weekId>] [--template <id>] [--placement auto|park] [--override e1,e2] [--combine e2] [--dry-run] --yes   # update an already-cut schedule
 bluz gantt curriculums cut-status <id>         # does the linked iteration hold live cut events?
 bluz gantt curriculums pull-back <id> --yes    # soft-delete every event the cut generated
 ```
 
 Cut gating failures are coded and write nothing: `draft`, `no-iteration`, `already-cut` (HTTP 409) and `invalid-plan` (HTTP 400). Always `cut-preview` before `cut`.
-`--park-non-template` places only what the week template places and parks the rest in the unassigned box (default: auto-place around the template). `reload` keeps each week's own template and parked state unless `--template` / `--placement` say otherwise; hand-edited events come back as `diff.conflicts` and are only overwritten via `--override`. Week ids come from `cut-plan`'s `weeks`. `execution` on a not-yet-cut curriculum answers `{"events": {}}` with a 200 — that is not an error.
+`--park-non-template` places only what the week template places and parks the rest in the unassigned box (default: auto-place around the template). `reload` keeps each week's own template and parked state unless `--template` / `--placement` say otherwise; hand-edited events come back as `diff.conflicts` and are only overwritten via `--override`. Instructor differences and moves within the same Sunday–Saturday week (same weekly minutes) are never conflicts: the schedule keeps them silently (`diff.keptAsIs` counts them). A conflict with `pieces` was split or copied in the schedule (every piece keeps the gantt link): `--override` writes its non-time fields to every piece, `--combine <any piece id>` merges the pieces back into the gantt version. Week ids come from `cut-plan`'s `weeks`. `execution` on a not-yet-cut curriculum answers `{"events": {}}` with a 200 — that is not an error.
 
 **Recurring gantt events** (only under `events`):
 
@@ -329,10 +345,17 @@ To change a break time deliberately, change the setting (`bluz settings set
 mealTimes --value '{...}'`) rather than dragging the individual events, so every
 day stays consistent.
 
+## `bluz open` — a page in the browser
+
+```bash
+bluz open [schedule|gantt|rules|student-view] [--print]   # --print: only the URL
+```
+
 ## `bluz plugin` — this Claude Code plugin
 
 ```bash
 bluz plugin install        # download from the instance, register + install via `claude plugin`
+bluz plugin uninstall      # remove it again
 ```
 
 ## Known server bugs (not CLI bugs — don't waste time debugging the CLI for these)

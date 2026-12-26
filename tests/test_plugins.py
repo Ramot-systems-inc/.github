@@ -42,3 +42,17 @@ def test_plugin_is_complete(entry: dict) -> None:
 def test_plugin_names_are_unique() -> None:
     names = [p["name"] for p in PLUGINS]
     assert len(names) == len(set(names))
+
+
+# pyhive's copy is refreshed by its own release.
+@pytest.mark.parametrize("name", [p["name"] for p in PLUGINS if p["name"] != "pyhive"])
+def test_skill_has_the_agent_sign_in_itself(name: str) -> None:
+    skill = (ROOT / "plugins" / name / "skills" / name / "SKILL.md").read_text(encoding="utf-8")
+    assert f"`{name} --json auth status`" in skill
+    assert f"! {name} login" not in skill
+
+
+def test_copied_plugins_name_no_internal_host() -> None:
+    for path in (ROOT / "plugins").rglob("*"):
+        if path.is_file():
+            assert "bis.net" not in path.read_text(encoding="utf-8"), path

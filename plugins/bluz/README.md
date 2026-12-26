@@ -33,7 +33,8 @@ if it isn't — no auth, no Bluz clone.
 ## Source of truth
 
 Everything except this README is a copy of Bluz's `plugin/bluz/` (Bluz#978).
-Edit it there, then copy it here; don't edit the copy. Every Bluz instance
+Edit it there, then run `python scripts/sync_plugins.py` with Bluz cloned next to
+this repo; don't edit the copy. Every Bluz instance
 also serves the same plugin at `/api/cli-dist` (`bluz plugin install`
 installs it as `bluz@bluz`).
 

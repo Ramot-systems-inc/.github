@@ -22,11 +22,19 @@ if it isn't — no auth, no clone.
 
 ## What it does
 
-- Ships the `peekaboo` skill (`skills/peekaboo/SKILL.md`) — command reference,
-  payload shapes, output parsing conventions, known server bugs.
+- Ships the `peekaboo` skill (`skills/peekaboo/SKILL.md` and
+  `cli-reference.md`): how to sign in by itself, the rules, every command.
 - Runs a `SessionStart` hook (`hooks/ensure-peekaboo.js`) that silently
   `pip install`s `peekaboo` from the org pip index if `peekaboo --version` fails.
   Never blocks session start on error.
+
+## Source of truth
+
+Everything except this README is a copy of peek-a-boo's `cli/peekaboo/claude_plugin/`
+(plus the CLI's README, as `cli-reference.md`). Edit it there, then run
+`python scripts/sync_plugins.py` with the app repos cloned next to this one;
+don't edit the copy. `peekaboo plugin install` installs the same plugin from the CLI
+itself, as `peekaboo@peekaboo`.
 
 ## How the CLI gets published here
 

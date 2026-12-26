@@ -1,114 +1,58 @@
 ---
 name: peekaboo
-description: How to drive the Peek-a-boo student-monitoring app via the `peekaboo` CLI — auth, every command, output parsing, quirks. Use for any user request to read or change Peek-a-boo data or act on it (student roster / mentees, classes, opening a student's VNC screen, native-VNC connection details, TightVNC client install commands, posting to the tweet channel with a screenshot or recording, server settings) without touching app or CLI source.
-tags: [peekaboo, peek-a-boo, cli, vnc, students, monitoring]
+description: Drive Peek-a-boo, the student-monitoring app, via the `peekaboo` CLI. Use for any request to read or change Peek-a-boo — the student roster and mentees, classes, a student's VNC screen or native-viewer details, TightVNC install commands, recorded screens (a frame, the last 15 seconds as a video), tweeting to the staff channel with a screenshot or recording, server settings.
+argument-hint: <any peekaboo request>
 ---
 
-# Peek-a-boo CLI
+# /peekaboo
 
-`peekaboo` is a Python/Typer CLI that talks to the same `/api/*` routes as the
-Peek-a-boo web UI. Everything the UI can do has a command. This skill covers
-everything you need, so you don't have to read `cli/peekaboo/*` or `src/app/api/*`.
+Everything the Peek-a-boo web app does, the `peekaboo` CLI does too. The full
+command table is in [cli-reference.md](cli-reference.md); `peekaboo <group> --help`
+gives a command's exact arguments.
 
-## Setup / auth
+## Log in
 
-```bash
-# The plugin's SessionStart hook installs it; manually:
-pip install peekaboo --extra-index-url https://ramot-systems-inc.github.io/.github/pypi/
-# or, from a peek-a-boo checkout:
-pip install ./cli
+Do this yourself. The user's browser is usually already signed in to Hive, and
+then the login finishes without them.
 
-peekaboo login        # opens /cli-auth in the browser (Hive SSO), hands the session back
-peekaboo auth whoami  # who the stored session belongs to
-```
+1. `peekaboo --json auth status` asks the server. Exit 0 with
+   `"authenticated": true`: you're in. Exit 3: nobody is
+   signed in; `detail` says why. Exit 6: the server can't be reached.
+2. Not signed in, or a command fails with "run `peekaboo login`"? Run
+   `peekaboo login`. It opens the user's browser, stores the session and returns
+   within 100 seconds. It uses the saved server; the first time, add
+   `--url https://…` (ask the user for the address, don't guess it).
+3. Login exits 1? Nothing was changed. The browser is probably waiting for the
+   user to sign in to Hive: ask them to finish there, then run it once more.
 
-Headless/agent use without the interactive prompt:
+Never ask for, print or pass a session token or password, and use `--insecure`
+only if the user says the server has a self-signed certificate.
 
-```bash
-PEEKABOO_URL=https://peekaboo.example.com PEEKABOO_TOKEN=<next-auth session token> peekaboo --json students list
-```
+## Always
 
-The config comes from, in order of precedence: CLI flag, then env var (`PEEKABOO_URL`, `PEEKABOO_TOKEN`, `PEEKABOO_INSECURE`; a cwd `.env` is
-read), then the config file. `peekaboo auth config` shows the file path, the URL and a masked token.
-If the browser can't reach the CLI, `login` asks you to paste the handoff code shown on the page.
-Use `--insecure` for self-signed dev certs (e.g. `https://peekaboo.dev`).
+- Use `peekaboo --json …` for anything you parse. An error is then one JSON line on
+  stderr: `{"error": {"code", "message", "name", "status", "details"}}`.
+- Exit codes: `0` worked, `1` error, `2` wrong usage, `3` not signed in (log in,
+  then retry), `4` not allowed, `5` not found, `6` server unreachable. Tables show a few columns only.
+- Screens are named by hostname; `--student` takes a Hive username or id instead.
+- Add `--print` to `open` and `vnc open` to get the URL instead of a browser tab.
+- Screens, recordings and VNC passwords are sensitive: save or show one only when
+  the user asked for it, and never copy it anywhere else. Secrets are masked
+  unless you pass `--reveal`.
+- Ask before tweeting, or changing or resetting settings. `settings reset`
+  changes nothing and exits 2 unless you then pass `--yes`.
+- `settings reconfigure-bot` asks for a Mattermost admin's credentials: the user
+  runs it themselves, with `! peekaboo settings reconfigure-bot`.
+- The tweet channel is set by its URL as copied from the browser
+  (`peekaboo settings set TWEET_CHANNEL_URL=…`), never by channel id.
+- `students list --mine` fails under login bypass; use `--mentor USERNAME` there.
+- `peekaboo` missing, or older than this skill ("No such command")? Run
+  `pip install --upgrade peekaboo --extra-index-url https://ramot-systems-inc.github.io/.github/pypi/`.
 
-## Global flags (accepted before or after the subcommand)
-
-- `--json` gives machine-readable output. **Always use it when parsing.**
-- `-q` / `--quiet` keeps only data (stdout) and errors.
-- `--url`, `--insecure/--secure`, `--timeout SECONDS`, `--version`.
-
-Exit code `1` on API/auth/validation errors. A redirect to `/login` means the
-session expired: run `peekaboo login` again.
-
-## Commands
-
-### Students (the dashboard / mentees page)
-```bash
-peekaboo students list [--mine | --mentor USERNAME] [--program NAME] [--status STATUS] [--wide] [--limit N --offset N]
-peekaboo students get <username>          # full roster row
-peekaboo students avatar <hiveId> -o face.png
-```
-Roster rows (`--json`) have these fields: `studentUsername, studentNumber, studentFirstName, studentLastName,
-studentStatus, hiveId, hostname, queueName, programName, mentorUsername/FirstName/LastName,
-currentExerciseName/Id, currentExerciseParentModuleId, …ParentModuleParentSubjectId, checkersBrief`.
-The table view shows only a narrow column set unless you pass `--wide`; `--json` always includes every field.
-`--mine` reads the logged-in user from `/api/auth/session` (this fails under login bypass, so pass `--mentor` there).
-
-### Classes
-```bash
-peekaboo classes list
-```
-
-### VNC (student screens)
-```bash
-peekaboo vnc open <username> [--fullscreen] [--print]   # opens /vnc/<hostname> (or /fullscreen?username=)
-peekaboo vnc info <username> [--reveal]                # host, port 5900, VNC password, websocket URL
-peekaboo vnc install-command                           # raw PowerShell TightVNC installer (server-generated)
-peekaboo vnc install-command --computer PC-01 [--username administrator] [--password P]
-peekaboo vnc install-command --search-scope "OU=Classroom,DC=example,DC=com" [--password P]
-```
-Watching a screen itself needs a browser or a native VNC viewer: use `vnc info --reveal` for the viewer's connection details.
-`--print` outputs the URL instead of launching a browser, which is what you want for agents.
-
-### Tweet bot (Mattermost tweet channel)
-```bash
-peekaboo tweet "message **markdown**" [--attach screenshot.png|clip.webm]
-```
-Only image or video attachments are accepted, up to 12 MB.
-
-### Settings (settings page)
-```bash
-peekaboo settings show [--defaults] [--reveal]   # secrets masked as <set> unless --reveal
-peekaboo settings set KEY=VALUE [KEY=VALUE ...]  # only the given keys change
-peekaboo settings reset --yes                    # restore all defaults
-```
-Keys: `VNC_CLIENT_PASSWORD, VNC_MASTER_PASSWORD, HIVE_HOSTNAME, HIVE_PASSWORD,
-HIVE_POSTGRES_HOSTNAME, HIVE_API_USERNAME, HIVE_API_PASSWORD, HIVE_POSTGRES_USERNAME,
-MATTERMOST_URL, MATTERMOST_ACCESS_TOKEN, TWEET_CHANNEL_URL`. Unknown keys are rejected.
-The tweet channel is set by its URL as copied from the browser
-(`https://<server>/<team>/channels/<channel>`), never by channel ID: the server looks the ID
-up when saving (a URL it can't resolve is refused) and shows it read-only as `TWEET_CHANNEL_ID`.
-**Always pass `--yes` to `reset`** in scripts, otherwise it blocks on a prompt.
-
-### Misc
-```bash
-peekaboo env                                   # WEBSOCKET_URL, HIVE_HOSTNAME, ALLOW_LOGIN_BYPASS
-peekaboo open [dashboard|mentees|fullscreen|settings] [--print]
-peekaboo health                                # exits 0 only when /api/health says ok
-peekaboo interactive                           # menu over every command (needs a TTY)
-```
-
-## Quick recipes
+## Recipes
 
 ```bash
-# Hostnames of everyone currently in the toilet queue
 peekaboo --json students list --status Toilet | jq -r '.[].hostname'
-# My mentees' current exercises
 peekaboo --json students list --mine | jq -r '.[] | "\(.studentUsername)\t\(.currentExerciseName)"'
-# Point TigerVNC at a student
-peekaboo --json vnc info alice --reveal
-# Change the tweet channel (its URL, as copied from the browser)
-peekaboo settings set TWEET_CHANNEL_URL=https://mattermost.example.com/my-team/channels/tweets
+peekaboo screens recording alice --student -o alice.mp4
 ```

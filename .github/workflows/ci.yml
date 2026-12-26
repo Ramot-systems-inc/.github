@@ -48,10 +48,10 @@ jobs:
               run: python -m pip install --upgrade pip pytest pyyaml ruff==0.16.9
 
             - name: Ruff
-              run: ruff check scripts tests ops
+              run: ruff check scripts tests ops cli-kit
 
             - name: Ruff format
-              run: ruff format --check scripts tests ops
+              run: ruff format --check scripts tests ops cli-kit
 
             # Self-hosted runners don't ship shellcheck, so install it from
             # PyPI (bundles the binary). The pytest suite also has a

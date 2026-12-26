@@ -22,11 +22,19 @@ if it isn't — no auth, no clone.
 
 ## What it does
 
-- Ships the `madash` skill (`skills/madash/SKILL.md`) — command reference,
-  payload shapes, output parsing conventions, known server bugs.
+- Ships the `madash` skill (`skills/madash/SKILL.md` and
+  `cli-reference.md`): how to sign in by itself, the rules, every command.
 - Runs a `SessionStart` hook (`hooks/ensure-madash.js`) that silently
   `pip install`s `madash` from the org pip index if `madash --version` fails.
   Never blocks session start on error.
+
+## Source of truth
+
+Everything except this README is a copy of madash's `cli/madash/claude_plugin/`
+(plus the CLI's README, as `cli-reference.md`). Edit it there, then run
+`python scripts/sync_plugins.py` with the app repos cloned next to this one;
+don't edit the copy. `madash plugin install` installs the same plugin from the CLI
+itself, as `madash@madash`.
 
 ## How the CLI gets published here
 
