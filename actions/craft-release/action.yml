@@ -43,6 +43,14 @@ inputs:
       host on any of them. 0 (default) crafts none.
     required: false
     default: "0"
+  keep-stage:
+    description: >-
+      "true" leaves the offline bundle's contents beside it, for a later step of
+      the job that runs `python -m sb90_deploy delta --target <offline>` itself:
+      it reads and deletes them instead of unpacking the bundle. Done anyway with
+      delta-bases. Needs sb90-deploy >= 1.4.0; ignored before.
+    required: false
+    default: "false"
   github-token:
     description: Token that can download the release repo's assets (delta bases).
     required: false
@@ -83,13 +91,21 @@ runs:
     - name: Craft bundles
       id: craft
       shell: bash
-      run: >-
-        python -m sb90_deploy bundle
-        --app "${{ inputs.app }}"
-        --tag "${{ inputs.tag }}"
-        --out "${{ inputs.out }}"
-        --images "${{ inputs.images }}"
-        ${{ inputs.wheels != 'true' && '--no-wheels' || '' }}
+      env:
+        VERSION: ${{ inputs.sb90-deploy-version }}
+        # images "skip" crafts no delta, so nothing would delete the stage.
+        KEEP: ${{ (inputs.delta-bases != '0' || inputs.keep-stage == 'true') && inputs.images != 'skip' }}
+      run: |
+        keep=()
+        if [ "$KEEP" = true ] && [ "$(printf '%s\n' 1.4.0 "$VERSION" | sort -V | head -n 1)" = 1.4.0 ]; then
+          keep=(--keep-stage)
+        fi
+        python -m sb90_deploy bundle \
+          --app "${{ inputs.app }}" \
+          --tag "${{ inputs.tag }}" \
+          --out "${{ inputs.out }}" \
+          --images "${{ inputs.images }}" \
+          ${{ inputs.wheels != 'true' && '--no-wheels' || '' }} "${keep[@]}"
 
     # Bases: the newest earlier stable releases below this tag (a hotfix on an
     # old line never "upgrades" a newer host). Bases bundled with an older
