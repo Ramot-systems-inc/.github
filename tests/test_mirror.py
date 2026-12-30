@@ -160,7 +160,10 @@ def test_build_refuses_unknown_files_in_pypi(tmp_path: Path, fake_repo: Path) ->
 def test_nginx_never_serves_the_private_keys() -> None:
     conf = (MIRROR / "nginx.conf").read_text(encoding="utf-8")
     # ssl/ holds ca.key and key.pem next to ca.crt: only the one file is aliased.
-    assert re.findall(r"^\s*alias\s+(\S+);", conf, re.MULTILINE) == ["/etc/nginx/ssl/ca.crt"]
+    assert re.findall(r"^\s*alias\s+(\S+);", conf, re.MULTILINE) == [
+        "/etc/nginx/ssl/ca.crt",
+        "/srv/hive-plugins/",
+    ]
     assert "root /srv/www;" in conf
 
 
@@ -177,7 +180,10 @@ def test_release_description_agrees_with_itself() -> None:
         assert f"container_name: {container}" in compose
     for source in app["bundle"]["files"].values():
         assert (ROOT / source).is_file()
-    assert "- ./ssl:/etc/nginx/ssl:ro" in compose and app["state"] == ["ssl"]
+    assert "- ./ssl:/etc/nginx/ssl:ro" in compose
+    assert "- ./hive-plugins:/srv/hive-plugins:ro" in compose
+    # What upgrades keep
+    assert app["state"] == ["ssl", "hive-plugins"]
 
     workflow = (ROOT / ".github" / "workflows" / "mirror-release.yml").read_text(encoding="utf-8")
     image = re.search(r"image: (\S+):\$\{", compose).group(1)

@@ -8,6 +8,7 @@ gives the internet (#42):
 | `/pypi/` | The org pip index **plus every dependency** of the latest release of each package, for Python 3.10–3.13 on Linux x86_64 and Windows x64 | `pip install bluz --index-url https://<mirror>/pypi/` |
 | `/marketplace.git` | The Claude Code plugin marketplace, as a git repo | `/plugin marketplace add https://<mirror>/marketplace.git` |
 | `/bluz/`, `/pyhive/` | The docs sites | browser |
+| `/hive-plugins/` | Hive's plugins, once you put them there (below) | `HIVE_PLUGIN_SOURCE=https://<mirror>/hive-plugins` in Hive's `.env` |
 | `/ca.crt` | The mirror's CA certificate | trust it once per client |
 | `/` | Landing page with all the commands above, already pointing at this mirror | browser |
 
@@ -35,6 +36,22 @@ The wizard asks for the mirror's domain name and ports, then issues a TLS
 certificate from a CA it creates in `ssl/`. That CA is what clients trust
 (`/ca.crt`; the landing page has the per-OS commands). Re-run the wizard with
 `python3 bootstrap.py setup`.
+
+## Hive's plugins
+
+They are private and this repository is public, so they are not in the mirror's releases and travel in a file of their own:
+
+1. Online, with access to `Ramot-systems-inc/hive-plugins`: download `hive-plugins-mirror.tar.gz` from its `mirror` release,
+   or run `./manage_hive.py plugins pull` in a Hive installation. With `--with-images` it also holds the container images
+   that plugins run.
+2. On the mirror's host, in its folder: `tar -xzf hive-plugins-mirror.tar.gz`. It fills `hive-plugins/`, which is served
+   at once, with no restart. (On a mirror from before this, do it before `./update.sh`: otherwise Docker makes the folder as
+   root, and `tar` needs `sudo`.)
+3. On each Hive server, once: `HIVE_PLUGIN_SOURCE=https://<mirror>/hive-plugins` in `.env`, and the mirror's `ca.crt` in
+   Hive's `ssl/trusted/`. Then `./manage_hive.py plugins install NAME` works as it does online.
+
+For newer plugins, repeat steps 1 and 2. Upgrading the mirror keeps the folder. Anyone who reaches the mirror can download
+what is in it.
 
 ## Upgrade
 
@@ -84,5 +101,6 @@ import ensure_certificate as e; e('ssl', 'localhost')"` makes a pair.
 
 - **npm packages** (`@ramot-systems-inc/*` on GitHub Packages). They need a registry
   that speaks npm's API (e.g. Verdaccio), not static files.
+- **Hive's plugins**, in the releases. They are added by hand: see above.
 - **The apps themselves.** Bluz, madash and peek-a-boo already ship their own
   offline bundles.
