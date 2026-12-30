@@ -206,6 +206,12 @@ pip config set global.cert C:\\path\\to\\ca.crt</pre>
 <pre>/plugin marketplace add {PAGES_URL}/marketplace.git
 /plugin install bluz@ramot-systems-marketplace</pre>
 
+<h2>Hive plugins</h2>
+<p>If this mirror has them (<a href="hive-plugins/index.json">the list</a>), put this in the <code>.env</code> of a Hive server,
+and <a href="ca.crt">ca.crt</a> in its <code>ssl/trusted/</code> folder:</p>
+<pre>HIVE_PLUGIN_SOURCE={PAGES_URL}/hive-plugins</pre>
+<p>Then <code>./manage_hive.py plugins search</code> shows what there is to install.</p>
+
 <h2>Docs</h2>
 <ul>{doc_links}</ul>
 </body>

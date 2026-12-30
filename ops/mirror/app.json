@@ -6,7 +6,7 @@
   "roll": ["web"],
   "health": { "service": "web", "url": "http://127.0.0.1/healthz" },
   "containers": { "ui": "sb90-mirror-web", "proxy": "sb90-mirror-web" },
-  "state": ["ssl"],
+  "state": ["ssl", "hive-plugins"],
   "post_install": [
     "Open the mirror's address in a browser: the landing page lists the pip,",
     "git and Claude Code commands, and links ca.crt for clients to trust."

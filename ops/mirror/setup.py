@@ -32,6 +32,8 @@ def main() -> None:
     # w.domain also writes NEXTAUTH_URL, which nothing here reads. w.url is the
     # same address; the marketplace's plugin hooks are pointed at it.
     w.set("MIRROR_URL", w.url)
+    # Made here, so it is this user's: Docker would make it root's
+    (Path(__file__).resolve().parent / "hive-plugins").mkdir(exist_ok=True)
     w.write()
 
 
